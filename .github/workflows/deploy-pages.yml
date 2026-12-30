@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+      # Allow deploying the in-review feature branch without merging to main.
+      - feature/windows-portable
   workflow_dispatch:
 
 permissions:

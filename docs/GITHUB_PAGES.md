@@ -39,6 +39,14 @@
 3. 推送到 `main` 后，Actions 页面会出现 **Deploy to GitHub Pages** 工作流；也可以在 Actions 里手动 **Run workflow**。
 4. 等待 `build` 和 `deploy` 两个 job 变绿，访问 `https://<你的用户名>.github.io/<仓库名>/`。
 
+### 不合并到 main 也可以部署
+
+工作流的 push 触发分支包含 `feature/windows-portable`，因此直接推送到该分支就会构建并部署，无需合并到 `main`。前提仍然是：**Settings → Pages → Source** 已选择 **GitHub Actions**。
+
+如果部署 job 提示分支不被 `github-pages` 环境保护规则允许，请打开 **Settings → Environments → github-pages → Deployment branches and tags**，添加 `feature/windows-portable`（或允许所有分支）。
+
+`workflow_dispatch` 的手动运行按钮只对默认分支上的工作流显示；若不想让功能分支触发部署，也可以只把工作流文件放到 `main`，再在 Actions 页面选择 `feature/windows-portable` 分支手动运行。
+
 工作流默认按仓库名推导子路径：`VITE_BASE_PATH=/<仓库名>/`。若仓库名包含大写字母而 Pages 实际路径为小写，或使用自定义域名，请在 **Settings → Secrets and variables → Actions → Variables** 新建仓库变量 `PAGES_BASE_PATH`：
 
 - 自定义域名：设为 `/`；
