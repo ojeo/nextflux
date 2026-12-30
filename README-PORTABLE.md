@@ -60,7 +60,7 @@ Nextflux-Portable/
 └── runtime/WebView2/     # 仅完整便携版
 ```
 
-- 同一便携目录使用独占文件锁 `data\config\instance.lock` 实现单实例互斥；重复启动显示原生提示并退出。不同目录副本各自使用独立数据目录，可并行运行。
+- 同一便携目录使用独占文件锁 `data\config\instance.lock` 实现单实例互斥；已打开时重复启动会直接激活已打开的窗口（最小化则还原并置前）并静默退出，不再弹出错误提示。不同目录副本各自使用独立数据目录，可并行运行。
 - 默认关闭窗口即退出；退出后 WebView2 进程释放 `data\webview` 文件，可整体复制/备份/移动。
 - **移动**：先完全退出，再移动整个文件夹（支持中文、空格、不同盘符、不同工作目录）。同一 Windows 用户下缓存、设置和 DPAPI 凭据随 data 保留。
 - **升级**：先退出并备份 data；用新版 `Nextflux.exe` 替换旧 EXE（完整版同时替换 `runtime\WebView2`），不要删除 data。

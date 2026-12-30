@@ -43,6 +43,7 @@
 
 ### 修复/调整
 
+- **重复启动弹窗**：同一便携目录已有运行实例时，重复打开 EXE 不再弹出“Nextflux 启动失败”，而是读取 `data/config/instance.lock` 中的 PID，定位首实例主窗口并恢复/置前（最小化则 `SW_RESTORE`），随后静默退出（exit 0）；仅当重试窗口内仍无法激活窗口时才回退到原生提示。
 - **AI 配置 CORS 错误**：桌面端配置 AI（例如 `http://127.0.0.1:8790/v1`，WorkBuddy 模型网关等本地网关无 CORS 头且 OPTIONS 预检返回 403）时，保存测试与文章总结原先由 WebView 直接 `fetch`，被浏览器 CORS 拦截。现改由 Rust 原生 HTTP 传输完成，不再依赖 AI 服务端 CORS：
   - `ai_chat_test`：保存前最小非流式测试，候选 Key 仅作本次参数传入；
   - `ai_chat_stream`：键只从 DPAPI 读取，响应经 Channel 流式回传，Rust 增量 UTF-8 解码，前端过滤思考标签并兼容直接返回完整 JSON 的服务。

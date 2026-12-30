@@ -102,7 +102,12 @@ pub fn run() {
         .setup(|app| {
             let state = match portable::initialize() {
                 Ok(state) => state,
-                Err(error) => {
+                Err(portable::StartupError::AlreadyRunning) => {
+                    // The existing window of this portable directory was
+                    // activated; leave quietly without a second window or dialog.
+                    std::process::exit(0);
+                }
+                Err(portable::StartupError::Failed(error)) => {
                     portable::show_native_message("Nextflux 启动失败", &error, false);
                     std::process::exit(1);
                 }

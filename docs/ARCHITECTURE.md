@@ -55,7 +55,7 @@ Nextflux Desktop 是在上游 Nextflux 仓库内增量增加的 Tauri 2 桌面�
 2. `setup` 调用 `portable::initialize()`：
    - `std::env::current_exe()` → EXE 所在目录 → `data/`；
    - 创建 `webview/config/credentials/cache/logs` 并执行写入探测；
-   - `share_mode(0)` 打开 `data/config/instance.lock` 实现单目录单实例；
+   - `share_mode(FILE_SHARE_READ)` 打开 `data/config/instance.lock` 实现单目录单实例，并允许重复启动的实例只读锁文件中的 PID；
    - 完整版校验 `runtime/WebView2/msedgewebview2.exe`、读取版本、设置进程级 `WEBVIEW2_BROWSER_EXECUTABLE_FOLDER`、按需应用 Windows 10 ACL；
    - 标准版移除外部同名环境变量并检查系统 WebView2 注册信息；
    - 初始化 `data/logs/nextflux.log`。
@@ -99,7 +99,7 @@ Nextflux Desktop 是在上游 Nextflux 仓库内增量增加的 Tauri 2 桌面�
 ## 5. 便携数据、窗口与生命周期
 
 - 数据目录解析仅依赖 `current_exe()`；debug 构建可额外用 `NEXTFLUX_DEV_DATA_DIR` 指定独立开发目录，release 忽略该环境变量。
-- 单实例锁为独占打开的文件句柄，进程退出/崩溃由系统释放；第二实例获 ERROR_SHARING_VIOLATION 时显示原生 MessageBox 并退出（exit 1）。
+- 单实例锁为独占写入的文件句柄，进程退出/崩溃由系统释放；第二实例获 ERROR_SHARING_VIOLATION 时读取锁文件中的 PID，找到首实例主窗口（标题 Nextflux，排除原生消息框）并恢复/置前（最小化则 SW_RESTORE），随后静默退出（exit 0）。首实例尚在启动阶段时最多重试约 6 秒；仅当锁被占用且窗口始终无法激活时才显示原生 MessageBox 并退出（exit 1）。
 - 窗口：1440×960 默认、最小 900×600、可调整大小、原生标题栏；关闭时保存逻辑位置/大小/最大化；恢复时若保存矩形在当前显示器交集不足 100×100 则回退到主显示器居中。最大化状态保存普通位置（Win32 GetWindowPlacement）。
 - 关闭窗口触发 `CloseRequested`：写 window-state 后退出；不拦截关闭、不驻留后台、不创建托盘/服务/开机启动。
 - 打开数据目录：`open_data_directory` 仅打开当前 `data_dir`；About 页面提供按钮。

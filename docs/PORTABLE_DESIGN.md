@@ -11,8 +11,8 @@
 
 ## 2. 单实例与数据解锁
 
-- `data/config/instance.lock` 以 `share_mode(0)` 独占打开；文件句柄保存在 `PortableState` 生命周期内。
-- 同一数据目录第二次启动：CreateFile 返回共享冲突（OS error 32/33），显示原生提示并退出；不会启动第二个 WebView2 共享 profile。
+- `data/config/instance.lock` 以 `share_mode(FILE_SHARE_READ)` 独占写入打开（其他进程只读）；文件句柄保存在 `PortableState` 生命周期内，文件内容为持有者 PID。
+- 同一数据目录第二次启动：CreateFile 返回共享冲突（OS error 32/33），读取锁文件 PID，定位首实例主窗口（标题 Nextflux，排除原生消息框），最小化则 SW_RESTORE，并通过 AllowSetForegroundWindow/SetForegroundWindow/AttachThreadInput 置前，随后静默退出（exit 0）；不会启动第二个 WebView2 共享 profile。首实例尚在启动阶段时最多重试约 6 秒（60 × 100ms），期间若首实例退出则直接接管锁；仅当窗口始终无法激活时才回退到原生提示（exit 1）。
 - 不同目录副本有各自 data 与锁，可并行运行（E2E 验证）。
 - 正常关闭：窗口 `CloseRequested` 保存窗口状态并退出；Tauri 默认关闭最后窗口退出应用。退出后 WebView2 子进程退出，`data` 可复制。
 - 强制结束/崩溃：系统释放文件锁，但可能残留 `Crashpad` 等 WebView2 临时数据；再次启动 WebView2 自行恢复。

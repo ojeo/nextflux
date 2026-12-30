@@ -92,6 +92,63 @@ public class NextfluxWin32 {
   powershell(script);
 }
 
+function getWindowState(pid) {
+  const script = `
+Add-Type @"
+using System;
+using System.Runtime.InteropServices;
+public class NextfluxWinState {
+  public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern bool EnumWindows(EnumWindowsProc cb, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
+  [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr hWnd);
+  [DllImport("user32.dll")] public static extern bool IsIconic(IntPtr hWnd);
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr hWnd, int cmd);
+  [DllImport("user32.dll")] public static extern IntPtr GetForegroundWindow();
+  public static IntPtr Find(int pid) {
+    IntPtr found = IntPtr.Zero;
+    EnumWindows((h, l) => {
+      uint p; GetWindowThreadProcessId(h, out p);
+      if (p == (uint)pid && IsWindowVisible(h)) { found = h; return false; }
+      return true;
+    }, IntPtr.Zero);
+    return found;
+  }
+  public static bool Minimized(int pid) { var h = Find(pid); return h != IntPtr.Zero && IsIconic(h); }
+  public static bool Foreground(int pid) { var h = Find(pid); return h != IntPtr.Zero && GetForegroundWindow() == h; }
+  public static void Minimize(int pid) { var h = Find(pid); if (h != IntPtr.Zero) ShowWindow(h, 6); }
+}
+"@
+@{ minimized = [NextfluxWinState]::Minimized(${pid}); foreground = [NextfluxWinState]::Foreground(${pid}); } | ConvertTo-Json -Compress
+`;
+  return JSON.parse(powershell(script) || '{"minimized":false,"foreground":false}');
+}
+
+function minimizeWindow(pid) {
+  const script = `
+Add-Type @"
+using System;
+using System.Runtime.InteropServices;
+public class NextfluxMinimize {
+  public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern bool EnumWindows(EnumWindowsProc cb, IntPtr lParam);
+  [DllImport("user32.dll")] public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
+  [DllImport("user32.dll")] public static extern bool IsWindowVisible(IntPtr hWnd);
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr hWnd, int cmd);
+  public static void Minimize(int pid) {
+    EnumWindows((h, l) => {
+      uint p; GetWindowThreadProcessId(h, out p);
+      if (p == (uint)pid && IsWindowVisible(h)) { ShowWindow(h, 6); return false; }
+      return true;
+    }, IntPtr.Zero);
+  }
+}
+"@
+[NextfluxMinimize]::Minimize(${pid})
+`;
+  powershell(script);
+}
+
 function copyTree(source, destination) {
   const script = `
 if (Test-Path -LiteralPath ${JSON.stringify(destination)}) { Remove-Item -Recurse -Force -LiteralPath ${JSON.stringify(destination)} }
@@ -794,13 +851,21 @@ async function main() {
     });
 
     await check("D10 同目录单实例互斥、不同副本隔离", async () => {
+      minimizeWindow(app.pid);
+      await sleep(400);
+      const before = getWindowState(app.pid);
+      assert.equal(before.minimized, true, "first window was not minimized");
       const second = launchApp(exe, "C:\\Windows", CDP_PORT + 3);
-      await sleep(2500);
+      const secondExited = await waitExit(second, 15000);
+      assert.equal(secondExited, true, "second instance did not exit after activating the existing window");
+      assert.equal(second.exitCode, 0, "second instance should exit quietly with code 0");
       const secondInfo = getProcessInfo(second.pid);
-      assert.equal(secondInfo.alive, true, "second instance exited without showing the lock prompt");
-      assert.match(secondInfo.title || "", /Nextflux/, "second instance did not show a native prompt");
+      assert.equal(secondInfo.alive, false, "second instance must not stay open or show a prompt");
       const firstInfo = getProcessInfo(app.pid);
       assert.equal(firstInfo.alive, true);
+      const after = getWindowState(app.pid);
+      assert.equal(after.minimized, false, "existing window was not restored from minimized state");
+      assert.equal(after.foreground, true, "existing window was not brought to the foreground");
       // A second copy in another directory is isolated and may run concurrently.
       const otherDir = path.join(SUITE, "other-copy");
       fs.mkdirSync(otherDir, { recursive: true });
@@ -811,8 +876,7 @@ async function main() {
       assert.equal(otherInfo.alive, true, "independent copy failed to start");
       assert.ok(fs.existsSync(path.join(otherDir, "data", "webview", "EBWebView")));
       await closeGracefully(other);
-      await closeGracefully(second);
-      return { sameDirTitle: secondInfo.title, independentCopyStarted: true };
+      return { secondExitCode: second.exitCode, restored: !after.minimized, foreground: after.foreground, independentCopyStarted: true };
     });
 
     await check("D09 不可写目录明确提示且不回退 AppData", async () => {
