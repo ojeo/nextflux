@@ -1,6 +1,8 @@
 import { persistentAtom } from "@nanostores/persistent";
 
 import { settingsDefaults as defaultValue } from "../domain/preferences/settingsDefaults.js";
+import { normalizeReadingSettings } from "../domain/preferences/readingLayout.js";
+import { normalizeUnreadFeedVisibility } from "../domain/feeds/feedReadingSession.js";
 import { isDesktopRuntime } from "../desktop/runtime.js";
 
 export const settingsState = persistentAtom("settings", defaultValue, {
@@ -16,21 +18,49 @@ export const settingsState = persistentAtom("settings", defaultValue, {
     if (isDesktopRuntime()) {
       filteredValue.aiApiKey = "";
     }
+    filteredValue.unreadFeedVisibility = normalizeUnreadFeedVisibility(
+      value.unreadFeedVisibility,
+    );
     return JSON.stringify(filteredValue);
   },
   decode: (str) => {
-    const storedValue = JSON.parse(str);
-    return Object.fromEntries(
+    let storedValue = {};
+    try {
+      const parsed = JSON.parse(str);
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        storedValue = parsed;
+      }
+    } catch {
+      storedValue = {};
+    }
+    const merged = Object.fromEntries(
       Object.entries(defaultValue).map(([key, value]) => [
         key,
         key in storedValue ? storedValue[key] : value,
       ]),
     );
+    // Old settings without the new width fields migrate to the defaults
+    // (fluid / 100% / 900px). Legacy maxWidth is kept but never used for layout.
+    return {
+      ...merged,
+      ...normalizeReadingSettings(merged),
+      unreadFeedVisibility: normalizeUnreadFeedVisibility(
+        merged.unreadFeedVisibility,
+      ),
+    };
   },
 });
 
-export const updateSettings = (settingsChanges) =>
-  settingsState.set({ ...settingsState.get(), ...settingsChanges });
+export const updateSettings = (settingsChanges) => {
+  const next = { ...settingsState.get(), ...settingsChanges };
+  settingsState.set({
+    ...next,
+    ...normalizeReadingSettings(next),
+    unreadFeedVisibility: normalizeUnreadFeedVisibility(
+      next.unreadFeedVisibility,
+    ),
+  });
+};
 
 export const resetSettings = () => {
   // 定义阅读相关的设置项
@@ -38,6 +68,9 @@ export const resetSettings = () => {
     "lineHeight",
     "fontSize",
     "maxWidth",
+    "readingWidthMode",
+    "readingWidthPercent",
+    "readingMaxWidthPx",
     "alignJustify",
     "fontFamily",
     "titleFontSize",

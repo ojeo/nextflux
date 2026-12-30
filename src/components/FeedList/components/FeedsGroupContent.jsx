@@ -31,7 +31,8 @@ import { memo, useEffect, useMemo } from "react";
 import FeedItem from "./FeedItem";
 import { renameModalOpen, currentCategoryId } from "@/stores/modalStore.js";
 import { useTranslation } from "react-i18next";
-const FeedsGroupContent = ({ category }) => {
+import { claimFeedAutoLocation } from "@/stores/feedReadingSessionStore.js";
+const FeedsGroupContent = ({ category, scrollViewportRef }) => {
   const { t } = useTranslation();
   const countStore = useMemo(
     () => createCategoryCountStore(category.id),
@@ -43,24 +44,56 @@ const FeedsGroupContent = ({ category }) => {
   const { defaultExpandCategory } = useStore(settingsState);
   const $categoryExpandedState = useStore(categoryExpandedState);
   useEffect(() => {
-    if (feedId) {
-      const shouldExpand = category.feeds.some(
-        (feed) => parseInt(feedId) === feed.id,
-      );
-      // 只在需要展开时更新状态
-      if (shouldExpand) {
-        updateCategoryExpandState(category.id, true);
-      }
-      // 滚动到活动的 feed
-      if (shouldExpand) {
-        const feedItem = document.querySelector(".active-feed");
-        feedItem?.scrollIntoView({
-          behavior: "instant",
-          block: "nearest",
-        });
-      }
-    }
-  }, [feedId, category.id, category.feeds]);
+    if (!feedId) return;
+    const selectedFeedId = Number(feedId);
+    if (!Number.isInteger(selectedFeedId)) return;
+    const ownsFeed = category.feeds.some(
+      (feed) => feed.id === selectedFeedId,
+    );
+    if (!ownsFeed) return;
+    // Only an actual feed navigation (or a real category move) expands and
+    // locates the row. Count updates, sync progress and remounts are ignored.
+    if (!claimFeedAutoLocation(selectedFeedId, category.id)) return;
+    const expanded =
+      categoryExpandedState.get()[category.id] ?? defaultExpandCategory;
+    if (!expanded) updateCategoryExpandState(category.id, true);
+    let firstFrame = 0;
+    let secondFrame = 0;
+    let cancelled = false;
+    firstFrame = requestAnimationFrame(() => {
+      secondFrame = requestAnimationFrame(() => {
+        if (cancelled) return;
+        const viewport = scrollViewportRef?.current;
+        const root = viewport ?? document;
+        const row = root.querySelector(
+          `[data-feed-id="${selectedFeedId}"]`,
+        );
+        if (!row) return;
+        if (viewport) {
+          const viewportRect = viewport.getBoundingClientRect();
+          const rowRect = row.getBoundingClientRect();
+          if (
+            rowRect.top >= viewportRect.top &&
+            rowRect.bottom <= viewportRect.bottom
+          ) {
+            return;
+          }
+        }
+        row.scrollIntoView({ behavior: "instant", block: "nearest" });
+      });
+    });
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(firstFrame);
+      cancelAnimationFrame(secondFrame);
+    };
+  }, [
+    feedId,
+    category.id,
+    category.feeds,
+    defaultExpandCategory,
+    scrollViewportRef,
+  ]);
   return (
     <Collapsible
       key={category.id}
@@ -76,6 +109,7 @@ const FeedsGroupContent = ({ category }) => {
                 render={
                   <Link
                     to={`/category/${category.id}`}
+                    data-category-id={category.id}
                     onClick={() => isMobile && setOpenMobile(false)}
                   >
                     <span className={"pl-6 font-medium"}>{category.title}</span>

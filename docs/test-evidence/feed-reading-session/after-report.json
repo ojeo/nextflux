@@ -1,0 +1,1096 @@
+{
+  "phase": "after",
+  "generatedAt": "2026-12-30T11:02:21.193Z",
+  "browser": {
+    "product": "Chrome/159.0.8154.113",
+    "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "mock": {
+    "origin": "http://127.0.0.1:18093",
+    "baseUrl": "http://127.0.0.1:18093/miniflux"
+  },
+  "assertions": [
+    {
+      "name": "after: both feeds and categories are visible in session mode",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "after: initial real unread counts match mock server",
+      "ok": true,
+      "detail": {
+        "db": {
+          "unread": {
+            "101": 20,
+            "102": 10
+          },
+          "totalUnread": 30
+        },
+        "server": {
+          "unread": {
+            "101": 20,
+            "102": 10
+          },
+          "totalUnread": 30
+        }
+      }
+    },
+    {
+      "name": "F09: mock server marked feed 101 read for background sync",
+      "ok": true,
+      "detail": 20
+    },
+    {
+      "name": "F09: background zero-unread feed 101 stays visible while feed 102 is selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: zero-unread row shows numeric 0 instead of a check icon",
+      "ok": true,
+      "detail": {
+        "id": "101",
+        "active": "false",
+        "readDone": "true",
+        "hasReadCheck": false,
+        "text": "Nextflux Test Feed0",
+        "title": "Nextflux Test Feed — All caught up"
+      }
+    },
+    {
+      "name": "F09: real unread counts are feed 101=0 and feed 102=10",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F09: mock server counts are feed 101=0 and feed 102=10",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F13: cleanup is enabled for a non-protected zero-unread feed",
+      "ok": true,
+      "detail": {
+        "disabled": false,
+        "label": "Clean read feeds"
+      }
+    },
+    {
+      "name": "F13/F14: cleanup button can be clicked",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F13: cleanup removes zero-unread feed 101",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F14: cleanup protects currently selected positive feed 102",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F13: empty Tech category disappears, selected News category stays",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F14: cleanup does not change the route",
+      "ok": true,
+      "detail": {
+        "before": "/feed/102",
+        "after": "/feed/102"
+      }
+    },
+    {
+      "name": "F11/F16: newly unread feed 101 returns after sync",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F11: feed 101 count is real and positive",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "101": 1,
+          "102": 10
+        },
+        "totalUnread": 11
+      }
+    },
+    {
+      "name": "F11: mock server received the new unread entry",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "101": 1,
+          "102": 10
+        },
+        "totalUnread": 11
+      }
+    },
+    {
+      "name": "F10/F16: existing selected positive feed 102 remains",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F16: Tech category returns with feed 101",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F02/F05: zero-unread feed 101 stays visible and selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F08: category Tech stays visible with zero-unread feed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: selected zero-unread row shows numeric 0 and no check icon",
+      "ok": true,
+      "detail": {
+        "id": "101",
+        "active": "true",
+        "readDone": "true",
+        "hasReadCheck": false,
+        "text": "Nextflux Test Feed0",
+        "title": "Nextflux Test Feed — All caught up"
+      }
+    },
+    {
+      "name": "F02: real unread count for feed 101 is zero",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F02: mock server status for feed 101 is read",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F02: feed 102 real count stays unchanged",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F21: collapsing category Tech hides its feed rows",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F21: window resize does not force a collapsed category open",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F21/F28: manual category collapse survives a sync without auto-scroll",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F21: feed 101 session member survives collapse, sync and resize",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: switching from a zero-unread selected feed hides other zero-unread feeds",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: empty Tech category hides with the removed zero feed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: newly selected positive feed 102 stays selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: switch does not change real counts",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "F06/F08: selected zero-unread feed 102 remains visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "new: selected zero-unread feed 102 shows numeric 0 and no check icon",
+      "ok": true,
+      "detail": {
+        "id": "102",
+        "active": "true",
+        "readDone": "true",
+        "hasReadCheck": false,
+        "text": "Second Test Feed0",
+        "title": "Second Test Feed — All caught up"
+      }
+    },
+    {
+      "name": "new: only the selected zero-unread feed remains after switching from a read feed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F06: all real unread counts are zero",
+      "ok": true,
+      "detail": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "F06: mock server unread count is zero",
+      "ok": true,
+      "detail": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "F14: cleanup has no unprotected candidate and is disabled",
+      "ok": true,
+      "detail": {
+        "disabled": true,
+        "label": "Clean read feeds"
+      }
+    },
+    {
+      "name": "F30: direct zero-unread feed route keeps the selected feed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F30: zero-unread route shows numeric 0",
+      "ok": true,
+      "detail": {
+        "id": "101",
+        "active": "true",
+        "readDone": "true",
+        "hasReadCheck": false,
+        "text": "Nextflux Test Feed0",
+        "title": "Nextflux Test Feed — All caught up"
+      }
+    },
+    {
+      "name": "F17: can navigate to the global article view",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F17/F18: all view ignores unread feed visibility setting",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F17: re-entering unread rebuilds session from real zero counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F17: re-entered session keeps real zero counts",
+      "ok": true,
+      "detail": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "F13: cleanup is disabled when the session has no candidates",
+      "ok": true,
+      "detail": {
+        "disabled": true,
+        "label": "Clean read feeds"
+      }
+    },
+    {
+      "name": "F11/F16: a cleaned feed with new unread returns again",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      }
+    },
+    {
+      "name": "F11: zero-unread feed 102 stays out of the rebuilt session",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F18/F24: all mode persists through the settings UI",
+      "ok": true,
+      "detail": "all"
+    },
+    {
+      "name": "F18/F31: all mode shows zero-unread feed 102 and positive feed 101",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F18: all mode does not mark zero-unread feed as read-done",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F18/F24: strict mode persists through the settings UI",
+      "ok": true,
+      "detail": "strict"
+    },
+    {
+      "name": "F18: strict mode hides zero-unread feed 102 immediately",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F18: strict mode keeps positive feed 101",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F18/F24: session mode persists through the settings UI",
+      "ok": true,
+      "detail": "session"
+    },
+    {
+      "name": "F18: switching back to session clears old members and rebuilds from real counts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "F13: cleanup has no candidates and is disabled",
+      "ok": true,
+      "detail": {
+        "disabled": true,
+        "label": "Clean read feeds"
+      }
+    },
+    {
+      "name": "after: all browser assertions passed",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "steps": [
+    {
+      "name": "initial",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed20",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 20,
+          "102": 10
+        },
+        "totalUnread": 30
+      },
+      "server": {
+        "unread": {
+          "101": 20,
+          "102": 10
+        },
+        "totalUnread": 30
+      }
+    },
+    {
+      "name": "background-zero",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "true",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": "true",
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed0",
+            "title": "Nextflux Test Feed — All caught up"
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": false,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "markedA": 20
+    },
+    {
+      "name": "cleaned",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "true",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "new-unread",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "true",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed1",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 1,
+          "102": 10
+        },
+        "totalUnread": 11
+      },
+      "server": {
+        "unread": {
+          "101": 1,
+          "102": 10
+        },
+        "totalUnread": 11
+      },
+      "added": {
+        "id": 46
+      }
+    },
+    {
+      "name": "feed-101-zero",
+      "sidebar": {
+        "pathname": "/feed/101",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "true",
+            "readDone": "true",
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed0",
+            "title": "Nextflux Test Feed — All caught up"
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "after-category-reopen",
+      "sidebar": {
+        "pathname": "/feed/101",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "true",
+            "readDone": "true",
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed0",
+            "title": "Nextflux Test Feed — All caught up"
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "switch-from-read",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "true",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed10",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "all-zero",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "true",
+            "readDone": "true",
+            "hasReadCheck": false,
+            "text": "Second Test Feed0",
+            "title": "Second Test Feed — All caught up"
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {},
+        "totalUnread": 0
+      },
+      "server": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "zero-route",
+      "sidebar": {
+        "pathname": "/feed/101",
+        "feeds": [
+          {
+            "id": "101",
+            "active": "true",
+            "readDone": "true",
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed0",
+            "title": "Nextflux Test Feed — All caught up"
+          }
+        ],
+        "categories": [
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {},
+        "totalUnread": 0
+      },
+      "server": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "filter-all",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {},
+        "totalUnread": 0
+      },
+      "server": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "filter-unread-reentered",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [],
+        "categories": [],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {},
+        "totalUnread": 0
+      },
+      "server": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    },
+    {
+      "name": "new-unread-again",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed1",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      },
+      "server": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      },
+      "addedAgain": {
+        "id": 47
+      }
+    },
+    {
+      "name": "all-mode",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Second Test Feed",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed1",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      },
+      "server": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      }
+    },
+    {
+      "name": "strict-mode",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed1",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      },
+      "server": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      }
+    },
+    {
+      "name": "session-rebuilt",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "hasReadCheck": false,
+            "text": "Nextflux Test Feed1",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": {
+          "disabled": true,
+          "label": "Clean read feeds"
+        },
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      },
+      "server": {
+        "unread": {
+          "101": 1
+        },
+        "totalUnread": 1
+      }
+    }
+  ],
+  "screenshots": [
+    "after-initial.png",
+    "after-background-zero.png",
+    "after-cleanup.png",
+    "after-new-unread.png",
+    "after-feed-zero.png",
+    "after-switch-from-read.png",
+    "after-category-zero.png",
+    "after-zero-route-protected.png",
+    "after-reenter-unread.png",
+    "after-new-unread-again.png",
+    "after-settings-modes.png",
+    "after-all.png",
+    "after-strict.png",
+    "after-session-rebuilt.png"
+  ],
+  "pageErrors": [],
+  "ok": true
+}

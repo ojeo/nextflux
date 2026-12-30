@@ -10,6 +10,7 @@ import {
   RefreshCw,
   CalendarDays,
   ListX,
+  ListFilter,
 } from "lucide-react";
 import { useStore } from "@nanostores/react";
 import {
@@ -30,6 +31,7 @@ export default function General() {
     defaultExpandCategory,
     showUnreadByDefault,
     readSessionCleanup,
+    unreadFeedVisibility,
   } = useStore(settingsState);
   const { t } = useTranslation();
   return (
@@ -79,6 +81,32 @@ export default function General() {
           }
           settingName="showHiddenFeeds"
           settingValue={showHiddenFeeds}
+        />
+        <Separator />
+        <SelItem
+          label={t("settings.general.unreadFeedVisibility")}
+          description={t("settings.general.unreadFeedVisibilityDescription")}
+          icon={
+            <SettingIcon variant="green">
+              <ListFilter />
+            </SettingIcon>
+          }
+          settingName="unreadFeedVisibility"
+          settingValue={unreadFeedVisibility}
+          options={[
+            {
+              value: "session",
+              label: t("settings.general.unreadFeedVisibilitySession"),
+            },
+            {
+              value: "strict",
+              label: t("settings.general.unreadFeedVisibilityStrict"),
+            },
+            {
+              value: "all",
+              label: t("settings.general.unreadFeedVisibilityAll"),
+            },
+          ]}
         />
         <Separator />
         <SwitchItem

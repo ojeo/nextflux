@@ -5,7 +5,7 @@ import {
   ContextMenuTrigger,
   ContextMenuItem,
 } from "@/components/ui/context-menu";
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { Ripple } from "@/components/ui/ripple";
 import { Clock, ArrowUpFromLine, Star, Circle, CircleDot } from "lucide-react";
 import {
@@ -29,6 +29,7 @@ import { useTranslation } from "react-i18next";
 export default function ArticleCard({ article }) {
   const { t } = useTranslation();
   const navigate = useNavigate();
+  const location = useLocation();
   const { articleId } = useParams();
   const cardRef = useRef(null);
   const $feeds = useStore(feeds);
@@ -89,7 +90,8 @@ export default function ArticleCard({ article }) {
     };
   }, [article, markAsReadOnScroll]);
   const handleArticleClick = async (article) => {
-    const basePath = window.location.pathname.split("/article/")[0];
+    // useLocation() is already relative to the router basename.
+    const basePath = location.pathname.split("/article/")[0];
     const toUrl =
       basePath === "/"
         ? `/article/${article.id}`

@@ -77,6 +77,7 @@ export default {
   },
   feed: {
     feedUrl: "Feed URL",
+    readDone: "All caught up",
     feedTitle: "Title",
     feedCategory: "Category",
     feedCrawler: "Fetch original content",
@@ -114,6 +115,10 @@ export default {
   sidebar: {
     addFeed: "New Feed",
     addCategory: "New category",
+    cleanReadFeeds: "Clean read feeds",
+    cleanReadFeedsDescription:
+      "Remove read feeds that are not currently protected from this sidebar session",
+    noReadFeedsToClean: "No read feeds to clean",
     categoryName: "Title",
     categoryNamePlaceholder: "Please enter category title",
     categoryNameRequired: "Please enter category title",
@@ -315,6 +320,12 @@ export default {
       sync1hour: "Every hour",
       feeds: "FEEDS",
       showHiddenFeeds: "Show hidden feeds",
+      unreadFeedVisibility: "Unread feed visibility",
+      unreadFeedVisibilityDescription:
+        "Keep feeds in the sidebar after their unread count reaches zero. Only applies to the unread view.",
+      unreadFeedVisibilitySession: "Keep read feeds",
+      unreadFeedVisibilityStrict: "Hide read feeds immediately",
+      unreadFeedVisibilityAll: "Show all feeds",
       defaultExpandCategory: "Expand categories by default",
       articleList: "ARTICLE LIST",
       sortItems: "Sort items",
@@ -398,6 +409,15 @@ export default {
       lineHeight: "Line height",
       fontSize: "Font size",
       maxWidth: "Max width",
+      readingWidth: "READING WIDTH",
+      widthMode: "Width mode",
+      widthModeFluid: "Adaptive",
+      widthModePercent: "Percent",
+      widthModeFixed: "Fixed",
+      widthModeDescription:
+        "Adaptive fills the available reading area. Percent and fixed modes center the column at the chosen limit.",
+      widthPercent: "Width ratio",
+      maxWidthPx: "Max width",
       articleTitle: "TITLE",
       titleAlign: "Alignment",
       titleFontSize: "Size",

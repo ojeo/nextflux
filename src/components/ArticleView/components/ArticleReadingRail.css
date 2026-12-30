@@ -104,9 +104,9 @@
     display: block;
   }
 
-  .article-reader-panel.has-reading-rail .article-view-content {
+  .article-reader-panel.has-reading-rail .article-transition-content {
     /* Reserve equal gutters so the rail does not shift the article's center. */
-    width: calc(100% - 112px);
+    padding-inline: 56px;
   }
 }
 

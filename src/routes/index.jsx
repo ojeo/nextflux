@@ -6,6 +6,9 @@ import ErrorPage from "@/pages/ErrorPage";
 import ProtectedRoute from "@/components/ProtectedRoute";
 
 const routerConfig = {
+  // BASE_URL is "/" for root/desktop builds and "/<repo>/" for Pages.
+  // React Router expects the basename without a trailing slash.
+  basename: import.meta.env.BASE_URL.replace(/\/+$/, "") || "/",
   future: {
     v7_startTransition: true,
     v7_relativeSplatPath: true,

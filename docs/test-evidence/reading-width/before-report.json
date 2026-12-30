@@ -1,0 +1,4878 @@
+{
+  "phase": "before",
+  "label": "before",
+  "generatedAt": "2026-12-30T10:05:00.444Z",
+  "browser": {
+    "product": "Chrome/159.0.8154.113",
+    "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "baseSettings": {
+    "lineHeight": 1.8,
+    "fontSize": 16,
+    "maxWidth": 65,
+    "alignJustify": false,
+    "fontFamily": "system-ui",
+    "titleFontSize": 1.6,
+    "titleAlignType": "left",
+    "interfaceFontSize": "16",
+    "showReadingRail": false,
+    "reduceMotion": true
+  },
+  "scenarios": [
+    {
+      "name": "default-1280",
+      "patch": {},
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1280,
+          "innerHeight": 720,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 678,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 678
+        },
+        "scrollViewport": {
+          "clientWidth": 678,
+          "offsetWidth": 678,
+          "scrollWidth": 678,
+          "clientHeight": 704,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 678
+        },
+        "readingAreaWidth": 678,
+        "wrapper": {
+          "rect": {
+            "x": 628.0625,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 628.0625,
+            "right": 1237.9375,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "34.0625px",
+          "marginRight": "34.0625px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 648.0625,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 648.0625,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 648.0625,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "bodyClientWidth": 1280
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 89.95
+    },
+    {
+      "name": "default-1920",
+      "patch": {},
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "default-2560",
+      "patch": {},
+      "viewport": {
+        "width": 2560,
+        "height": 1440
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 2560,
+          "innerHeight": 1440,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1958,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1958
+        },
+        "scrollViewport": {
+          "clientWidth": 1958,
+          "offsetWidth": 1958,
+          "scrollWidth": 1958,
+          "clientHeight": 1424,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1958,
+          "clientWidth": 1958,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1958,
+          "clientWidth": 1958,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1958
+        },
+        "readingAreaWidth": 1958,
+        "wrapper": {
+          "rect": {
+            "x": 1268.0625,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 1268.0625,
+            "right": 1877.9375,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "674.062px",
+          "marginRight": "674.062px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 1288.0625,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 1288.0625,
+            "right": 1857.9375,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 1288.0625,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 1288.0625,
+            "right": 1857.9375,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 1288.0625,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 1288.0625,
+            "right": 1857.9375,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 2560,
+          "clientWidth": 2560,
+          "bodyScrollWidth": 2560,
+          "bodyClientWidth": 2560
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 31.15
+    },
+    {
+      "name": "maxwidth-50-1920",
+      "patch": {
+        "maxWidth": 50
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 50,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 5387,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 1018.421875,
+            "y": 60,
+            "width": 469.140625,
+            "height": 5335.015625,
+            "left": 1018.421875,
+            "right": 1487.5625,
+            "top": 60,
+            "bottom": 5395.015625
+          },
+          "width": 469.140625,
+          "clientWidth": 469,
+          "cssWidth": "469.141px",
+          "maxWidth": "469.141px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "424.438px",
+          "marginRight": "424.438px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 1038.421875,
+            "y": 200.984375,
+            "width": 429.140625,
+            "height": 5098.03125,
+            "left": 1038.421875,
+            "right": 1467.5625,
+            "top": 200.984375,
+            "bottom": 5299.015625
+          },
+          "width": 429.140625,
+          "clientWidth": 429,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 1038.421875,
+            "y": 247.640625,
+            "width": 429.140625,
+            "height": 115.1875,
+            "left": 1038.421875,
+            "right": 1467.5625,
+            "top": 247.640625,
+            "bottom": 362.828125
+          },
+          "width": 429.140625,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 1038.421875,
+            "y": 108,
+            "width": 429.140625,
+            "height": 31.984375,
+            "left": 1038.421875,
+            "right": 1467.5625,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 469.125,
+            "height": 263.890625,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 429.140625,
+          "scrollWidth": 429,
+          "clientWidth": 429,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 429.140625,
+          "scrollWidth": 1608,
+          "clientWidth": 429,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 469.140625,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 35.59
+    },
+    {
+      "name": "maxwidth-80-1920",
+      "patch": {
+        "maxWidth": 80
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 80,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4752,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 877.671875,
+            "y": 60,
+            "width": 750.625,
+            "height": 4699.765625,
+            "left": 877.671875,
+            "right": 1628.296875,
+            "top": 60,
+            "bottom": 4759.765625
+          },
+          "width": 750.625,
+          "clientWidth": 751,
+          "cssWidth": "750.625px",
+          "maxWidth": "750.625px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "283.688px",
+          "marginRight": "283.703px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 897.671875,
+            "y": 200.984375,
+            "width": 710.625,
+            "height": 4462.78125,
+            "left": 897.671875,
+            "right": 1608.296875,
+            "top": 200.984375,
+            "bottom": 4663.765625
+          },
+          "width": 710.625,
+          "clientWidth": 711,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 897.671875,
+            "y": 247.640625,
+            "width": 710.625,
+            "height": 86.390625,
+            "left": 897.671875,
+            "right": 1608.296875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 710.625,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 897.671875,
+            "y": 108,
+            "width": 710.625,
+            "height": 31.984375,
+            "left": 897.671875,
+            "right": 1608.296875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 750.609375,
+            "height": 422.21875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 710.625,
+          "scrollWidth": 711,
+          "clientWidth": 711,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 710.625,
+          "scrollWidth": 1608,
+          "clientWidth": 711,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 750.625,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 56.95
+    },
+    {
+      "name": "fontsize-14-1920",
+      "patch": {
+        "fontSize": 14
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 14,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4231,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4178.96875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4238.96875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 197,
+            "width": 569.875,
+            "height": 3945.96875,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 197,
+            "bottom": 4142.96875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "14px",
+          "lineHeight": "25.2px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-sm"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 237.5,
+            "width": 569.875,
+            "height": 75.609375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 237.5,
+            "bottom": 313.109375
+          },
+          "width": 569.875,
+          "fontSize": "14px",
+          "lineHeight": "25.2px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 28,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 136
+          },
+          "fontSize": "22.4px",
+          "lineHeight": "28px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "17.5px",
+          "lineHeight": "24.5px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1347,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "fontsize-16-1920",
+      "patch": {
+        "fontSize": 16
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "fontsize-18-1920",
+      "patch": {
+        "fontSize": 18
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 18,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 6011,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 5959.1875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 6019.1875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 204.984375,
+            "width": 569.875,
+            "height": 5718.203125,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 204.984375,
+            "bottom": 5923.1875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "18px",
+          "lineHeight": "32.4px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-lg"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 258.96875,
+            "width": 569.875,
+            "height": 129.625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 258.96875,
+            "bottom": 388.59375
+          },
+          "width": 569.875,
+          "fontSize": "18px",
+          "lineHeight": "32.4px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 35.984375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 143.984375
+          },
+          "fontSize": "28.8px",
+          "lineHeight": "36px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "22.5px",
+          "lineHeight": "29.9999px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1877,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "fontsize-20-1920",
+      "patch": {
+        "fontSize": 20
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 20,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 6492,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 6439.875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 6499.875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 209,
+            "width": 569.875,
+            "height": 6194.875,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 209,
+            "bottom": 6403.875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "20px",
+          "lineHeight": "36px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-xl"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 258.984375,
+            "width": 569.875,
+            "height": 144,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 258.984375,
+            "bottom": 402.984375
+          },
+          "width": 569.875,
+          "fontSize": "20px",
+          "lineHeight": "36px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 40,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 148
+          },
+          "fontSize": "32px",
+          "lineHeight": "40px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "25px",
+          "lineHeight": "27.7777px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 2132,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "fontsize-22-1920",
+      "patch": {
+        "fontSize": 22
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 22,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 8740,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 8688.375,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 8748.375
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 257,
+            "width": 569.875,
+            "height": 8395.375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 257,
+            "bottom": 8652.375
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "24px",
+          "lineHeight": "43.2px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-2xl"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 314.46875,
+            "width": 569.875,
+            "height": 216.015625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 314.46875,
+            "bottom": 530.484375
+          },
+          "width": 569.875,
+          "fontSize": "24px",
+          "lineHeight": "43.2px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 88,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 196
+          },
+          "fontSize": "35.2px",
+          "lineHeight": "44px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "30px",
+          "lineHeight": "32.4999px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 2207,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "fontsize-24-1920",
+      "patch": {
+        "fontSize": 24
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 24,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 8748,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 8696.375,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 8756.375
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 265,
+            "width": 569.875,
+            "height": 8395.375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 265,
+            "bottom": 8660.375
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "24px",
+          "lineHeight": "43.2px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-2xl"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 322.46875,
+            "width": 569.875,
+            "height": 216.015625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 322.46875,
+            "bottom": 538.484375
+          },
+          "width": 569.875,
+          "fontSize": "24px",
+          "lineHeight": "43.2px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 96,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 204
+          },
+          "fontSize": "38.4px",
+          "lineHeight": "48px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "30px",
+          "lineHeight": "32.4999px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 2207,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "interface-14-1920",
+      "patch": {
+        "interfaceFontSize": "14"
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "14px",
+          "bodyFontSize": "14px",
+          "interfaceFontSize": "14px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "14",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1319.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1319.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1319,
+          "offsetWidth": 1319,
+          "scrollWidth": 1319,
+          "clientHeight": 1066,
+          "scrollHeight": 4097,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1319.015625,
+          "clientWidth": 1319,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1319.015625,
+          "clientWidth": 1319,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1319
+        },
+        "readingAreaWidth": 1319,
+        "wrapper": {
+          "rect": {
+            "x": 986.671875,
+            "y": 52.5,
+            "width": 533.640625,
+            "height": 4051.546875,
+            "left": 986.671875,
+            "right": 1520.3125,
+            "top": 52.5,
+            "bottom": 4104.046875
+          },
+          "width": 533.640625,
+          "clientWidth": 534,
+          "cssWidth": "533.641px",
+          "maxWidth": "533.647px",
+          "paddingLeft": "17.5px",
+          "paddingRight": "17.5px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "392.688px",
+          "marginRight": "392.688px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 1004.171875,
+            "y": 179.984375,
+            "width": 498.640625,
+            "height": 3840.0625,
+            "left": 1004.171875,
+            "right": 1502.8125,
+            "top": 179.984375,
+            "bottom": 4020.046875
+          },
+          "width": 498.640625,
+          "clientWidth": 499,
+          "fontSize": "14px",
+          "lineHeight": "25.2px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 1004.171875,
+            "y": 220.8125,
+            "width": 498.640625,
+            "height": 75.609375,
+            "left": 1004.171875,
+            "right": 1502.8125,
+            "top": 220.8125,
+            "bottom": 296.421875
+          },
+          "width": 498.640625,
+          "fontSize": "14px",
+          "lineHeight": "25.2px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 1004.171875,
+            "y": 94.5,
+            "width": 498.640625,
+            "height": 31.984375,
+            "left": 1004.171875,
+            "right": 1502.8125,
+            "top": 94.5,
+            "bottom": 126.484375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "17.5px",
+          "lineHeight": "23.3333px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 533.625,
+            "height": 300.171875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 498.640625,
+          "scrollWidth": 499,
+          "clientWidth": 499,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 498.640625,
+          "scrollWidth": 1406,
+          "clientWidth": 499,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 533.640625,
+          "maxWidth": "calc(100% + 35px)",
+          "marginLeft": "-17.5px",
+          "marginRight": "-17.5px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 40.46
+    },
+    {
+      "name": "interface-18-1920",
+      "patch": {
+        "interfaceFontSize": "18"
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "18px",
+          "bodyFontSize": "18px",
+          "interfaceFontSize": "18px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "18",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1317.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1317.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1317,
+          "offsetWidth": 1317,
+          "scrollWidth": 1317,
+          "clientHeight": 1062,
+          "scrollHeight": 5237,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1317.015625,
+          "clientWidth": 1317,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1317.015625,
+          "clientWidth": 1317,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1317
+        },
+        "readingAreaWidth": 1317,
+        "wrapper": {
+          "rect": {
+            "x": 909.4375,
+            "y": 67.5,
+            "width": 686.109375,
+            "height": 5178.21875,
+            "left": 909.4375,
+            "right": 1595.546875,
+            "top": 67.5,
+            "bottom": 5245.71875
+          },
+          "width": 686.109375,
+          "clientWidth": 686,
+          "cssWidth": "686.109px",
+          "maxWidth": "686.118px",
+          "paddingLeft": "22.5px",
+          "paddingRight": "22.5px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "315.453px",
+          "marginRight": "315.453px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 931.9375,
+            "y": 221.984375,
+            "width": 641.109375,
+            "height": 4915.734375,
+            "left": 931.9375,
+            "right": 1573.046875,
+            "top": 221.984375,
+            "bottom": 5137.71875
+          },
+          "width": 641.109375,
+          "clientWidth": 641,
+          "fontSize": "18px",
+          "lineHeight": "32.4px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 931.9375,
+            "y": 274.46875,
+            "width": 641.109375,
+            "height": 97.21875,
+            "left": 931.9375,
+            "right": 1573.046875,
+            "top": 274.46875,
+            "bottom": 371.6875
+          },
+          "width": 641.109375,
+          "fontSize": "18px",
+          "lineHeight": "32.4px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 931.9375,
+            "y": 121.5,
+            "width": 641.109375,
+            "height": 31.984375,
+            "left": 931.9375,
+            "right": 1573.046875,
+            "top": 121.5,
+            "bottom": 153.484375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "22.5px",
+          "lineHeight": "29.9999px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 686.078125,
+            "height": 385.921875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 641.109375,
+          "scrollWidth": 641,
+          "clientWidth": 641,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 641.109375,
+          "scrollWidth": 1809,
+          "clientWidth": 641,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 686.109375,
+          "maxWidth": "calc(100% + 45px)",
+          "marginLeft": "-22.5px",
+          "marginRight": "-22.5px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 52.1
+    },
+    {
+      "name": "title-2-1920",
+      "patch": {
+        "titleFontSize": 2
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 2,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4674,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4622.234375,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4682.234375
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 209,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 209,
+            "bottom": 4586.234375
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 255.65625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 255.65625,
+            "bottom": 342.046875
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 40,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 148
+          },
+          "fontSize": "32px",
+          "lineHeight": "40px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "rail-on-1920",
+      "patch": {
+        "showReadingRail": true
+      },
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": true,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0 has-reading-rail"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": true,
+          "display": "block",
+          "rect": {
+            "x": 605.984375,
+            "y": 379,
+            "width": 52,
+            "height": 370,
+            "left": 605.984375,
+            "right": 657.984375,
+            "top": 379,
+            "bottom": 749
+          },
+          "right": 657.984375
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 46.27
+    },
+    {
+      "name": "expanded-1920",
+      "patch": {},
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1920,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1920
+        },
+        "scrollViewport": {
+          "clientWidth": 1920,
+          "offsetWidth": 1920,
+          "scrollWidth": 1920,
+          "clientHeight": 1080,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1920,
+          "clientWidth": 1920,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1920,
+          "clientWidth": 1920,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1920
+        },
+        "readingAreaWidth": 1920,
+        "wrapper": {
+          "rect": {
+            "x": 655.0625,
+            "y": 52,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 655.0625,
+            "right": 1264.9375,
+            "top": 52,
+            "bottom": 4666.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "655.062px",
+          "marginRight": "655.062px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 675.0625,
+            "y": 192.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 675.0625,
+            "right": 1244.9375,
+            "top": 192.984375,
+            "bottom": 4570.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 675.0625,
+            "y": 239.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 675.0625,
+            "right": 1244.9375,
+            "top": 239.640625,
+            "bottom": 326.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 675.0625,
+            "y": 100,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 675.0625,
+            "right": 1244.9375,
+            "top": 100,
+            "bottom": 131.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": true,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      },
+      "expectedWidth": null,
+      "widthDelta": null,
+      "utilizationPercent": 31.76
+    }
+  ],
+  "assertions": [],
+  "pageErrors": [
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:60186/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:60186/assets/bootstrap-kdj2UxG1.js:28:141524"
+  ],
+  "seed": {
+    "dbName": "minifluxReader:%5B%22http%3A%2F%2F127.0.0.1%3A9%22%2C%221%22%5D",
+    "contentLength": 5545
+  },
+  "liveResize": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1280,
+          "innerHeight": 720,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 678,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 678
+        },
+        "scrollViewport": {
+          "clientWidth": 678,
+          "offsetWidth": 678,
+          "scrollWidth": 678,
+          "clientHeight": 704,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 678
+        },
+        "readingAreaWidth": 678,
+        "wrapper": {
+          "rect": {
+            "x": 628.0625,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 628.0625,
+            "right": 1237.9375,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "34.0625px",
+          "marginRight": "34.0625px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 648.0625,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 648.0625,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 648.0625,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "bodyClientWidth": 1280
+        },
+        "readerHorizontalOverflow": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1920,
+          "innerHeight": 1080,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1318.015625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1318.015625
+        },
+        "scrollViewport": {
+          "clientWidth": 1318,
+          "offsetWidth": 1318,
+          "scrollWidth": 1318,
+          "clientHeight": 1064,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1318.015625,
+          "clientWidth": 1318,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1318
+        },
+        "readingAreaWidth": 1318,
+        "wrapper": {
+          "rect": {
+            "x": 948.046875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 948.046875,
+            "right": 1557.921875,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "354.062px",
+          "marginRight": "354.078px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 968.046875,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 968.046875,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 968.046875,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 968.046875,
+            "right": 1537.921875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "bodyClientWidth": 1920
+        },
+        "readerHorizontalOverflow": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 2560,
+        "height": 1440
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 2560,
+          "innerHeight": 1440,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 1957.765625,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 1957.765625
+        },
+        "scrollViewport": {
+          "clientWidth": 1958,
+          "offsetWidth": 1958,
+          "scrollWidth": 1958,
+          "clientHeight": 1424,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 1957.765625,
+          "clientWidth": 1958,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 1957.765625,
+          "clientWidth": 1958,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 1958
+        },
+        "readingAreaWidth": 1958,
+        "wrapper": {
+          "rect": {
+            "x": 1268.171875,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 1268.171875,
+            "right": 1878.046875,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "673.938px",
+          "marginRight": "673.953px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 1288.171875,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 1288.171875,
+            "right": 1858.046875,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 1288.171875,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 1288.171875,
+            "right": 1858.046875,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 1288.171875,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 1288.171875,
+            "right": 1858.046875,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 2560,
+          "clientWidth": 2560,
+          "bodyScrollWidth": 2560,
+          "bodyClientWidth": 2560
+        },
+        "readerHorizontalOverflow": false
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "measurement": {
+        "viewport": {
+          "innerWidth": 1280,
+          "innerHeight": 720,
+          "devicePixelRatio": 1,
+          "rootFontSize": "16px",
+          "bodyFontSize": "16px",
+          "interfaceFontSize": "16px"
+        },
+        "settings": {
+          "lineHeight": 1.8,
+          "fontSize": 16,
+          "maxWidth": 65,
+          "alignJustify": false,
+          "fontFamily": "system-ui",
+          "titleFontSize": 1.6,
+          "titleAlignType": "left",
+          "feedIconShape": "square",
+          "useGrayIcon": false,
+          "sortDirection": "desc",
+          "sortField": "published_at",
+          "showHiddenFeeds": false,
+          "markAsReadOnScroll": false,
+          "readSessionCleanup": "onRefresh",
+          "useThirdPartyMediaPlayer": false,
+          "cardImageSize": "large",
+          "showFavicon": true,
+          "titleLines": 2,
+          "textPreviewLines": 2,
+          "showReadingTime": true,
+          "autoHideToolbar": false,
+          "showReadingRail": false,
+          "syncInterval": "15",
+          "showLineNumbers": false,
+          "forceDarkCodeTheme": false,
+          "defaultExpandCategory": false,
+          "showUnreadByDefault": false,
+          "reduceMotion": true,
+          "interfaceFontSize": "16",
+          "aiApiKey": "",
+          "aiBaseUrl": "https://api.openai.com/v1",
+          "aiModel": "gpt-4o-mini",
+          "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+        },
+        "panel": {
+          "width": 678,
+          "className": "article-reader-panel relative h-full w-full min-w-0"
+        },
+        "scrollArea": {
+          "width": 678
+        },
+        "scrollViewport": {
+          "clientWidth": 678,
+          "offsetWidth": 678,
+          "scrollWidth": 678,
+          "clientHeight": 704,
+          "scrollHeight": 4666,
+          "scrollTop": 0,
+          "scrollLeft": 0
+        },
+        "scrollContent": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "transition": {
+          "width": 678,
+          "clientWidth": 678,
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "contentWidth": 678
+        },
+        "readingAreaWidth": 678,
+        "wrapper": {
+          "rect": {
+            "x": 628.0625,
+            "y": 60,
+            "width": 609.875,
+            "height": 4614.21875,
+            "left": 628.0625,
+            "right": 1237.9375,
+            "top": 60,
+            "bottom": 4674.21875
+          },
+          "width": 609.875,
+          "clientWidth": 610,
+          "cssWidth": "609.875px",
+          "maxWidth": "609.883px",
+          "paddingLeft": "20px",
+          "paddingRight": "20px",
+          "boxSizing": "border-box",
+          "fontFamily": "system-ui",
+          "transform": "none",
+          "marginLeft": "34.0625px",
+          "marginRight": "34.0625px"
+        },
+        "articleContent": {
+          "rect": {
+            "x": 648.0625,
+            "y": 200.984375,
+            "width": 569.875,
+            "height": 4377.234375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 200.984375,
+            "bottom": 4578.21875
+          },
+          "width": 569.875,
+          "clientWidth": 570,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "transform": "none",
+          "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+        },
+        "paragraph": {
+          "rect": {
+            "x": 648.0625,
+            "y": 247.640625,
+            "width": 569.875,
+            "height": 86.390625,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 247.640625,
+            "bottom": 334.03125
+          },
+          "width": 569.875,
+          "fontSize": "16px",
+          "lineHeight": "28.8px",
+          "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+        },
+        "title": {
+          "rect": {
+            "x": 648.0625,
+            "y": 108,
+            "width": 569.875,
+            "height": 31.984375,
+            "left": 648.0625,
+            "right": 1217.9375,
+            "top": 108,
+            "bottom": 139.984375
+          },
+          "fontSize": "25.6px",
+          "lineHeight": "32px",
+          "text": "NF-UI-001 自适应阅读宽度测试文章"
+        },
+        "h2": {
+          "fontSize": "20px",
+          "lineHeight": "26.6666px"
+        },
+        "rail": {
+          "exists": false,
+          "display": null,
+          "rect": null,
+          "right": null
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:60186/__test/small.svg",
+            "width": 120,
+            "height": 60,
+            "naturalWidth": 120,
+            "naturalHeight": 60,
+            "complete": true
+          },
+          {
+            "src": "http://127.0.0.1:60186/__test/wide.svg",
+            "width": 609.859375,
+            "height": 343.046875,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "complete": true
+          }
+        ],
+        "table": {
+          "width": 569.875,
+          "scrollWidth": 570,
+          "clientWidth": 570,
+          "display": "table",
+          "overflowX": "visible"
+        },
+        "pre": {
+          "width": 569.875,
+          "scrollWidth": 1608,
+          "clientWidth": 570,
+          "overflowX": "auto"
+        },
+        "iframe": {
+          "width": 609.875,
+          "maxWidth": "calc(100% + 40px)",
+          "marginLeft": "-20px",
+          "marginRight": "-20px"
+        },
+        "expanded": false,
+        "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+        "pathname": "/article/1",
+        "doc": {
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "bodyClientWidth": 1280
+        },
+        "readerHorizontalOverflow": false
+      }
+    }
+  ],
+  "liveDrag": {
+    "before": {
+      "viewport": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "devicePixelRatio": 1,
+        "rootFontSize": "16px",
+        "bodyFontSize": "16px",
+        "interfaceFontSize": "16px"
+      },
+      "settings": {
+        "lineHeight": 1.8,
+        "fontSize": 16,
+        "maxWidth": 65,
+        "alignJustify": false,
+        "fontFamily": "system-ui",
+        "titleFontSize": 1.6,
+        "titleAlignType": "left",
+        "feedIconShape": "square",
+        "useGrayIcon": false,
+        "sortDirection": "desc",
+        "sortField": "published_at",
+        "showHiddenFeeds": false,
+        "markAsReadOnScroll": false,
+        "readSessionCleanup": "onRefresh",
+        "useThirdPartyMediaPlayer": false,
+        "cardImageSize": "large",
+        "showFavicon": true,
+        "titleLines": 2,
+        "textPreviewLines": 2,
+        "showReadingTime": true,
+        "autoHideToolbar": false,
+        "showReadingRail": false,
+        "syncInterval": "15",
+        "showLineNumbers": false,
+        "forceDarkCodeTheme": false,
+        "defaultExpandCategory": false,
+        "showUnreadByDefault": false,
+        "reduceMotion": true,
+        "interfaceFontSize": "16",
+        "aiApiKey": "",
+        "aiBaseUrl": "https://api.openai.com/v1",
+        "aiModel": "gpt-4o-mini",
+        "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+      },
+      "panel": {
+        "width": 1318.015625,
+        "className": "article-reader-panel relative h-full w-full min-w-0"
+      },
+      "scrollArea": {
+        "width": 1318.015625
+      },
+      "scrollViewport": {
+        "clientWidth": 1318,
+        "offsetWidth": 1318,
+        "scrollWidth": 1318,
+        "clientHeight": 1064,
+        "scrollHeight": 4666,
+        "scrollTop": 0,
+        "scrollLeft": 0
+      },
+      "scrollContent": {
+        "width": 1318.015625,
+        "clientWidth": 1318,
+        "paddingLeft": "0px",
+        "paddingRight": "0px"
+      },
+      "transition": {
+        "width": 1318.015625,
+        "clientWidth": 1318,
+        "paddingLeft": "0px",
+        "paddingRight": "0px",
+        "contentWidth": 1318
+      },
+      "readingAreaWidth": 1318,
+      "wrapper": {
+        "rect": {
+          "x": 948.046875,
+          "y": 60,
+          "width": 609.875,
+          "height": 4614.21875,
+          "left": 948.046875,
+          "right": 1557.921875,
+          "top": 60,
+          "bottom": 4674.21875
+        },
+        "width": 609.875,
+        "clientWidth": 610,
+        "cssWidth": "609.875px",
+        "maxWidth": "609.883px",
+        "paddingLeft": "20px",
+        "paddingRight": "20px",
+        "boxSizing": "border-box",
+        "fontFamily": "system-ui",
+        "transform": "none",
+        "marginLeft": "354.062px",
+        "marginRight": "354.078px"
+      },
+      "articleContent": {
+        "rect": {
+          "x": 968.046875,
+          "y": 200.984375,
+          "width": 569.875,
+          "height": 4377.234375,
+          "left": 968.046875,
+          "right": 1537.921875,
+          "top": 200.984375,
+          "bottom": 4578.21875
+        },
+        "width": 569.875,
+        "clientWidth": 570,
+        "fontSize": "16px",
+        "lineHeight": "28.8px",
+        "textAlign": "left",
+        "transform": "none",
+        "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+      },
+      "paragraph": {
+        "rect": {
+          "x": 968.046875,
+          "y": 247.640625,
+          "width": 569.875,
+          "height": 86.390625,
+          "left": 968.046875,
+          "right": 1537.921875,
+          "top": 247.640625,
+          "bottom": 334.03125
+        },
+        "width": 569.875,
+        "fontSize": "16px",
+        "lineHeight": "28.8px",
+        "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+      },
+      "title": {
+        "rect": {
+          "x": 968.046875,
+          "y": 108,
+          "width": 569.875,
+          "height": 31.984375,
+          "left": 968.046875,
+          "right": 1537.921875,
+          "top": 108,
+          "bottom": 139.984375
+        },
+        "fontSize": "25.6px",
+        "lineHeight": "32px",
+        "text": "NF-UI-001 自适应阅读宽度测试文章"
+      },
+      "h2": {
+        "fontSize": "20px",
+        "lineHeight": "26.6666px"
+      },
+      "rail": {
+        "exists": false,
+        "display": null,
+        "rect": null,
+        "right": null
+      },
+      "images": [
+        {
+          "src": "http://127.0.0.1:60186/__test/small.svg",
+          "width": 120,
+          "height": 60,
+          "naturalWidth": 120,
+          "naturalHeight": 60,
+          "complete": true
+        },
+        {
+          "src": "http://127.0.0.1:60186/__test/wide.svg",
+          "width": 609.859375,
+          "height": 343.046875,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "complete": true
+        }
+      ],
+      "table": {
+        "width": 569.875,
+        "scrollWidth": 570,
+        "clientWidth": 570,
+        "display": "table",
+        "overflowX": "visible"
+      },
+      "pre": {
+        "width": 569.875,
+        "scrollWidth": 1608,
+        "clientWidth": 570,
+        "overflowX": "auto"
+      },
+      "iframe": {
+        "width": 609.875,
+        "maxWidth": "calc(100% + 40px)",
+        "marginLeft": "-20px",
+        "marginRight": "-20px"
+      },
+      "expanded": false,
+      "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+      "pathname": "/article/1",
+      "doc": {
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "bodyClientWidth": 1920
+      },
+      "readerHorizontalOverflow": false
+    },
+    "after": {
+      "viewport": {
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "devicePixelRatio": 1,
+        "rootFontSize": "16px",
+        "bodyFontSize": "16px",
+        "interfaceFontSize": "16px"
+      },
+      "settings": {
+        "lineHeight": 1.8,
+        "fontSize": 16,
+        "maxWidth": 65,
+        "alignJustify": false,
+        "fontFamily": "system-ui",
+        "titleFontSize": 1.6,
+        "titleAlignType": "left",
+        "feedIconShape": "square",
+        "useGrayIcon": false,
+        "sortDirection": "desc",
+        "sortField": "published_at",
+        "showHiddenFeeds": false,
+        "markAsReadOnScroll": false,
+        "readSessionCleanup": "onRefresh",
+        "useThirdPartyMediaPlayer": false,
+        "cardImageSize": "large",
+        "showFavicon": true,
+        "titleLines": 2,
+        "textPreviewLines": 2,
+        "showReadingTime": true,
+        "autoHideToolbar": false,
+        "showReadingRail": false,
+        "syncInterval": "15",
+        "showLineNumbers": false,
+        "forceDarkCodeTheme": false,
+        "defaultExpandCategory": false,
+        "showUnreadByDefault": false,
+        "reduceMotion": true,
+        "interfaceFontSize": "16",
+        "aiApiKey": "",
+        "aiBaseUrl": "https://api.openai.com/v1",
+        "aiModel": "gpt-4o-mini",
+        "aiPrompt": "You are a helpful assistant that summarizes articles concisely. Provide a clear, structured summary in the same language as the article. Format: just plain text, no markdown."
+      },
+      "panel": {
+        "width": 1389.984375,
+        "className": "article-reader-panel relative h-full w-full min-w-0"
+      },
+      "scrollArea": {
+        "width": 1389.984375
+      },
+      "scrollViewport": {
+        "clientWidth": 1390,
+        "offsetWidth": 1390,
+        "scrollWidth": 1390,
+        "clientHeight": 1064,
+        "scrollHeight": 4666,
+        "scrollTop": 0,
+        "scrollLeft": 0
+      },
+      "scrollContent": {
+        "width": 1389.984375,
+        "clientWidth": 1390,
+        "paddingLeft": "0px",
+        "paddingRight": "0px"
+      },
+      "transition": {
+        "width": 1389.984375,
+        "clientWidth": 1390,
+        "paddingLeft": "0px",
+        "paddingRight": "0px",
+        "contentWidth": 1390
+      },
+      "readingAreaWidth": 1390,
+      "wrapper": {
+        "rect": {
+          "x": 912.0625,
+          "y": 60,
+          "width": 609.875,
+          "height": 4614.21875,
+          "left": 912.0625,
+          "right": 1521.9375,
+          "top": 60,
+          "bottom": 4674.21875
+        },
+        "width": 609.875,
+        "clientWidth": 610,
+        "cssWidth": "609.875px",
+        "maxWidth": "609.883px",
+        "paddingLeft": "20px",
+        "paddingRight": "20px",
+        "boxSizing": "border-box",
+        "fontFamily": "system-ui",
+        "transform": "none",
+        "marginLeft": "390.047px",
+        "marginRight": "390.062px"
+      },
+      "articleContent": {
+        "rect": {
+          "x": 932.0625,
+          "y": 200.984375,
+          "width": 569.875,
+          "height": 4377.234375,
+          "left": 932.0625,
+          "right": 1501.9375,
+          "top": 200.984375,
+          "bottom": 4578.21875
+        },
+        "width": 569.875,
+        "clientWidth": 570,
+        "fontSize": "16px",
+        "lineHeight": "28.8px",
+        "textAlign": "left",
+        "transform": "none",
+        "className": "article-content prose max-w-none prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em] prose-base"
+      },
+      "paragraph": {
+        "rect": {
+          "x": 932.0625,
+          "y": 247.640625,
+          "width": 569.875,
+          "height": 86.390625,
+          "left": 932.0625,
+          "right": 1501.9375,
+          "top": 247.640625,
+          "bottom": 334.03125
+        },
+        "width": 569.875,
+        "fontSize": "16px",
+        "lineHeight": "28.8px",
+        "text": "第 1 段：自适应阅读宽度让中文与 English mixed content 都能充分利用阅读"
+      },
+      "title": {
+        "rect": {
+          "x": 932.0625,
+          "y": 108,
+          "width": 569.875,
+          "height": 31.984375,
+          "left": 932.0625,
+          "right": 1501.9375,
+          "top": 108,
+          "bottom": 139.984375
+        },
+        "fontSize": "25.6px",
+        "lineHeight": "32px",
+        "text": "NF-UI-001 自适应阅读宽度测试文章"
+      },
+      "h2": {
+        "fontSize": "20px",
+        "lineHeight": "26.6666px"
+      },
+      "rail": {
+        "exists": false,
+        "display": null,
+        "rect": null,
+        "right": null
+      },
+      "images": [
+        {
+          "src": "http://127.0.0.1:60186/__test/small.svg",
+          "width": 120,
+          "height": 60,
+          "naturalWidth": 120,
+          "naturalHeight": 60,
+          "complete": true
+        },
+        {
+          "src": "http://127.0.0.1:60186/__test/wide.svg",
+          "width": 609.859375,
+          "height": 343.046875,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "complete": true
+        }
+      ],
+      "table": {
+        "width": 569.875,
+        "scrollWidth": 570,
+        "clientWidth": 570,
+        "display": "table",
+        "overflowX": "visible"
+      },
+      "pre": {
+        "width": 569.875,
+        "scrollWidth": 1608,
+        "clientWidth": 570,
+        "overflowX": "auto"
+      },
+      "iframe": {
+        "width": 609.875,
+        "maxWidth": "calc(100% + 40px)",
+        "marginLeft": "-20px",
+        "marginRight": "-20px"
+      },
+      "expanded": false,
+      "articleTitleText": "NF-UI-001 自适应阅读宽度测试文章",
+      "pathname": "/article/1",
+      "doc": {
+        "scrollWidth": 1920,
+        "clientWidth": 1920,
+        "bodyScrollWidth": 1920,
+        "bodyClientWidth": 1920
+      },
+      "readerHorizontalOverflow": false
+    }
+  },
+  "settingsUi": {
+    "initial": {
+      "outputs": [
+        "1.6",
+        "1.8",
+        "16",
+        "65"
+      ],
+      "hasWidthMode": false,
+      "buttons": [
+        "General",
+        "Appearance",
+        "Reading",
+        "AI",
+        "Data",
+        "Shortcuts",
+        "About",
+        "System UIAa▼",
+        "Reset"
+      ]
+    }
+  }
+}

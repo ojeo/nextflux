@@ -7,18 +7,26 @@ const choices = {
   feedIconShape: ["circle", "square"],
   sortDirection: ["asc", "desc"],
   sortField: ["published_at", "created_at"],
+  unreadFeedVisibility: ["session", "strict", "all"],
   cardImageSize: ["none", "small", "large"],
   syncInterval: ["0", "5", "15", "30", "60"],
   interfaceFontSize: ["14", "16", "18"],
   readSessionCleanup: ["immediate", "onLeave", "onRefresh"],
+  readingWidthMode: ["fluid", "percent", "fixed"],
 };
 const ranges = {
   lineHeight: [1.2, 2.5],
   fontSize: [14, 24],
   maxWidth: [50, 80],
+  readingWidthPercent: [50, 100],
+  readingMaxWidthPx: [400, 2400],
   titleFontSize: [1, 3],
   titleLines: [0, 5],
   textPreviewLines: [0, 5],
+};
+const steps = {
+  readingWidthPercent: 5,
+  readingMaxWidthPx: 50,
 };
 const isRecord = (value) =>
   value !== null && typeof value === "object" && !Array.isArray(value);
@@ -43,12 +51,18 @@ function pickSettings(settings) {
     )
       invalid();
     if (
-      ["titleLines", "textPreviewLines", "fontSize", "maxWidth"].includes(
-        key,
-      ) &&
+      [
+        "titleLines",
+        "textPreviewLines",
+        "fontSize",
+        "maxWidth",
+        "readingWidthPercent",
+        "readingMaxWidthPx",
+      ].includes(key) &&
       !Number.isInteger(value)
     )
       invalid();
+    if (steps[key] && value % steps[key] !== 0) invalid();
     if (typeof value === "string" && value.length > 100_000) invalid();
     if (["fontFamily", "aiModel"].includes(key) && !value.trim()) invalid();
     if (key === "aiBaseUrl") {
@@ -67,6 +81,17 @@ function pickSettings(settings) {
         invalid();
     }
     result[key] = value;
+  }
+  // Backups created before the adaptive width feature only contain the legacy
+  // ch-based maxWidth. Migrate those to the new default fluid mode explicitly
+  // instead of reinterpreting the old number as px or percent.
+  if (
+    !Object.hasOwn(settings, "readingWidthMode") &&
+    Object.hasOwn(settings, "maxWidth")
+  ) {
+    result.readingWidthMode = settingsDefaults.readingWidthMode;
+    result.readingWidthPercent = settingsDefaults.readingWidthPercent;
+    result.readingMaxWidthPx = settingsDefaults.readingMaxWidthPx;
   }
   if (!Object.keys(result).length) invalid();
   return result;

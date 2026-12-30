@@ -226,3 +226,7 @@
 - 完整版 ZIP 解压后启动未单独执行：完整版 EXE 与标准版 EXE 的 SHA-256 相同（标准版已由 E2E 实际运行），完整版仅额外携带 WebView2 Fixed Runtime。
 - 组件级 jsdom 单测未引入；组件交互由真实 EXE 的 E2E 覆盖。
 
+
+## 6. 与 NF-READ-002 的关系
+
+左侧订阅源阅读会话与本文文章阅读会话完全独立：前者按显示模式保留零未读源并支持手动清理，后者按 scope 保留已读文章。详见 [UNREAD_FEED_SESSION.md](UNREAD_FEED_SESSION.md)。

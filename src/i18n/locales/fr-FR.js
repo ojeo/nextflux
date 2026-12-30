@@ -77,6 +77,7 @@ export default {
   },
   feed: {
     feedUrl: "URL du flux",
+    readDone: "Tout est lu",
     feedTitle: "Titre",
     feedCategory: "Catégorie",
     feedCrawler: "Récupérer le contenu original",
@@ -115,6 +116,10 @@ export default {
   sidebar: {
     addFeed: "Nouveau flux",
     addCategory: "Nouvelle catégorie",
+    cleanReadFeeds: "Nettoyer les flux lus",
+    cleanReadFeedsDescription:
+      "Retirer de cette session les flux lus qui ne sont pas protégés",
+    noReadFeedsToClean: "Aucun flux lu à nettoyer",
     categoryName: "Titre",
     categoryNamePlaceholder: "Veuillez entrer le titre de la catégorie",
     categoryNameRequired: "Veuillez entrer le titre de la catégorie",
@@ -315,6 +320,12 @@ export default {
       sync1hour: "Toutes les heures",
       feeds: "FLUX",
       showHiddenFeeds: "Afficher les flux masqués",
+      unreadFeedVisibility: "Visibilité des flux non lus",
+      unreadFeedVisibilityDescription:
+        "Conserver les flux dans la barre latérale une fois leur compteur de non-lus à zéro. S'applique uniquement à la vue non lus.",
+      unreadFeedVisibilitySession: "Conserver les flux lus",
+      unreadFeedVisibilityStrict: "Masquer immédiatement les flux lus",
+      unreadFeedVisibilityAll: "Afficher tous les flux",
       defaultExpandCategory: "Développer les catégories par défaut",
       articleList: "LISTE D'ARTICLES",
       sortItems: "Trier les éléments",
@@ -399,6 +410,15 @@ export default {
       lineHeight: "Hauteur de ligne",
       fontSize: "Taille de police",
       maxWidth: "Largeur maximale",
+      readingWidth: "LARGEUR DE LECTURE",
+      widthMode: "Mode de largeur",
+      widthModeFluid: "Adaptatif",
+      widthModePercent: "Pourcentage",
+      widthModeFixed: "Fixe",
+      widthModeDescription:
+        "Le mode adaptatif remplit l’espace de lecture disponible. Les modes pourcentage et fixe centrent la colonne sur la limite choisie.",
+      widthPercent: "Proportion",
+      maxWidthPx: "Largeur maximale",
       articleTitle: "TITRE",
       titleAlign: "Alignement",
       titleFontSize: "Taille",

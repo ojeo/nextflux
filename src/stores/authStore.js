@@ -17,6 +17,7 @@ import {
 import { isDesktopRuntime } from "../desktop/runtime.js";
 import { desktopLogin, removeDesktopCredential } from "../desktop/http.js";
 import { queueDesktopNotice } from "../desktop/credentials.js";
+import { withAppBase } from "../lib/appBase.js";
 
 export const accountsState = persistentAtom("accounts:v1", emptyAccounts, {
   encode: JSON.stringify,
@@ -66,7 +67,9 @@ function reloadSession(auth, force = false) {
     return;
   transitioning = true;
   stopSession();
-  window.location.replace(isAuthenticated(auth) ? "/" : "/login");
+  window.location.replace(
+    withAppBase(isAuthenticated(auth) ? "/" : "/login"),
+  );
 }
 authState.listen((auth) => reloadSession(auth));
 

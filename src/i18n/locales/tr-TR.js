@@ -78,6 +78,7 @@ export default {
   },
   feed: {
     feedUrl: "Besleme URL'si",
+    readDone: "Tümü okundu",
     feedTitle: "Başlık",
     feedCategory: "Kategori",
     feedCrawler: "Orijinal içeriği çek",
@@ -115,6 +116,10 @@ export default {
   sidebar: {
     addFeed: "Yeni Besleme",
     addCategory: "Yeni kategori",
+    cleanReadFeeds: "Okunan beslemeleri temizle",
+    cleanReadFeedsDescription:
+      "Bu kenar çubuğu oturumunda korunmayan okunmuş beslemeleri kaldır",
+    noReadFeedsToClean: "Temizlenecek okunmuş besleme yok",
     categoryName: "Başlık",
     categoryNamePlaceholder: "Lütfen kategori başlığını girin",
     categoryNameRequired: "Lütfen kategori başlığını girin",
@@ -312,6 +317,12 @@ export default {
       sync1hour: "Her saat",
       feeds: "BESLEMELER",
       showHiddenFeeds: "Gizli beslemeleri göster",
+      unreadFeedVisibility: "Okunmamış besleme görünürlüğü",
+      unreadFeedVisibilityDescription:
+        "Okunmamış sayısı sıfırlandıktan sonra beslemeleri kenar çubuğunda tut. Yalnızca okunmamış görünümünü etkiler.",
+      unreadFeedVisibilitySession: "Okunan beslemeleri koru",
+      unreadFeedVisibilityStrict: "Okunan beslemeleri hemen gizle",
+      unreadFeedVisibilityAll: "Tüm beslemeleri göster",
       defaultExpandCategory: "Kategorileri varsayılan olarak genişlet",
       articleList: "MAKALE LİSTESİ",
       sortItems: "Sıralama",
@@ -395,6 +406,15 @@ export default {
       lineHeight: "Satır yüksekliği",
       fontSize: "Yazı boyutu",
       maxWidth: "Maks genişlik",
+      readingWidth: "OKUMA GENİŞLİĞİ",
+      widthMode: "Genişlik modu",
+      widthModeFluid: "Otomatik",
+      widthModePercent: "Yüzde",
+      widthModeFixed: "Sabit",
+      widthModeDescription:
+        "Otomatik mod kullanılabilir okuma alanını doldurur. Yüzde ve sabit modlar sütunu seçilen sınırda ortalar.",
+      widthPercent: "Genişlik oranı",
+      maxWidthPx: "Maks genişlik",
       articleTitle: "BAŞLIK",
       titleAlign: "Hizalama",
       titleFontSize: "Boyut",

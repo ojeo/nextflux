@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useStore } from "@nanostores/react";
 import { AnimatePresence, motion, MotionConfig } from "framer-motion";
@@ -31,6 +31,10 @@ import ArticleLoading from "./components/ArticleLoading.jsx";
 import ArticleReadingRail from "./components/ArticleReadingRail.jsx";
 import { useReducedMotion } from "@/hooks/useReducedMotion.js";
 import { ScrollArea } from "@/components/ui/scroll-area.jsx";
+import {
+  getReadingWidthStyle,
+  normalizeReadingSettings,
+} from "@/domain/preferences/readingLayout.js";
 function useActiveArticle(articleId) {
   const result = useLiveQuery(async () => {
     if (!articleId) return { articleId, article: null };
@@ -71,6 +75,7 @@ function useActiveArticle(articleId) {
 }
 export default function ArticleView() {
   const navigate = useNavigate();
+  const location = useLocation();
   const { articleId } = useParams();
   const [fullView, setFullView] = useState(false);
   const isExpanded = Boolean(articleId && fullView);
@@ -114,13 +119,26 @@ export default function ArticleView() {
   const {
     lineHeight,
     fontSize,
-    maxWidth,
+    readingWidthMode,
+    readingWidthPercent,
+    readingMaxWidthPx,
     alignJustify,
     fontFamily,
     titleFontSize,
     titleAlignType,
     showReadingRail,
   } = useStore(settingsState);
+  const readingSettings = normalizeReadingSettings({
+    fontSize,
+    lineHeight,
+    fontFamily,
+    titleFontSize,
+    alignJustify,
+    titleAlignType,
+    readingWidthMode,
+    readingWidthPercent,
+    readingMaxWidthPx,
+  });
   const reduceMotion = useReducedMotion();
   const scrollAreaRef = useRef(null);
   const previousExpansion = useRef(isExpanded);
@@ -225,23 +243,23 @@ export default function ArticleView() {
                             </div>
                           ) : article ? (
                             <div
-                              className="article-view-content px-5 pt-5 pb-20 w-full mx-auto"
+                              className="article-view-content px-5 pt-5 pb-20 w-full min-w-0 mx-auto"
                               style={{
-                                maxWidth: `${maxWidth}ch`,
-                                fontFamily,
+                                ...getReadingWidthStyle(readingSettings),
+                                fontFamily: readingSettings.fontFamily,
                               }}
                             >
                               <ArticleHeader
                                 article={article}
-                                fontSize={fontSize}
-                                titleAlignType={titleAlignType}
-                                titleFontSize={titleFontSize}
+                                fontSize={readingSettings.fontSize}
+                                titleAlignType={readingSettings.titleAlignType}
+                                titleFontSize={readingSettings.titleFontSize}
                               />
                               <ArticleBody
                                 article={article}
-                                alignJustify={alignJustify}
-                                fontSize={fontSize}
-                                lineHeight={lineHeight}
+                                alignJustify={readingSettings.alignJustify}
+                                fontSize={readingSettings.fontSize}
+                                lineHeight={readingSettings.lineHeight}
                               />
                             </div>
                           ) : loading ? (
@@ -256,9 +274,7 @@ export default function ArticleView() {
                                 variant="secondary"
                                 onClick={() =>
                                   navigate(
-                                    getArticleBasePath(
-                                      window.location.pathname,
-                                    ),
+                                    getArticleBasePath(location.pathname),
                                   )
                                 }
                               >

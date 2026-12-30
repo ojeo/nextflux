@@ -21,7 +21,7 @@ export default function ArticleTransition({
       animate="visible"
       exit="exit"
       variants={reduceMotion ? reducedArticleMotion : articleMotion}
-      className="w-full min-w-0 min-h-[calc(100dvh-4rem)]"
+      className="article-transition-content w-full min-w-0 min-h-[calc(100dvh-4rem)]"
     >
       {children}
     </motion.div>

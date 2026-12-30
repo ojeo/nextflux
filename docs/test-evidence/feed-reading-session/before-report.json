@@ -1,0 +1,163 @@
+{
+  "phase": "before",
+  "generatedAt": "2026-12-30T10:42:13.770Z",
+  "browser": {
+    "product": "Chrome/159.0.8154.113",
+    "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "mock": {
+    "origin": "http://127.0.0.1:18093",
+    "baseUrl": "http://127.0.0.1:18093/miniflux"
+  },
+  "assertions": [
+    {
+      "name": "baseline: both feeds and categories are visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "baseline: zero-unread feed 101 disappears",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "baseline: category Tech disappears with its last visible feed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "baseline: real unread counts are zero for feed 101",
+      "ok": true,
+      "detail": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "baseline: both feeds disappear after all unread are read",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "baseline: both categories disappear after all unread are read",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "steps": [
+    {
+      "name": "initial",
+      "sidebar": {
+        "pathname": "/",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "text": "Second Test Feed10",
+            "title": null
+          },
+          {
+            "id": "101",
+            "active": "false",
+            "readDone": null,
+            "text": "Nextflux Test Feed20",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          },
+          {
+            "id": "1",
+            "active": "false",
+            "text": "Tech"
+          }
+        ],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "101": 20,
+          "102": 10
+        },
+        "totalUnread": 30
+      },
+      "server": {
+        "unread": {
+          "101": 20,
+          "102": 10
+        },
+        "totalUnread": 30
+      }
+    },
+    {
+      "name": "feed-101-zero",
+      "sidebar": {
+        "pathname": "/feed/101",
+        "feeds": [
+          {
+            "id": "102",
+            "active": "false",
+            "readDone": null,
+            "text": "Second Test Feed10",
+            "title": null
+          }
+        ],
+        "categories": [
+          {
+            "id": "2",
+            "active": "false",
+            "text": "News"
+          }
+        ],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      },
+      "server": {
+        "unread": {
+          "102": 10
+        },
+        "totalUnread": 10
+      }
+    },
+    {
+      "name": "all-zero",
+      "sidebar": {
+        "pathname": "/feed/102",
+        "feeds": [],
+        "categories": [],
+        "cleanup": null,
+        "totalUnread": null
+      },
+      "db": {
+        "unread": {},
+        "totalUnread": 0
+      },
+      "server": {
+        "unread": {},
+        "totalUnread": 0
+      }
+    }
+  ],
+  "screenshots": [
+    "before-initial.png",
+    "before-feed-zero.png",
+    "before-category-zero.png"
+  ],
+  "pageErrors": [],
+  "ok": true
+}

@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useStore } from "@nanostores/react";
 import {
   activeArticle,
@@ -20,6 +20,7 @@ import { useSidebarNavigation } from "@/hooks/useSidebarNavigation";
 
 export function useHotkeys() {
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const $articles = useStore(filteredArticles);
   const $activeArticle = useStore(activeArticle);
   const $imageGalleryActive = useStore(imageGalleryActive);
@@ -29,7 +30,9 @@ export function useHotkeys() {
   // 获取当前文章在列表中的索引
   const currentIndex = $articles.findIndex((a) => a.id === $activeArticle?.id);
 
-  const basePath = window.location.pathname
+  // Router location is basename-free, so these targets stay valid under a
+  // GitHub Pages sub-path.
+  const basePath = pathname
     .split("/article/")[0]
     .replace(/\/$/, "");
 

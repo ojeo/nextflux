@@ -1,5 +1,5 @@
 import { lazy, Suspense, useMemo } from "react";
-import parse from "html-react-parser";
+import parse, { attributesToProps, domToReact } from "html-react-parser";
 import { PhotoProvider } from "react-photo-view";
 import { useStore } from "@nanostores/react";
 import { settingsState } from "@/stores/settingsStore.js";
@@ -16,7 +16,7 @@ import {
   hasMediaContent,
 } from "@/domain/articles/articleMedia.js";
 import { imageGalleryActive } from "@/stores/articlesStore.js";
-import { cn, getFontSizeClass } from "@/lib/utils.js";
+import { getReadingTypographyStyle } from "@/domain/preferences/readingLayout.js";
 import {
   hasImageContent,
   normalizeCode,
@@ -42,6 +42,7 @@ function replaceArticleNode(
   article,
   enclosures,
   useThirdPartyMediaPlayer,
+  options,
 ) {
   if (node.type !== "tag") return undefined;
   if (node.name === "audio" || node.name === "video") {
@@ -82,6 +83,17 @@ function replaceArticleNode(
       );
     return <Iframe domNode={node} />;
   }
+  if (node.name === "table") {
+    // Wide tables scroll inside their own container so they never widen the
+    // reading panel or require hiding overflow on the whole reader.
+    return (
+      <div className="article-table-scroll" tabIndex={0}>
+        <table {...attributesToProps(node.attribs)}>
+          {domToReact(node.children, options)}
+        </table>
+      </div>
+    );
+  }
   if (node.name !== "pre") return undefined;
   const codeNode = node.children.find(
     (child) => child.type === "tag" && child.name === "code",
@@ -113,28 +125,29 @@ export default function ArticleContent({
   );
   const { content, inlineUrls } = useMemo(() => {
     const inlineUrls = [];
-    const content = parse(sanitizedContent, {
-      replace: (node) => {
-        if (node.name === "audio" || node.name === "video") {
-          const media = getArticleMedia(node);
-          inlineUrls.push(
-            media.src,
-            ...media.sources.map((source) => source.src),
-          );
-        }
-        if (
-          node.name === "iframe" &&
-          resolveMediaSource(node.attribs?.src).adapter !== "native"
-        )
-          inlineUrls.push(node.attribs.src);
-        return replaceArticleNode(
-          node,
-          article,
-          article.enclosures,
-          useThirdPartyMediaPlayer,
+    const options = {};
+    options.replace = (node) => {
+      if (node.name === "audio" || node.name === "video") {
+        const media = getArticleMedia(node);
+        inlineUrls.push(
+          media.src,
+          ...media.sources.map((source) => source.src),
         );
-      },
-    });
+      }
+      if (
+        node.name === "iframe" &&
+        resolveMediaSource(node.attribs?.src).adapter !== "native"
+      )
+        inlineUrls.push(node.attribs.src);
+      return replaceArticleNode(
+        node,
+        article,
+        article.enclosures,
+        useThirdPartyMediaPlayer,
+        options,
+      );
+    };
+    const content = parse(sanitizedContent, options);
     return { content, inlineUrls };
   }, [article, sanitizedContent, useThirdPartyMediaPlayer]);
   const mediaEnclosures = getMediaEnclosures(article.enclosures, inlineUrls);
@@ -170,16 +183,12 @@ export default function ArticleContent({
         speed={() => 300}
       >
         <div
-          className={cn(
-            "article-content prose max-w-none",
-            "prose-pre:rounded-lg prose-pre:shadow-small",
-            "prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em]",
-            getFontSizeClass(fontSize),
-          )}
-          style={{
-            lineHeight: `${lineHeight}em`,
-            textAlign: alignJustify ? "justify" : "left",
-          }}
+          className="article-content prose max-w-none w-full min-w-0 prose-pre:rounded-lg prose-pre:shadow-small prose-h1:text-[1.5em] prose-h2:text-[1.25em] prose-h3:text-[1.125em] prose-h4:text-[1em]"
+          style={getReadingTypographyStyle({
+            fontSize,
+            lineHeight,
+            alignJustify,
+          })}
         >
           {content}
           <Attachments article={article} />

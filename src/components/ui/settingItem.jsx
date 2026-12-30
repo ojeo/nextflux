@@ -71,6 +71,7 @@ export function SliderItem({
   max,
   min,
   step,
+  unit = "",
   description,
 }) {
   return (
@@ -84,6 +85,7 @@ export function SliderItem({
           aria-live="off"
         >
           {settingValue}
+          {unit}
         </output>
       </div>
       <Slider

@@ -21,6 +21,8 @@ import {
   CaseSensitive,
   ListOrdered,
   ListTree,
+  Percent,
+  Ruler,
   SquareCode,
   PanelTop,
   Type,
@@ -148,7 +150,9 @@ export default function Readability() {
   const {
     lineHeight,
     fontSize,
-    maxWidth,
+    readingWidthMode,
+    readingWidthPercent,
+    readingMaxWidthPx,
     alignJustify,
     fontFamily,
     titleFontSize,
@@ -197,6 +201,71 @@ export default function Readability() {
           min={1.0}
           step={0.2}
         />
+      </ItemWrapper>
+      <ItemWrapper title={t("settings.readability.readingWidth")}>
+        <GroupItem
+          label={t("settings.readability.widthMode")}
+          description={t("settings.readability.widthModeDescription")}
+          icon={
+            <SettingIcon variant="purple">
+              <UnfoldHorizontal />
+            </SettingIcon>
+          }
+          settingName="readingWidthMode"
+          settingValue={readingWidthMode}
+          options={[
+            {
+              value: "fluid",
+              label: t("settings.readability.widthModeFluid"),
+            },
+            {
+              value: "percent",
+              label: t("settings.readability.widthModePercent"),
+            },
+            {
+              value: "fixed",
+              label: t("settings.readability.widthModeFixed"),
+            },
+          ]}
+        />
+        {readingWidthMode === "percent" && (
+          <>
+            <Separator />
+            <SliderItem
+              label={t("settings.readability.widthPercent")}
+              icon={
+                <SettingIcon variant="purple">
+                  <Percent />
+                </SettingIcon>
+              }
+              settingName="readingWidthPercent"
+              settingValue={readingWidthPercent}
+              max={100}
+              min={50}
+              step={5}
+              unit="%"
+            />
+          </>
+        )}
+        {readingWidthMode === "fixed" && (
+          <>
+            <Separator />
+            <SliderItem
+              label={t("settings.readability.maxWidthPx")}
+              icon={
+                <SettingIcon variant="purple">
+                  <Ruler />
+                </SettingIcon>
+              }
+              settingName="readingMaxWidthPx"
+              settingValue={readingMaxWidthPx}
+              max={2400}
+              min={400}
+              step={50}
+              unit="px"
+            />
+          </>
+        )}
       </ItemWrapper>
       <ItemWrapper title={t("settings.readability.text")}>
         <FontSelector
@@ -247,20 +316,7 @@ export default function Readability() {
           max={24}
           min={14}
           step={2}
-        />
-        <Separator />
-        <SliderItem
-          label={t("settings.readability.maxWidth")}
-          icon={
-            <SettingIcon variant="purple">
-              <UnfoldHorizontal />
-            </SettingIcon>
-          }
-          settingName="maxWidth"
-          settingValue={maxWidth}
-          max={80}
-          min={50}
-          step={5}
+          unit="px"
         />
       </ItemWrapper>
       <ItemWrapper title={t("settings.readability.toolbars")}>

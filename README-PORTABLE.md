@@ -93,6 +93,9 @@ npm test
 npm run build
 npm run dev
 
+# GitHub Pages 子路径构建（示例仓库名 nextflux；详见 docs/GITHUB_PAGES.md）
+npm run build:pages -- /nextflux/
+
 # 桌面开发（独立数据目录 .desktop-dev-data，debug 构建）
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\dev-windows.ps1
 
@@ -126,10 +129,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build-portable-full.
 - [安全设计](docs/SECURITY.md)
 - [测试报告](docs/TEST_REPORT.md)
 - [桌面版变更记录](docs/CHANGELOG_DESKTOP.md)
+- [GitHub Pages 部署](docs/GITHUB_PAGES.md)
 
 ## 许可与分发注意
 
 上游 `electh/nextflux` 仓库没有 LICENSE 文件，README 仅有非正式许可声明，原文见 `LICENSES/Nextflux-UPSTREAM.md`。公开分发前请确认上游授权。第三方 npm/Rust 依赖清单见 `LICENSES/THIRD-PARTY-NOTICES.md`。WebView2 Runtime 归 Microsoft 及其许可方所有，详见 `LICENSES/WebView2-NOTICE.txt`。
 
-本次交付未配置代码签名、CI 自动构建、ARM64、安装程序或自动更新；这些不在 P0 范围。
-
+本次交付未配置代码签名、便携版 CI 自动构建、ARM64、安装程序或自动更新；这些不在 P0 范围。Web 版已提供 GitHub Pages 自动发布流程（仅构建静态站点，不产出桌面 EXE）。

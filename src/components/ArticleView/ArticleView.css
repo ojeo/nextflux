@@ -80,6 +80,18 @@ html[data-reduced-motion="true"] .action-buttons {
   @apply text-foreground text-sm;
 }
 
+/* Wide tables scroll inside their own wrapper instead of widening the reader. */
+.article-content .article-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 1.5em;
+}
+
+.article-content .article-table-scroll > table {
+  max-width: none;
+  margin-block: 0;
+}
+
 /*code 相关样式 */
 .article-content code:not(pre code) {
   @apply whitespace-pre-wrap before:content-none after:content-none border font-medium font-mono rounded text-foreground bg-muted px-1.5 py-0.5;

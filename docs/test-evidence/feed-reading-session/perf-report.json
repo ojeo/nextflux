@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-12-30T11:03:00.719Z",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "mock": "http://127.0.0.1:18094",
+    "viewport": "1440x900"
+  },
+  "runs": [
+    {
+      "feedCount": 100,
+      "categoryCount": 20,
+      "browser": {
+        "product": "Chrome/159.0.8154.113",
+        "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+      },
+      "initialRenderMs": 796,
+      "batchUpdateMs": 38,
+      "sidebarMutations": 624,
+      "markerPreserved": 100,
+      "rowsAfter": 100,
+      "uniqueIds": 100,
+      "categoriesAfter": 20,
+      "cleanup": {
+        "disabled": false,
+        "label": "Clean read feeds"
+      },
+      "db": {
+        "total": 100,
+        "unread": 0
+      },
+      "pageErrors": [],
+      "ok": true
+    },
+    {
+      "feedCount": 1000,
+      "categoryCount": 20,
+      "browser": {
+        "product": "Chrome/159.0.8154.113",
+        "revision": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+      },
+      "initialRenderMs": 2311,
+      "batchUpdateMs": 307,
+      "sidebarMutations": 6584,
+      "markerPreserved": 1000,
+      "rowsAfter": 1000,
+      "uniqueIds": 1000,
+      "categoriesAfter": 20,
+      "cleanup": {
+        "disabled": false,
+        "label": "Clean read feeds"
+      },
+      "db": {
+        "total": 1000,
+        "unread": 0
+      },
+      "pageErrors": [],
+      "ok": true
+    }
+  ],
+  "ok": true
+}

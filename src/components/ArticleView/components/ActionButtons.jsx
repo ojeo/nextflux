@@ -1,4 +1,4 @@
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useStore } from "@nanostores/react";
 import { handleMarkStatus } from "@/handlers/articleHandlers.js";
 import { activeArticle, filteredArticles } from "@/stores/articlesStore.js";
@@ -24,6 +24,7 @@ export default function ActionButtons({
     articleId,
   );
   const navigate = useNavigate();
+  const location = useLocation();
   const articles = useStore(filteredArticles);
   const active = useStore(activeArticle);
   // Route identity remains available while the detail query is loading.
@@ -32,7 +33,7 @@ export default function ActionButtons({
     active?.id === targetId
       ? active
       : articles.find(({ id }) => id === targetId);
-  const basePath = getArticleBasePath(window.location.pathname);
+  const basePath = getArticleBasePath(location.pathname);
   const previous = getAdjacentArticle(articles, targetId, "previous");
   const next = getAdjacentArticle(articles, targetId, "next");
   const openArticle = async (target) => {

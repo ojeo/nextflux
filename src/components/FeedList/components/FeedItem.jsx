@@ -25,7 +25,12 @@ import { useTranslation } from "react-i18next";
 import { handleRefresh } from "@/handlers/feedHandlers";
 import { handleMarkAllRead } from "@/handlers/articleHandlers";
 import { useStore } from "@nanostores/react";
-import { createFeedCountStore } from "@/stores/feedsStore.js";
+import {
+  createFeedCountStore,
+  unreadFeedVisibility,
+} from "@/stores/feedsStore.js";
+import { filter } from "@/stores/articleFilterStore.js";
+import { isFeedReadComplete } from "@/domain/feeds/feedReadingSession.js";
 import {
   editFeedModalOpen,
   unsubscribeModalOpen,
@@ -38,20 +43,34 @@ const FeedItem = ({ feed }) => {
   const { feedId } = useParams();
   const countStore = useMemo(() => createFeedCountStore(feed.id), [feed.id]);
   const count = useStore(countStore);
+  const $filter = useStore(filter);
+  const $visibility = useStore(unreadFeedVisibility);
+  const isActive = Number(feedId) === feed.id;
+  const readDone = isFeedReadComplete({
+    count,
+    filter: $filter,
+    mode: $visibility,
+  });
+  const readDoneLabel = t("feed.readDone");
   return (
     <ContextMenu>
       <SidebarMenuSubItem>
         <ContextMenuTrigger
           render={
             <SidebarMenuSubButton
-              isActive={Number(feedId) === feed.id}
+              isActive={isActive}
               className={cn(
                 "pl-8 pr-2 h-8",
-                parseInt(feedId) === feed.id && "active-feed",
+                isActive && "active-feed",
+                readDone && !isActive && "text-muted-foreground",
               )}
               render={
                 <Link
                   to={`/feed/${feed.id}`}
+                  data-feed-id={feed.id}
+                  data-read-done={readDone ? "true" : undefined}
+                  aria-label={readDone ? `${feed.title} — ${readDoneLabel}` : undefined}
+                  title={readDone ? readDoneLabel : undefined}
                   onClick={() => isMobile && setOpenMobile(false)}
                 >
                   <FeedIcon feedId={feed.id} />
@@ -61,11 +80,20 @@ const FeedItem = ({ feed }) => {
                         <TriangleAlert className="size-4" />
                       </span>
                     )}
-                    <span className="line-clamp-1">{feed.title}</span>
+                    <span
+                      className={cn(
+                        "line-clamp-1",
+                        readDone && !isActive && "text-muted-foreground",
+                      )}
+                    >
+                      {feed.title}
+                    </span>
                   </span>
-                  <span className="text-muted-foreground opacity-60 text-xs">
-                    {count !== 0 && count}
-                  </span>
+                  {(readDone || count !== 0) && (
+                    <span className="text-muted-foreground opacity-60 text-xs tabular-nums">
+                      {count}
+                    </span>
+                  )}
                 </Link>
               }
               nativeButton={false}

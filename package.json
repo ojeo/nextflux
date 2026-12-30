@@ -7,6 +7,7 @@
     "dev": "vite",
     "dev:desktop": "vite --mode desktop --port 5173 --strictPort",
     "build": "vite build",
+    "build:pages": "node scripts/build-pages.mjs",
     "build:desktop": "vite build --mode desktop",
     "lint": "eslint .",
     "test": "node --test",

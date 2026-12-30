@@ -91,6 +91,17 @@ test("invalid settings reject the entire file instead of applying a valid subset
     { aiBaseUrl: "javascript:alert(1)" },
     { aiBaseUrl: "https://user:secret@example.com" },
     { aiModel: " " },
+    { readingWidthMode: "viewport" },
+    { readingWidthPercent: 45 },
+    { readingWidthPercent: 62 },
+    { readingWidthPercent: "75" },
+    { readingMaxWidthPx: 350 },
+    { readingMaxWidthPx: 2450 },
+    { readingMaxWidthPx: 925 },
+    { readingMaxWidthPx: "900" },
+    { unreadFeedVisibility: "viewport" },
+    { unreadFeedVisibility: "" },
+    { unreadFeedVisibility: 1 },
   ]) {
     const backup = createSettingsBackup(input());
     Object.assign(backup.settings, settings);
@@ -109,5 +120,61 @@ test("oversized and multibyte files are bounded by bytes", () => {
   assert.throws(
     () => parseSettingsBackup("文".repeat(MAX_BACKUP_BYTES / 2)),
     /invalidBackup/,
+  );
+});
+
+test("new reading width settings round-trip in backups", () => {
+  const source = input();
+  source.settings.readingWidthMode = "fixed";
+  source.settings.readingWidthPercent = 75;
+  source.settings.readingMaxWidthPx = 1200;
+  const backup = createSettingsBackup(source);
+  assert.equal(backup.settings.readingWidthMode, "fixed");
+  assert.equal(backup.settings.readingWidthPercent, 75);
+  assert.equal(backup.settings.readingMaxWidthPx, 1200);
+  const restored = parseSettingsBackup(JSON.stringify(backup));
+  assert.equal(restored.settings.readingWidthMode, "fixed");
+  assert.equal(restored.settings.readingWidthPercent, 75);
+  assert.equal(restored.settings.readingMaxWidthPx, 1200);
+  assert.equal(restored.settings.fontSize, 20);
+});
+
+test("old backups that only contain ch-based maxWidth migrate to fluid without losing other settings", () => {
+  const backup = createSettingsBackup(input());
+  delete backup.settings.readingWidthMode;
+  delete backup.settings.readingWidthPercent;
+  delete backup.settings.readingMaxWidthPx;
+  backup.settings.maxWidth = 50;
+  backup.settings.fontSize = 18;
+  const restored = parseSettingsBackup(JSON.stringify(backup));
+  assert.equal(restored.settings.readingWidthMode, "fluid");
+  assert.equal(restored.settings.readingWidthPercent, 100);
+  assert.equal(restored.settings.readingMaxWidthPx, 900);
+  assert.equal(restored.settings.maxWidth, 50);
+  assert.equal(restored.settings.fontSize, 18);
+  assert.equal("aiApiKey" in restored.settings, false);
+});
+
+test("partial backups without width fields still restore only the supplied fields", () => {
+  const backup = createSettingsBackup(input());
+  backup.settings = { fontSize: 22 };
+  const restored = parseSettingsBackup(JSON.stringify(backup));
+  assert.deepEqual(restored.settings, { fontSize: 22 });
+});
+
+test("unread feed visibility round-trips and older backups keep the default", () => {
+  const source = input();
+  source.settings.unreadFeedVisibility = "strict";
+  const backup = createSettingsBackup(source);
+  assert.equal(backup.settings.unreadFeedVisibility, "strict");
+  assert.equal(parseSettingsBackup(JSON.stringify(backup)).settings.unreadFeedVisibility, "strict");
+
+  const oldBackup = createSettingsBackup(input());
+  delete oldBackup.settings.unreadFeedVisibility;
+  const restored = parseSettingsBackup(JSON.stringify(oldBackup));
+  assert.equal("unreadFeedVisibility" in restored.settings, false);
+  assert.equal(
+    { ...settingsDefaults, ...restored.settings }.unreadFeedVisibility,
+    "session",
   );
 });

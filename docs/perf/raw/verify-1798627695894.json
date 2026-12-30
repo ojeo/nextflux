@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "label": null,
+    "timestamp": "2026-12-30T10:48:15.894Z",
+    "node": "v24.15.0",
+    "platform": "win32 10.0.26100 x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1360P",
+    "cpuCount": 16,
+    "totalMemoryBytes": 34056757248,
+    "browser": "Chrome/159.0.8154.113",
+    "browserVersion": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "browserProtocolVersion": "1.3",
+    "serverPort": 59407
+  },
+  "repository": {
+    "checksRun": 1160,
+    "failures": [],
+    "checks": [
+      {
+        "name": "repository-reference",
+        "run": 1160,
+        "failures": 0
+      }
+    ]
+  },
+  "migration": {
+    "checksRun": 3504,
+    "failures": []
+  },
+  "liveQuery": {
+    "checksRun": 8,
+    "failures": []
+  }
+}

@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom";
+import { Outlet, useLocation } from "react-router-dom";
 import "./App.css";
 import "m3-ripple/ripple.css";
 import { lazy, Suspense, useEffect } from "react";
@@ -21,6 +21,9 @@ import SearchModal from "@/components/Search/SearchModal.jsx";
 import { useZoom } from "@/hooks/useZoom.js";
 import { useFontLoader } from "@/hooks/useFontLoader.js";
 import { useApplyReducedMotionPreference } from "@/hooks/useReducedMotion.js";
+import { startFeedReadingSession } from "@/stores/feedsStore.js";
+import { setSelectedFeedRoute } from "@/stores/feedReadingSessionStore.js";
+import { parseFeedRoute } from "@/domain/feeds/feedReadingSession.js";
 
 const GlobalAudioPlayer = lazy(
   () => import("@/components/GlobalAudio/GlobalAudioPlayer.jsx"),
@@ -29,6 +32,11 @@ const GlobalAudioPlayer = lazy(
 // Store changes used by global effects should not rerender the application shell.
 function AppEffects() {
   const { syncInterval } = useStore(settingsState);
+  const location = useLocation();
+  useEffect(() => startFeedReadingSession(), []);
+  useEffect(() => {
+    setSelectedFeedRoute(parseFeedRoute(location.pathname));
+  }, [location.pathname]);
   useEffect(() => {
     // 检查认证状态并启动自动同步
     const auth = authState.get();

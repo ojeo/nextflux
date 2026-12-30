@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { useStore } from "@nanostores/react";
 import { loadFeeds } from "@/stores/feedsStore.js";
 import { isSyncing, lastSync, syncProgress } from "@/stores/syncStore.js";
@@ -24,7 +24,7 @@ import AddFeedButton from "@/components/FeedList/components/AddFeedButton.jsx";
 import AppLogo from "@/components/FeedList/components/AppLogo.jsx";
 import { useTranslation } from "react-i18next";
 import { useSwipeGesture } from "@/hooks/useSwipeGesture";
-import { useParams, useNavigate } from "react-router-dom";
+import { useLocation, useParams, useNavigate } from "react-router-dom";
 import { useIsMobileViewport, useIsMedium } from "@/hooks/use-mobile";
 import { isModalOpen } from "@/stores/modalStore";
 import { ScrollArea } from "@/components/ui/scroll-area.jsx";
@@ -54,9 +54,11 @@ const FeedListSidebar = ({ resizable = false }) => {
   const isMobile = useIsMobileViewport();
   const isMedium = useIsMedium();
   const navigate = useNavigate();
+  const location = useLocation();
+  const scrollViewportRef = useRef(null);
   // 判断是否在移动端且正在查看文章详情
   const isArticleDetailOpen = isMedium && !!articleId;
-  const basePath = window.location.pathname.split("/article/")[0];
+  const basePath = location.pathname.split("/article/")[0];
   useSwipeGesture({
     onSwipeRight: () => {
       if (!articleId && isMobile && !isModalOpen.get()) {
@@ -107,10 +109,11 @@ const FeedListSidebar = ({ resizable = false }) => {
       <SidebarContent className="overflow-hidden">
         <ScrollArea
           className="h-full min-h-0"
+          viewportRef={scrollViewportRef}
           viewportClassName="scroll-area-fade"
         >
           <ArticlesGroup />
-          <FeedsGroup />
+          <FeedsGroup scrollViewportRef={scrollViewportRef} />
         </ScrollArea>
       </SidebarContent>
       <SidebarFooter>
