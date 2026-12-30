@@ -167,6 +167,8 @@ export default {
     unsubscribe: "Abonelikten çık",
     unsubscribeDescription: "Abonelikten çık",
     refreshFeed: "Beslemeyi yenile",
+    refreshList: "Listeyi yenile",
+    loadFailed: "Önbellekteki makaleler yüklenemedi. Önceden yüklenen girişler korunur; lütfen yenilemeyi tekrar deneyin.",
     editFeed: "Beslemeyi düzenle",
     renameCategory: {
       title: "Kategoriyi yeniden adlandır",
@@ -322,6 +324,12 @@ export default {
       showUnreadByDefault: "Varsayılan olarak okunmamış makaleleri göster",
       showUnreadByDefaultDescription:
         "Değişikliklerin geçerli olması için sayfayı yenileyin",
+      readSessionCleanup: "Okunan makale temizliği",
+      readSessionCleanupDescription:
+        "Okunan makalelerin okunmamış listesinden ne zaman kaldırılacağı. Elle yenileme veya görünüm değişikliği listeyi her zaman yeniden oluşturur.",
+      readSessionCleanupImmediate: "Hemen kaldır",
+      readSessionCleanupOnLeave: "Makaleden ayrıldıktan sonra kaldır",
+      readSessionCleanupOnRefresh: "Elle yenileme veya görünüm değişikliğinde",
     },
     appearance: {
       title: "Görünüm",
@@ -415,5 +423,11 @@ export default {
   about: {
     title: "Hakkında",
     acknowledgments: "Teşekkür",
+  },
+  database: {
+    migrating: "Yerel makale dizini yükseltiliyor, lütfen bekleyin. Önbellekteki veriler korunur.",
+    versionchange: "Yerel veritabanı şeması başka bir sekmede yükseltildi. Lütfen bu sayfayı yenileyin; önbellekteki veriler korunur.",
+    blocked: "Yerel veritabanı yükseltmesi diğer Nextflux sekmelerinin kapanmasını bekliyor. Devam etmek için onları kapatın.",
+    openFailed: "Yerel önbellek açılamadı. Önbellekteki verileriniz korundu. Diğer sekmeleri kapatıp yeniden deneyin.",
   },
 };

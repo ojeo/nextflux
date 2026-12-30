@@ -1,0 +1,127 @@
+{
+  "exe": "F:\\Workspace\\miniflux_win\\release\\Nextflux-Portable-x64\\Nextflux.exe",
+  "suite": "F:\\Workspace\\miniflux_win\\.test-runtime\\unread-session-1798611661715",
+  "results": [
+    {
+      "name": "R18 设置项默认值与界面呈现",
+      "status": "pass",
+      "detail": {
+        "hasDefault": true,
+        "hasAllOptions": true,
+        "options": 3
+      }
+    },
+    {
+      "name": "R01/R02/R15 点击未读文章：保留位置、样式与计数更新并同步服务端",
+      "status": "pass",
+      "detail": {
+        "firstCard": 44,
+        "count": 29,
+        "server": "read"
+      }
+    },
+    {
+      "name": "R03 连续点击 B/C 后已读文章仍在列表且可重新打开",
+      "status": "pass",
+      "detail": {
+        "ids": [
+          44,
+          43,
+          41,
+          40
+        ],
+        "count": 27
+      }
+    },
+    {
+      "name": "R04 手动标记未读/已读不改变条目顺序与计数",
+      "status": "pass",
+      "detail": {
+        "count": 27,
+        "firstCard": 44
+      }
+    },
+    {
+      "name": "R05 滚动自动已读不即时移除列表项",
+      "status": "pass",
+      "detail": {
+        "before": 27,
+        "after": 25
+      }
+    },
+    {
+      "name": "R06 主动刷新清除已读项并保留当前正文",
+      "status": "pass",
+      "detail": {
+        "currentId": 38,
+        "countBefore": 25,
+        "countAfter": 24
+      }
+    },
+    {
+      "name": "R08 后台同步与其他设备的已读变化不移除会话条目",
+      "status": "pass",
+      "detail": {
+        "targetId": 37,
+        "countBefore": 24,
+        "countAfter": 23
+      }
+    },
+    {
+      "name": "R09 后台新增文章不打断阅读并给出提示，点击提示后加入",
+      "status": "pass",
+      "detail": {
+        "addedId": 46,
+        "scrollTop": 400,
+        "countAfter": 24
+      }
+    },
+    {
+      "name": "R10 分页多页无漏项无重复（已读后继续翻页）",
+      "status": "pass",
+      "detail": {
+        "expected": 34,
+        "collected": 34
+      }
+    },
+    {
+      "name": "R12 真实删除的条目从会话中清理",
+      "status": "pass",
+      "detail": {
+        "deletedId": 1,
+        "countAfter": 30
+      }
+    },
+    {
+      "name": "R16 全部文章与收藏视图原有行为",
+      "status": "pass",
+      "detail": {
+        "newest": 56,
+        "unreadId": 53,
+        "allKept": true,
+        "starredRemovedOnUnstar": true
+      }
+    },
+    {
+      "name": "R07/R14 快速切换订阅源与过滤不混入旧会话数据",
+      "status": "pass",
+      "detail": {
+        "feed102Unread": 3,
+        "ids": [
+          35,
+          32,
+          31
+        ]
+      }
+    },
+    {
+      "name": "R18 清理时机切换为立即移除并跨重启持久化",
+      "status": "pass",
+      "detail": {
+        "firstId": 52,
+        "countBefore": 29,
+        "countAfter": 28
+      }
+    }
+  ]
+}

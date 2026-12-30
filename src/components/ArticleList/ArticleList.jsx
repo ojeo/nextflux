@@ -1,20 +1,30 @@
 import { cn } from "@/lib/utils";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef } from "react";
 import { useStore } from "@nanostores/react";
 import {
   filter,
   filteredArticles,
-  hasMore,
   currentPage,
-  loading,
-  loadingMore,
   visibleRange,
 } from "@/stores/articlesStore.js";
+import {
+  readingSession,
+  readingSessionPendingCount,
+  readingSessionRefreshToken,
+  readingSessionRevision,
+  readingSessionError,
+  resetReadingSession,
+  applyReadingSessionUpdate,
+  refreshReadingSession,
+  setSessionSelection,
+  setSessionScrollAnchor,
+} from "@/stores/readingSessionStore.js";
 import { useLiveQuery } from "dexie-react-hooks";
-import { loadArticlePage } from "@/services/articleService.js";
-import { reconcileRecords } from "@/domain/sync/reconcileRecords.js";
-import { computed } from "nanostores";
-import { db } from "@/db/database.js";
+import {
+  loadArticleHeadRows,
+  loadArticlePage,
+} from "@/services/articleService.js";
+import { db } from "@/db/database";
 import { Button } from "@/components/ui/button";
 import { LiquidGlass } from "@/components/ui/liquid-glass";
 import { ArrowUp } from "lucide-react";
@@ -24,113 +34,224 @@ import ArticleListHeader from "./components/ArticleListHeader";
 import ArticleListContent from "./components/ArticleListContent";
 import ArticleListFooter from "./components/ArticleListFooter";
 import { settingsState } from "@/stores/settingsStore.js";
+import { sessionAccount } from "@/stores/authStore.js";
 import { useIsMedium } from "@/hooks/use-mobile.jsx";
 import { reportError } from "@/lib/errors.js";
 import ArticleView from "@/components/ArticleView/ArticleView.jsx";
 import ReadingLayout from "@/components/ReadingLayout.jsx";
-const atTop = computed(visibleRange, (range) => range.startIndex === 0);
+import {
+  READING_SESSION_PAGE_SIZE,
+  buildReadingScopeKey,
+  makeArticleCursor,
+} from "@/domain/articles/readingSession.js";
 const ArticleList = () => {
   const { t } = useTranslation();
-  const [pendingCount, setPendingCount] = useState(0);
   const { feedId, categoryId, articleId } = useParams();
   const $filteredArticles = useStore(filteredArticles);
   const $filter = useStore(filter);
   const $currentPage = useStore(currentPage);
-  const $atTop = useStore(atTop);
-  const { sortDirection, sortField, showHiddenFeeds } = useStore(settingsState);
+  const $refreshToken = useStore(readingSessionRefreshToken);
+  const $sessionRevision = useStore(readingSessionRevision);
+  const $pendingCount = useStore(readingSessionPendingCount);
+  const $listError = useStore(readingSessionError);
+  const { sortDirection, sortField, showHiddenFeeds, readSessionCleanup } =
+    useStore(settingsState);
   const virtuosoRef = useRef(null);
   const isMedium = useIsMedium();
   // 判断是否在移动端且正在查看文章详情
   const isArticleDetailOpen = isMedium && !!articleId;
-  const scope = JSON.stringify([
-    feedId,
-    categoryId,
-    $filter,
-    sortDirection,
-    sortField,
-    showHiddenFeeds,
-  ]);
+  const scopeKey = useMemo(
+    () =>
+      buildReadingScopeKey({
+        accountId: sessionAccount.databaseName ?? sessionAccount.id ?? null,
+        feedId,
+        categoryId,
+        filter: $filter,
+        sortField,
+        sortDirection,
+        showHiddenFeeds,
+      }),
+    [feedId, categoryId, $filter, sortField, sortDirection, showHiddenFeeds],
+  );
   const previousScope = useRef(null);
-  const result = useLiveQuery(async () => {
-    try {
-      const retained = await db.articles.bulkGet(
-        filteredArticles.get().map(({ id }) => id),
-      );
-      return {
-        scope,
-        retained: retained.filter(Boolean),
-        ...(await loadArticlePage({
-          sourceId: feedId || categoryId,
-          type: feedId ? "feed" : categoryId ? "category" : "all",
-          page: 1,
-          pageSize: $currentPage * 30,
-          filter: $filter,
-          settings: { sortDirection, sortField, showHiddenFeeds },
-        })),
+  // Account, feed/category, filter, sort or visibility changed: start a new session.
+  useEffect(() => {
+    if (previousScope.current === scopeKey) return;
+    previousScope.current = scopeKey;
+    resetReadingSession(scopeKey);
+  }, [scopeKey]);
+  // Selection is independent from list membership.
+  useEffect(() => {
+    setSessionSelection(articleId);
+  }, [articleId]);
+
+  // 1) Observe only the session entries that are currently loaded in memory.
+  //    Dexie records the exact primary keys, so writes to other articles or
+  //    other feeds never re-read this list.
+  const retainedResult = useLiveQuery(
+    async () => {
+      const session = readingSession.get();
+      const sameScope = session.scopeKey === scopeKey;
+      const ids = sameScope ? session.entryIds : [];
+      const generation = sameScope
+        ? session.generation
+        : session.generation + 1;
+      if (!ids.length) {
+        return {
+          kind: "retained",
+          scopeKey,
+          generation,
+          sessionIds: [],
+          retained: [],
+        };
+      }
+      try {
+        const rows = await db.articles.bulkGet(ids);
+        const retained = [];
+        for (let index = 0; index < ids.length; index += 1) {
+          if (rows[index]) retained.push([ids[index], rows[index]]);
+        }
+        return {
+          kind: "retained",
+          scopeKey,
+          generation,
+          sessionIds: ids,
+          retained,
+        };
+      } catch (error) {
+        reportError(error, "articles.listRetain");
+        return {
+          kind: "retained",
+          scopeKey,
+          generation,
+          sessionIds: [],
+          retained: [],
+        };
+      }
+    },
+    [scopeKey, $sessionRevision],
+  );
+
+  // 2) Scope query: rebuild (top page), append (next cursor page) or update the
+  //    new-article hint from a key-only head window. The head range is bounded
+  //    at the current session head, so changes in older rows do not re-run it.
+  const scopeResult = useLiveQuery(
+    async () => {
+      const session = readingSession.get();
+      const sameScope = session.scopeKey === scopeKey;
+      const generation = sameScope
+        ? session.generation
+        : session.generation + 1;
+      const requestedPage = sameScope ? Math.max(1, currentPage.get()) : 1;
+      const pageRequest = {
+        sourceId: feedId || categoryId,
+        type: feedId ? "feed" : categoryId ? "category" : "all",
+        pageSize: READING_SESSION_PAGE_SIZE,
+        filter: $filter,
+        settings: { sortDirection, sortField, showHiddenFeeds },
       };
-    } catch (error) {
-      reportError(error, "articles.listLoad");
-      return { scope, articles: [], isMore: false };
-    }
-  }, [
-    scope,
-    feedId,
-    categoryId,
-    $filter,
-    sortDirection,
-    sortField,
-    showHiddenFeeds,
-    $currentPage,
-  ]);
+      try {
+        if (
+          !sameScope ||
+          session.refreshToken !== session.appliedRefreshToken ||
+          session.entryIds.length === 0
+        ) {
+          const top = await loadArticlePage({ ...pageRequest, cursor: null });
+          return {
+            kind: "top",
+            scopeKey,
+            generation,
+            refreshToken: $refreshToken,
+            requestedPage: 1,
+            top,
+          };
+        }
+        if (requestedPage > session.pagesLoaded) {
+          const next = await loadArticlePage({
+            ...pageRequest,
+            cursor: session.cursor,
+          });
+          return {
+            kind: "next",
+            scopeKey,
+            generation,
+            refreshToken: $refreshToken,
+            requestedPage,
+            next,
+          };
+        }
+        const headArticle = filteredArticles.get()[0] ?? null;
+        const headCursor = headArticle
+          ? makeArticleCursor(headArticle, sortField)
+          : null;
+        const headRows = await loadArticleHeadRows({
+          ...pageRequest,
+          untilCursor: headCursor,
+          limit: READING_SESSION_PAGE_SIZE,
+        });
+        return {
+          kind: "head",
+          scopeKey,
+          generation,
+          refreshToken: $refreshToken,
+          top: { articles: headRows, isMore: false },
+        };
+      } catch (error) {
+        reportError(error, "articles.listLoad");
+        return {
+          kind: "error",
+          scopeKey,
+          generation,
+          refreshToken: $refreshToken,
+          message: error?.message || "query failed",
+        };
+      }
+    },
+    [
+      scopeKey,
+      $refreshToken,
+      $currentPage,
+      $sessionRevision,
+      feedId,
+      categoryId,
+      $filter,
+      sortDirection,
+      sortField,
+      showHiddenFeeds,
+    ],
+  );
 
   useEffect(() => {
-    if (previousScope.current !== scope) {
-      previousScope.current = scope;
-      filteredArticles.set([]);
-      currentPage.set(1);
-      visibleRange.set({ startIndex: 0, endIndex: 0 });
-      loading.set(true);
-      setPendingCount(0);
-    }
-    if (!result || result.scope !== scope) return;
-    const previous = filteredArticles.get();
-    // While scrolling, patch rows in place. Apply insertions/removals when back at top.
-    const byId = new Map(
-      [...(result.retained || []), ...result.articles].map((article) => [
-        article.id,
-        article,
-      ]),
-    );
-    const knownIds = new Set(previous.map(({ id }) => id));
-    const firstKnownIndex = result.articles.findIndex(({ id }) =>
-      knownIds.has(id),
-    );
-    setPendingCount(
-      !$atTop && previous.length
-        ? firstKnownIndex < 0
-          ? result.articles.length
-          : firstKnownIndex
-        : 0,
-    );
-    let incoming = result.articles;
-    if (!$atTop && previous.length) {
-      const lastIndex = result.articles.findIndex(
-        ({ id }) => id === previous.at(-1).id,
-      );
-      const existingIds = new Set(previous.map(({ id }) => id));
-      incoming = [
-        ...previous.map((article) => byId.get(article.id) || article),
-        ...result.articles
-          .slice(lastIndex < 0 ? result.articles.length : lastIndex + 1)
-          .filter(({ id }) => !existingIds.has(id)),
-      ];
-    }
-    filteredArticles.set(reconcileRecords(previous, incoming));
-    hasMore.set(result.isMore);
-    loading.set(false);
-    loadingMore.set(false);
-  }, [result, scope, $atTop]);
-  const setVisibleRange = useCallback((range) => visibleRange.set(range), []);
+    if (!retainedResult || retainedResult.scopeKey !== scopeKey) return;
+    applyReadingSessionUpdate(retainedResult, {
+      scopeKey,
+      filter: $filter,
+      sortField,
+      sortDirection,
+      cleanupMode: readSessionCleanup,
+    });
+  }, [retainedResult, scopeKey, $filter, sortField, sortDirection, readSessionCleanup]);
+  useEffect(() => {
+    if (!scopeResult || scopeResult.scopeKey !== scopeKey) return;
+    applyReadingSessionUpdate(scopeResult, {
+      scopeKey,
+      filter: $filter,
+      sortField,
+      sortDirection,
+      cleanupMode: readSessionCleanup,
+    });
+  }, [scopeResult, scopeKey, $filter, sortField, sortDirection, readSessionCleanup]);
+
+  const setVisibleRange = useCallback((range) => {
+    visibleRange.set(range);
+    const anchor = filteredArticles.get()[range.startIndex]?.id ?? null;
+    setSessionScrollAnchor(anchor);
+  }, []);
+  const showNewArticles = useCallback(() => {
+    refreshReadingSession();
+    visibleRange.set({ startIndex: 0, endIndex: 0 });
+    virtuosoRef.current?.scrollToIndex({ index: 0, behavior: "auto" });
+  }, []);
 
   return (
     <ReadingLayout reader={<ArticleView />}>
@@ -142,23 +263,25 @@ const ArticleList = () => {
         )}
       >
         <ArticleListHeader />
-        {pendingCount > 0 && (
+        {$listError && (
+          <div
+            role="alert"
+            className="mx-4 mb-1 rounded-md border border-destructive/30 bg-destructive/5 px-3 py-2 text-xs text-muted-foreground"
+          >
+            {t("articleList.loadFailed")}
+          </div>
+        )}
+        {$pendingCount > 0 && (
           <div className="absolute top-16 inset-x-0 flex justify-center pointer-events-none z-10">
             <LiquidGlass className="pointer-events-auto">
               <Button
                 size="sm"
                 variant="ghost"
                 className="rounded-full"
-                onClick={() => {
-                  visibleRange.set({ startIndex: 0, endIndex: 0 });
-                  virtuosoRef.current?.scrollToIndex({
-                    index: 0,
-                    behavior: "auto",
-                  });
-                }}
+                onClick={showNewArticles}
               >
                 <ArrowUp data-icon="inline-start" />
-                {t("common.newArticles", { count: pendingCount })}
+                {t("common.newArticles", { count: $pendingCount })}
               </Button>
             </LiquidGlass>
           </div>

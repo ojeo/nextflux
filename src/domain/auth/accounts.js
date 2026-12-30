@@ -18,11 +18,10 @@ export function accountId(auth) {
 }
 
 export function isAuthenticated(auth) {
-  return Boolean(
-    auth?.serverUrl &&
-    auth.username &&
-    (auth.authType === "token" ? auth.token : auth.password),
-  );
+  const hasCredential =
+    auth?.hasCredentials === true ||
+    (auth?.authType === "token" ? Boolean(auth?.token) : Boolean(auth?.password));
+  return Boolean(auth?.serverUrl && auth.username && hasCredential);
 }
 
 export function getActiveAccount(state) {

@@ -18,6 +18,7 @@ import { settingsState, updateSettings } from "@/stores/settingsStore.js";
 import { useTranslation } from "react-i18next";
 import { useState } from "react";
 import { toast } from "sonner";
+import { isDesktopRuntime } from "@/desktop/runtime.js";
 import { ItemWrapper } from "@/components/ui/settingItem.jsx";
 export default function AI() {
   const { t } = useTranslation();
@@ -57,29 +58,47 @@ export default function AI() {
     const values = Object.fromEntries(
       Object.entries(draft).map(([key, value]) => [key, value.trim()]),
     );
+    const desktop = isDesktopRuntime();
     setSaving(true);
     try {
       const baseUrl = values.aiBaseUrl.replace(/\/+$/, "");
-      const res = await fetch(`${baseUrl}/chat/completions`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${values.aiApiKey}`,
-        },
-        body: JSON.stringify({
+      if (desktop) {
+        // Desktop performs the connection test through Rust, so providers
+        // without CORS headers (local gateways, proxies) can be configured.
+        const { testDesktopAiConnection } = await import("@/desktop/ai.js");
+        await testDesktopAiConnection({
+          baseUrl,
           model: values.aiModel,
-          messages: [
-            {
-              role: "user",
-              content: "hi",
-            },
-          ],
-          max_tokens: 1,
-        }),
-      });
-      if (!res.ok) {
-        const err = await res.json().catch(() => ({}));
-        throw new Error(err?.error?.message || `API error: ${res.status}`);
+          messages: [{ role: "user", content: "hi" }],
+          maxTokens: 1,
+          apiKey: values.aiApiKey,
+        });
+      } else {
+        const res = await fetch(`${baseUrl}/chat/completions`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${values.aiApiKey}`,
+          },
+          body: JSON.stringify({
+            model: values.aiModel,
+            messages: [
+              {
+                role: "user",
+                content: "hi",
+              },
+            ],
+            max_tokens: 1,
+          }),
+        });
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          throw new Error(err?.error?.message || `API error: ${res.status}`);
+        }
+      }
+      if (desktop) {
+        const { saveAiCredential } = await import("@/desktop/credentials.js");
+        await saveAiCredential(values.aiApiKey);
       }
       updateSettings({ ...values, aiBaseUrl: baseUrl });
       toast.success(t("common.success"));

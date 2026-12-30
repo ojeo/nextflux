@@ -167,6 +167,8 @@ export default {
     unsubscribe: "Se désabonner",
     unsubscribeDescription: "Se désabonner de",
     refreshFeed: "Rafraîchir le flux",
+    refreshList: "Actualiser la liste",
+    loadFailed: "Impossible de charger les articles en cache. Les entrées déjà affichées sont conservées ; réessayez.",
     editFeed: "Modifier le flux",
     renameCategory: {
       title: "Renommer la catégorie",
@@ -325,6 +327,13 @@ export default {
       showUnreadByDefault: "Afficher les articles non lus par défaut",
       showUnreadByDefaultDescription:
         "Actualisez la page pour appliquer les modifications",
+      readSessionCleanup: "Nettoyage des articles lus",
+      readSessionCleanupDescription:
+        "Quand les articles lus quittent la liste des non lus. L'actualisation manuelle ou le changement de vue reconstruit toujours la liste.",
+      readSessionCleanupImmediate: "Supprimer immédiatement",
+      readSessionCleanupOnLeave: "Supprimer après avoir quitté l'article",
+      readSessionCleanupOnRefresh:
+        "Lors de l'actualisation manuelle ou du changement de vue",
     },
     appearance: {
       title: "Apparence",
@@ -418,5 +427,11 @@ export default {
   about: {
     title: "À propos",
     acknowledgments: "Remerciements",
+  },
+  database: {
+    migrating: "Mise à niveau de l'index local des articles, veuillez patienter. Les données en cache sont conservées.",
+    versionchange: "Le schéma de la base locale a été mis à niveau dans un autre onglet. Rechargez cette page ; les données en cache sont conservées.",
+    blocked: "Une mise à niveau de la base locale attend la fermeture d'autres onglets Nextflux. Fermez-les pour continuer.",
+    openFailed: "Impossible d'ouvrir le cache local. Vos données en cache sont conservées. Fermez les autres onglets puis rechargez.",
   },
 };

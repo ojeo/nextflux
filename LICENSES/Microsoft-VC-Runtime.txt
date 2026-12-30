@@ -1,0 +1,7 @@
+Microsoft Visual C++ Runtime / VC++ 说明
+=========================================
+
+- Nextflux.exe 的 PE 依赖检查（dumpbin /dependents）显示仅依赖 Windows 系统 DLL（kernel32、user32、advapi32、crypt32、secur32、comctl32、shell32、ole32、ws2_32 等）与 Windows UCRT API Set（api-ms-win-crt-* / api-ms-win-core-*）。未依赖 vcruntime140.dll、msvcp140.dll 等独立 VC++ 可再发行 DLL，因此标准便携版不需要额外附带应用本地 VC++ Runtime。
+- 完整便携版附带的 Microsoft Edge WebView2 Fixed Version Runtime 目录内包含其自带的 vcruntime140.dll、vcruntime140_1.dll、msvcp140.dll、msvcp140_codecvt_ids.dll、vccorlib140.dll、concrt140.dll 等组件。这些文件属于微软 WebView2 Runtime 分发包，随 Runtime 一起按微软许可条款分发；不是本应用自行重新分发的 VC++ 可再发行包。
+- 如未来构建变更导致 Nextflux.exe 依赖 VC++ 可再发行 DLL，需按 Microsoft Visual Studio 可再发行组件许可评估应用本地部署，并在 LICENSES 中补充对应许可文本。
+

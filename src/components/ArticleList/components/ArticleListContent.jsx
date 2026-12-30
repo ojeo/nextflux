@@ -10,6 +10,7 @@ import {
   loading,
 } from "@/stores/articlesStore.js";
 import { useStore } from "@nanostores/react";
+import { readingSessionError } from "@/stores/readingSessionStore.js";
 import { Virtuoso } from "react-virtuoso";
 import { useIsMedium } from "@/hooks/use-mobile.jsx";
 import { CheckCheck, Loader2 } from "lucide-react";
@@ -61,6 +62,7 @@ export default function ArticleListContent({
   setVisibleRange,
   virtuosoRef,
 }) {
+  const { t } = useTranslation();
   const { feedId, categoryId, articleId } = useParams();
   const $filter = useStore(filter);
   const $isSyncing = useStore(isSyncing);
@@ -70,6 +72,7 @@ export default function ArticleListContent({
   );
   const $hasMore = useStore(hasMore);
   const $loading = useStore(loading);
+  const $listError = useStore(readingSessionError);
   const $loadingMore = useStore(loadingMore);
   const reduceMotion = useReducedMotion();
   const [scrollViewport, setScrollViewport] = useState(null);
@@ -101,8 +104,12 @@ export default function ArticleListContent({
   );
   return (
     <div className="min-h-0 flex-1 overflow-hidden">
-      {$loading ? (
+      {$loading && !$listError ? (
         <Loader2 className="size-4 animate-spin mx-auto mt-3 text-primary" />
+      ) : $listError && articles.length === 0 ? (
+        <div className="p-5 text-sm text-muted-foreground" role="alert">
+          {t("articleList.loadFailed")}
+        </div>
       ) : (
         <ScrollArea
           viewportRef={setScrollViewport}

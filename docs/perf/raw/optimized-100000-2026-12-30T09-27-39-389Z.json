@@ -1,0 +1,1553 @@
+{
+  "size": 100000,
+  "seed": 20260401,
+  "reps": 30,
+  "dataset": {
+    "params": {
+      "feedCount": 120,
+      "categoryCount": 8,
+      "specialFeeds": {
+        "1": 0,
+        "2": 1,
+        "3": 30,
+        "4": 50,
+        "5": 150,
+        "6": 20,
+        "7": 12
+      },
+      "hiddenFeeds": [
+        6,
+        7
+      ],
+      "bigFeeds": [
+        8,
+        9,
+        10
+      ],
+      "removedEvery": 997,
+      "publishedOffsetRate": 0.02,
+      "publishedMissingRate": 0.0015,
+      "createdOffsetRate": 0.015,
+      "createdMissingRate": 0.0013,
+      "longContentRate": 0.01,
+      "timestampPoolSize": 300,
+      "duplicateTimestampRate": 0.15,
+      "timeSpanDays": 1095
+    },
+    "stats": {
+      "feedCounts": {
+        "1": 0,
+        "2": 1,
+        "3": 30,
+        "4": 50,
+        "5": 150,
+        "6": 20,
+        "7": 12,
+        "8": 24934,
+        "9": 11968,
+        "10": 5984,
+        "11": 11910,
+        "12": 5752,
+        "13": 3758,
+        "14": 2778,
+        "15": 2198,
+        "16": 1815,
+        "17": 1544,
+        "18": 1342,
+        "19": 1186,
+        "20": 1061,
+        "21": 960,
+        "22": 876,
+        "23": 806,
+        "24": 745,
+        "25": 693,
+        "26": 648,
+        "27": 608,
+        "28": 573,
+        "29": 541,
+        "30": 513,
+        "31": 487,
+        "32": 464,
+        "33": 443,
+        "34": 423,
+        "35": 405,
+        "36": 389,
+        "37": 374,
+        "38": 360,
+        "39": 347,
+        "40": 335,
+        "41": 323,
+        "42": 313,
+        "43": 303,
+        "44": 294,
+        "45": 285,
+        "46": 276,
+        "47": 269,
+        "48": 261,
+        "49": 254,
+        "50": 248,
+        "51": 241,
+        "52": 235,
+        "53": 229,
+        "54": 224,
+        "55": 219,
+        "56": 214,
+        "57": 209,
+        "58": 204,
+        "59": 200,
+        "60": 196,
+        "61": 192,
+        "62": 188,
+        "63": 184,
+        "64": 181,
+        "65": 177,
+        "66": 174,
+        "67": 171,
+        "68": 168,
+        "69": 165,
+        "70": 162,
+        "71": 159,
+        "72": 156,
+        "73": 154,
+        "74": 151,
+        "75": 149,
+        "76": 146,
+        "77": 144,
+        "78": 142,
+        "79": 140,
+        "80": 138,
+        "81": 135,
+        "82": 133,
+        "83": 132,
+        "84": 130,
+        "85": 128,
+        "86": 126,
+        "87": 124,
+        "88": 123,
+        "89": 121,
+        "90": 120,
+        "91": 118,
+        "92": 116,
+        "93": 115,
+        "94": 114,
+        "95": 112,
+        "96": 111,
+        "97": 109,
+        "98": 108,
+        "99": 107,
+        "100": 106,
+        "101": 104,
+        "102": 103,
+        "103": 102,
+        "104": 101,
+        "105": 100,
+        "106": 99,
+        "107": 98,
+        "108": 97,
+        "109": 96,
+        "110": 95,
+        "111": 94,
+        "112": 93,
+        "113": 92,
+        "114": 91,
+        "115": 90,
+        "116": 89,
+        "117": 88,
+        "118": 87,
+        "119": 86,
+        "120": 86
+      },
+      "unreadTotal": 11839,
+      "starredTotal": 1418,
+      "removedTotal": 100,
+      "longContentTotal": 1017,
+      "dateAnomalyTotal": 3638,
+      "hiddenFeeds": [
+        6,
+        7
+      ]
+    },
+    "anomalies": true,
+    "articleCount": 100000
+  },
+  "seedMs": 20130,
+  "open": {
+    "ms": 31264.8,
+    "migrationMeta": {
+      "key": "migration:v13",
+      "schemaVersion": 13,
+      "scanMs": 29814,
+      "writeMs": 1444,
+      "startedAt": "2026-12-30T09:28:23.625Z",
+      "finishedAt": "2026-12-30T09:28:54.883Z",
+      "durationMs": 31258,
+      "total": 100000,
+      "anomalies": 3638,
+      "normalized": 3638,
+      "articles": 100000
+    },
+    "rescanMs": 6549.1,
+    "rescanMeta": {
+      "schemaVersion": 13,
+      "scanMs": 6549,
+      "writeMs": 0,
+      "startedAt": "2026-12-30T09:28:55.049Z",
+      "finishedAt": "2026-12-30T09:29:01.598Z",
+      "durationMs": 6549,
+      "total": 100000,
+      "anomalies": 0,
+      "normalized": 0
+    }
+  },
+  "disk": {
+    "before": 93673763,
+    "afterReads": 75718197,
+    "afterWrites": 85791584,
+    "quota": 10831092003
+  },
+  "scenarios": [
+    {
+      "id": "feed_sparse_unread_desc",
+      "cold": {
+        "ms": 4.3,
+        "count": 30,
+        "isMore": false,
+        "firstIds": [
+          6,
+          22,
+          7,
+          25,
+          2
+        ],
+        "lastId": 28
+      },
+      "warmup": 3,
+      "samples": [
+        3.1,
+        2.1,
+        2.7,
+        2.5,
+        2.6,
+        2.6,
+        2.4,
+        2.4,
+        2.3,
+        11.5,
+        2.6,
+        3.4,
+        2.9,
+        3.2,
+        3.6,
+        3.8,
+        3.8,
+        3.1,
+        4.3,
+        3.6,
+        3.1,
+        3.1,
+        3.8,
+        2.3,
+        2.7,
+        2.6,
+        2.7,
+        4.4,
+        4,
+        3.5
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 3.1,
+        "p95": 4.36,
+        "min": 2.1,
+        "max": 11.5,
+        "mean": 3.36
+      },
+      "digest": {
+        "count": 30,
+        "isMore": false,
+        "firstIds": [
+          6,
+          22,
+          7,
+          25,
+          2
+        ],
+        "lastId": 28
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 30,
+        "getCalls": 30,
+        "getRecords": 30,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_one_all_desc",
+      "cold": {
+        "ms": 1.6,
+        "count": 1,
+        "isMore": false,
+        "firstIds": [
+          1
+        ],
+        "lastId": 1
+      },
+      "warmup": 3,
+      "samples": [
+        1.5,
+        1.6,
+        1.2,
+        1.6,
+        1.7,
+        1.3,
+        1.2,
+        1.2,
+        1.7,
+        1.7,
+        1.7,
+        1.3,
+        1.4,
+        1.6,
+        2.3,
+        1.7,
+        1.4,
+        1.3,
+        1.6,
+        3,
+        2,
+        2.5,
+        2.8,
+        3.7,
+        2.6,
+        2.4,
+        2.6,
+        2.6,
+        2.1,
+        50.9
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 1.7,
+        "p95": 3.38,
+        "min": 1.2,
+        "max": 50.9,
+        "mean": 3.54
+      },
+      "digest": {
+        "count": 1,
+        "isMore": false,
+        "firstIds": [
+          1
+        ],
+        "lastId": 1
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 1,
+        "getCalls": 1,
+        "getRecords": 1,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_30_all_asc",
+      "cold": {
+        "ms": 14.3,
+        "count": 30,
+        "isMore": false,
+        "firstIds": [
+          28,
+          31,
+          15,
+          3,
+          18
+        ],
+        "lastId": 6
+      },
+      "warmup": 3,
+      "samples": [
+        4.3,
+        3.3,
+        3.6,
+        2.8,
+        3.3,
+        3.2,
+        2.5,
+        2.7,
+        3.3,
+        2.7,
+        2.9,
+        2.2,
+        3.1,
+        3.9,
+        3.2,
+        3,
+        3.6,
+        3,
+        4.2,
+        2.6,
+        4.1,
+        2,
+        2.1,
+        2.2,
+        1.9,
+        3.3,
+        3,
+        1.9,
+        2,
+        1.8
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 3,
+        "p95": 4.15,
+        "min": 1.8,
+        "max": 4.3,
+        "mean": 2.92
+      },
+      "digest": {
+        "count": 30,
+        "isMore": false,
+        "firstIds": [
+          28,
+          31,
+          15,
+          3,
+          18
+        ],
+        "lastId": 6
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 30,
+        "getCalls": 30,
+        "getRecords": 30,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_50_unread_asc",
+      "cold": {
+        "ms": 2.2,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          44,
+          58,
+          74,
+          65,
+          63
+        ],
+        "lastId": 36
+      },
+      "warmup": 3,
+      "samples": [
+        2.3,
+        2.1,
+        3.1,
+        2.2,
+        3.7,
+        2,
+        2.3,
+        1.9,
+        1.9,
+        2.1,
+        2.6,
+        2.6,
+        2,
+        1.9,
+        2.2,
+        2.2,
+        1.9,
+        2.1,
+        2,
+        2.9,
+        2,
+        2,
+        2.1,
+        2.1,
+        2.1,
+        2.1,
+        2.8,
+        2.2,
+        1.9,
+        2.1
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 2.1,
+        "p95": 3.01,
+        "min": 1.9,
+        "max": 3.7,
+        "mean": 2.25
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          44,
+          58,
+          74,
+          65,
+          63
+        ],
+        "lastId": 36
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 32,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_large_unread_desc",
+      "cold": {
+        "ms": 2.5,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          13926,
+          18617,
+          6952,
+          2720,
+          13116
+        ],
+        "lastId": 9069
+      },
+      "warmup": 3,
+      "samples": [
+        2.2,
+        2.3,
+        2.4,
+        2.3,
+        1.8,
+        3.2,
+        3,
+        2.2,
+        2.1,
+        2.2,
+        2.1,
+        3.4,
+        3.4,
+        2.3,
+        2.5,
+        2.3,
+        2.5,
+        2.8,
+        2.3,
+        2.6,
+        2.3,
+        2.9,
+        2.4,
+        2.8,
+        2.1,
+        2.6,
+        2.7,
+        2.2,
+        2.7,
+        3.3
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 2.4,
+        "p95": 3.35,
+        "min": 1.8,
+        "max": 3.4,
+        "mean": 2.53
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          13926,
+          18617,
+          6952,
+          2720,
+          13116
+        ],
+        "lastId": 9069
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 32,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_large_all_created_asc",
+      "cold": {
+        "ms": 4.2,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          10278,
+          8170,
+          24607,
+          8213,
+          1689
+        ],
+        "lastId": 10013
+      },
+      "warmup": 3,
+      "samples": [
+        3.6,
+        3.2,
+        3.1,
+        3,
+        2.5,
+        2.5,
+        3.1,
+        2.7,
+        2.3,
+        3.1,
+        2.1,
+        2.3,
+        2.1,
+        3.1,
+        2.2,
+        2.6,
+        3.5,
+        2.2,
+        2.4,
+        2.9,
+        2.2,
+        2.4,
+        2.3,
+        2.2,
+        2.2,
+        2.2,
+        2.2,
+        3.1,
+        2.7,
+        2.1
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 2.45,
+        "p95": 3.37,
+        "min": 2.1,
+        "max": 3.6,
+        "mean": 2.6
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          10278,
+          8170,
+          24607,
+          8213,
+          1689
+        ],
+        "lastId": 10013
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 64,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "category_small_unread_desc",
+      "cold": {
+        "ms": 6,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          54695,
+          50190,
+          45101,
+          60428,
+          76095
+        ],
+        "lastId": 51457
+      },
+      "warmup": 3,
+      "samples": [
+        5.1,
+        7.8,
+        9,
+        8.6,
+        8.2,
+        8,
+        7.7,
+        8.3,
+        7.6,
+        7.2,
+        7.6,
+        8.4,
+        8.9,
+        8.2,
+        6.2,
+        6.7,
+        4.6,
+        8,
+        8,
+        8,
+        6.7,
+        6.9,
+        7.5,
+        7.7,
+        7.9,
+        9.3,
+        5.5,
+        8.3,
+        6.4,
+        8.1
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 7.85,
+        "p95": 8.95,
+        "min": 4.6,
+        "max": 9.3,
+        "mean": 7.55
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          54695,
+          50190,
+          45101,
+          60428,
+          76095
+        ],
+        "lastId": 51457
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 65,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "category_small_starred_desc",
+      "cold": {
+        "ms": 26,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          45321,
+          62568,
+          53089,
+          62311,
+          51161
+        ],
+        "lastId": 50370
+      },
+      "warmup": 3,
+      "samples": [
+        14.4,
+        13.7,
+        19.4,
+        16.3,
+        14.7,
+        15.5,
+        12.2,
+        11.9,
+        9.9,
+        11.1,
+        9.8,
+        12.4,
+        11.4,
+        19.2,
+        19.4,
+        25.6,
+        22.6,
+        20.7,
+        24.5,
+        15.2,
+        10.5,
+        11.4,
+        9.6,
+        9.1,
+        9.4,
+        9.6,
+        12.9,
+        11.5,
+        10.9,
+        11
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 12.3,
+        "p95": 23.65,
+        "min": 9.1,
+        "max": 25.6,
+        "mean": 14.19
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          45321,
+          62568,
+          53089,
+          62311,
+          51161
+        ],
+        "lastId": 50370
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 501,
+        "keyCursorSteps": 0,
+        "getCalls": 0,
+        "getRecords": 0,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "category_many_all_desc",
+      "cold": {
+        "ms": 11.3,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          76571,
+          81193,
+          92081,
+          77908,
+          91753
+        ],
+        "lastId": 80011
+      },
+      "warmup": 3,
+      "samples": [
+        11.9,
+        7.4,
+        7.8,
+        15.8,
+        18.7,
+        15.1,
+        15.6,
+        15.1,
+        14.8,
+        9.6,
+        9.8,
+        10.9,
+        12.1,
+        10.5,
+        7.7,
+        8.9,
+        11,
+        10.9,
+        10.1,
+        12.8,
+        17.1,
+        13.2,
+        13.3,
+        13.8,
+        12.2,
+        13.7,
+        12.5,
+        10.9,
+        11.1,
+        9.1
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 12,
+        "p95": 16.51,
+        "min": 7.4,
+        "max": 18.7,
+        "mean": 12.11
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          76571,
+          81193,
+          92081,
+          77908,
+          91753
+        ],
+        "lastId": 80011
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 384,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "category_many_unread_created_desc",
+      "cold": {
+        "ms": 41.4,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          76838,
+          88352,
+          83481,
+          85877,
+          82841
+        ],
+        "lastId": 90376
+      },
+      "warmup": 3,
+      "samples": [
+        22,
+        25.6,
+        31,
+        46.3,
+        42.6,
+        29.6,
+        25.2,
+        35.6,
+        27.8,
+        32.5,
+        24.2,
+        23.1,
+        22.1,
+        23.1,
+        21.5,
+        22.7,
+        26,
+        19.2,
+        24.5,
+        28.4,
+        34.3,
+        30.2,
+        25.9,
+        23.4,
+        83.9,
+        58.4,
+        37.1,
+        28.3,
+        27.3,
+        27.5
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 27.4,
+        "p95": 52.95,
+        "min": 19.2,
+        "max": 83.9,
+        "mean": 30.98
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          76838,
+          88352,
+          83481,
+          85877,
+          82841
+        ],
+        "lastId": 90376
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 1243,
+        "keyCursorSteps": 0,
+        "getCalls": 0,
+        "getRecords": 0,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "global_all_desc",
+      "cold": {
+        "ms": 6,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          37404,
+          96794,
+          76571,
+          33172,
+          93080
+        ],
+        "lastId": 38228
+      },
+      "warmup": 3,
+      "samples": [
+        4.5,
+        5.2,
+        2.9,
+        3.2,
+        2.7,
+        2.8,
+        3.3,
+        3.4,
+        3.3,
+        4,
+        3.4,
+        2.8,
+        3.4,
+        2.6,
+        3.9,
+        2.4,
+        3.5,
+        3.4,
+        3.9,
+        3.7,
+        2.4,
+        2.5,
+        3.5,
+        3.4,
+        3.2,
+        2.8,
+        3.1,
+        3.8,
+        3.1,
+        3.3
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 3.3,
+        "p95": 4.27,
+        "min": 2.4,
+        "max": 5.2,
+        "mean": 3.31
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          37404,
+          96794,
+          76571,
+          33172,
+          93080
+        ],
+        "lastId": 38228
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 64,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "global_unread_desc",
+      "cold": {
+        "ms": 2.5,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          96794,
+          33590,
+          54695,
+          42657,
+          95569
+        ],
+        "lastId": 30485
+      },
+      "warmup": 3,
+      "samples": [
+        1.9,
+        2.6,
+        2.1,
+        2.2,
+        2.5,
+        3.4,
+        2.7,
+        2,
+        2,
+        2.1,
+        2.1,
+        2.1,
+        3.1,
+        2.1,
+        2,
+        2.1,
+        2.1,
+        2.2,
+        3.3,
+        2.5,
+        2.6,
+        2.2,
+        3.1,
+        2.2,
+        3.1,
+        2.6,
+        2.4,
+        2.4,
+        2.6,
+        2.5
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 2.3,
+        "p95": 3.21,
+        "min": 1.9,
+        "max": 3.4,
+        "mean": 2.43
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          96794,
+          33590,
+          54695,
+          42657,
+          95569
+        ],
+        "lastId": 30485
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 32,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "global_starred_desc",
+      "cold": {
+        "ms": 3.2,
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          25945,
+          36224,
+          40575,
+          29391,
+          22021
+        ],
+        "lastId": 86669
+      },
+      "warmup": 3,
+      "samples": [
+        2.6,
+        3.2,
+        3.7,
+        2.7,
+        2.5,
+        2.8,
+        3.2,
+        2.8,
+        3.8,
+        2.9,
+        2.3,
+        2.4,
+        3.4,
+        4.5,
+        4.7,
+        2.9,
+        3.4,
+        5,
+        3.3,
+        3.2,
+        2.9,
+        2.9,
+        4.4,
+        3.5,
+        3.4,
+        4.2,
+        3.7,
+        3.8,
+        3.5,
+        2.9
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 3.25,
+        "p95": 4.61,
+        "min": 2.3,
+        "max": 5,
+        "mean": 3.35
+      },
+      "digest": {
+        "count": 30,
+        "isMore": true,
+        "firstIds": [
+          25945,
+          36224,
+          40575,
+          29391,
+          22021
+        ],
+        "lastId": 86669
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 32,
+        "getCalls": 31,
+        "getRecords": 31,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "feed_empty_all_desc",
+      "cold": {
+        "ms": 1.1,
+        "count": 0,
+        "isMore": false,
+        "firstIds": [],
+        "lastId": null
+      },
+      "warmup": 3,
+      "samples": [
+        1.1,
+        1,
+        1.4,
+        1.3,
+        1.2,
+        1.4,
+        1.6,
+        1.4,
+        1.5,
+        1.6,
+        1.2,
+        1.6,
+        1.8,
+        1.5,
+        1.4,
+        1.1,
+        1.3,
+        0.9,
+        1.1,
+        0.8,
+        1.5,
+        1,
+        0.9,
+        1.3,
+        2.1,
+        1.8,
+        1.2,
+        1.2,
+        2.3,
+        1.7
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 1.35,
+        "p95": 1.97,
+        "min": 0.8,
+        "max": 2.3,
+        "mean": 1.37
+      },
+      "digest": {
+        "count": 0,
+        "isMore": false,
+        "firstIds": [],
+        "lastId": null
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 0,
+        "getCalls": 0,
+        "getRecords": 0,
+        "getAllCalls": 1,
+        "getAllRecords": 120
+      }
+    },
+    {
+      "id": "global_unread_pagination_300",
+      "paginate": 10,
+      "cold": {
+        "ms": 8.6,
+        "pagesMs": [
+          4,
+          4.5,
+          4.3,
+          4.6,
+          3.9,
+          4.1,
+          4.9,
+          4.7,
+          6.7,
+          4.1
+        ]
+      },
+      "warmup": 3,
+      "samples": [
+        37.6,
+        31.5,
+        29,
+        27.3,
+        28,
+        26.4,
+        27,
+        27,
+        27.6,
+        31.6,
+        36.7,
+        48.4,
+        40.2,
+        26.6,
+        26.7,
+        25.3,
+        24.3,
+        24.4,
+        24.4,
+        25.7,
+        25.8,
+        25.6,
+        26.7,
+        39.5,
+        47.3,
+        41.4,
+        26.3,
+        26.1,
+        25.6,
+        24
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 26.85,
+        "p95": 44.64,
+        "min": 24,
+        "max": 48.4,
+        "mean": 30.13
+      },
+      "digest": {
+        "count": 300,
+        "unique": 300,
+        "firstId": 96794,
+        "lastId": 55460
+      },
+      "telemetry": {
+        "active": false,
+        "cursorSteps": 0,
+        "keyCursorSteps": 352,
+        "getCalls": 310,
+        "getRecords": 310,
+        "getAllCalls": 10,
+        "getAllRecords": 1200
+      },
+      "telemetryPages": 10
+    }
+  ],
+  "liveQueryReruns": {
+    "initialRuns": 1,
+    "rerunsAfterOtherFeedUpdate": 0,
+    "rerunsAfterScopedUpdate": 1
+  },
+  "writes": {
+    "batchSize": 200,
+    "insert": {
+      "samples": [
+        44.2,
+        65.9,
+        47.8,
+        39.2,
+        52,
+        49.3,
+        34.9,
+        58.8,
+        57.8,
+        50.9,
+        59.3,
+        44.4,
+        56.8,
+        101.2,
+        50.9,
+        68,
+        55.6,
+        47.9,
+        54.9,
+        45.5,
+        47.4,
+        48.1,
+        52.4,
+        62.1,
+        59.4,
+        52.5,
+        58.9,
+        55,
+        50.6,
+        58.5
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 52.45,
+        "p95": 67.06,
+        "min": 34.9,
+        "max": 101.2,
+        "mean": 54.34
+      }
+    },
+    "statusUpdate": {
+      "samples": [
+        53.3,
+        73.8,
+        13.4,
+        80.1,
+        14.2,
+        88,
+        13.6,
+        97.7,
+        14.4,
+        85.2,
+        10.7,
+        79.1,
+        12.4,
+        85,
+        10.5,
+        105.2,
+        45.9,
+        89,
+        14.1,
+        78.8,
+        11.6,
+        86.7,
+        11,
+        84,
+        30.3,
+        79.7,
+        9.8,
+        97.2,
+        10.6,
+        80.5
+      ],
+      "stats": {
+        "n": 30,
+        "p50": 63.55,
+        "p95": 97.47,
+        "min": 9.8,
+        "max": 105.2,
+        "mean": 52.19
+      }
+    },
+    "articleCount": 106400
+  },
+  "memory": {
+    "usedJSHeapSize": 94039185,
+    "totalJSHeapSize": 154631365,
+    "jsHeapSizeLimit": 4395630592
+  },
+  "longTasks": {
+    "count": 19,
+    "maxDuration": 357,
+    "samples": [
+      {
+        "startTime": 23891.5,
+        "duration": 357
+      },
+      {
+        "startTime": 24322.7,
+        "duration": 56
+      },
+      {
+        "startTime": 25102,
+        "duration": 51
+      },
+      {
+        "startTime": 25440.6,
+        "duration": 63
+      },
+      {
+        "startTime": 27644,
+        "duration": 58
+      },
+      {
+        "startTime": 29989.7,
+        "duration": 58
+      },
+      {
+        "startTime": 31165.6,
+        "duration": 54
+      },
+      {
+        "startTime": 31592,
+        "duration": 55
+      },
+      {
+        "startTime": 32026.5,
+        "duration": 57
+      },
+      {
+        "startTime": 32888.1,
+        "duration": 60
+      },
+      {
+        "startTime": 33263.3,
+        "duration": 63
+      },
+      {
+        "startTime": 35203.3,
+        "duration": 56
+      },
+      {
+        "startTime": 36741.4,
+        "duration": 51
+      },
+      {
+        "startTime": 37099.4,
+        "duration": 58
+      },
+      {
+        "startTime": 41026.4,
+        "duration": 51
+      },
+      {
+        "startTime": 41479.8,
+        "duration": 63
+      },
+      {
+        "startTime": 42005.6,
+        "duration": 58
+      },
+      {
+        "startTime": 42979.2,
+        "duration": 63
+      },
+      {
+        "startTime": 43490.5,
+        "duration": 51
+      }
+    ]
+  },
+  "environment": {
+    "label": null,
+    "timestamp": "2026-12-30T09:29:10.512Z",
+    "node": "v24.15.0",
+    "platform": "win32 10.0.26100 x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1360P",
+    "cpuCount": 16,
+    "totalMemoryBytes": 34056757248,
+    "browser": "Chrome/159.0.8154.113",
+    "browserVersion": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "browserProtocolVersion": "1.3",
+    "serverPort": 62303
+  },
+  "wallClockMs": 67380
+}

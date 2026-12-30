@@ -1,7 +1,13 @@
+import { withNormalizedArticleDates } from "./articleDates.js";
+
 export function mapEntryToArticle(entry) {
-  return {
+  const rawFeedId = entry.feed?.id ?? entry.feed_id;
+  const feedId = Number.isFinite(Number(rawFeedId))
+    ? Number(rawFeedId)
+    : rawFeedId;
+  return withNormalizedArticleDates({
     id: entry.id,
-    feedId: entry.feed?.id ?? entry.feed_id,
+    feedId,
     title: entry.title,
     author: entry.author,
     url: entry.url,
@@ -12,5 +18,5 @@ export function mapEntryToArticle(entry) {
     created_at: entry.created_at,
     reading_time: entry.reading_time,
     enclosures: entry.enclosures || [],
-  };
+  });
 }

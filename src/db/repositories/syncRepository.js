@@ -1,6 +1,7 @@
 import Dexie from "dexie";
 import { db } from "@/db/database.js";
 import { changedRecords } from "@/domain/sync/reconcileRecords.js";
+import { withNormalizedArticleDates } from "@/domain/articles/articleDates.js";
 
 export async function reconcileFeeds(feeds, categories) {
   return db.transaction(
@@ -46,11 +47,12 @@ export async function reconcileFeeds(feeds, categories) {
 
 export async function mergeArticles(articles) {
   if (!articles.length) return [];
+  const normalized = articles.map(withNormalizedArticleDates);
   return db.transaction("rw", db.articles, async () => {
-    const existing = await db.articles.bulkGet(articles.map(({ id }) => id));
+    const existing = await db.articles.bulkGet(normalized.map(({ id }) => id));
     const existingIds = new Set(existing.filter(Boolean).map(({ id }) => id));
     // Cache read and unread articles equally; unknown tombstones require no write.
-    const relevant = articles.filter(
+    const relevant = normalized.filter(
       (article) => article.status !== "removed" || existingIds.has(article.id),
     );
     const changed = changedRecords(existing.filter(Boolean), relevant);

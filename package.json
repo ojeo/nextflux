@@ -1,14 +1,24 @@
 {
   "name": "nextflux",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:desktop": "vite --mode desktop --port 5173 --strictPort",
     "build": "vite build",
+    "build:desktop": "vite build --mode desktop",
     "lint": "eslint .",
     "test": "node --test",
-    "preview": "vite preview"
+    "bench:build": "vite build --config vite.bench.config.js",
+    "bench": "node scripts/benchmark-article-list.mjs",
+    "bench:verify": "node scripts/benchmark-article-list.mjs --verify",
+    "bench:ui": "node scripts/benchmark-article-list-ui.mjs",
+    "bench:compare": "node scripts/benchmark-compare.mjs",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "build:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-portable.ps1",
+    "build:portable:full": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-portable-full.ps1"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
@@ -17,6 +27,7 @@
     "@nanostores/react": "^0.8.4",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.3",
+    "@tauri-apps/api": "^2.13.0",
     "@videojs/hlsjs-video": "10.0.1",
     "@videojs/react": "10.0.1",
     "@videojs/youtube-video": "10.0.1",
@@ -28,6 +39,7 @@
     "dayjs": "^1.11.23",
     "dexie": "^4.4.6",
     "dexie-react-hooks": "^1.1.7",
+    "dompurify": "^3.5.2",
     "framer-motion": "^12.43.0",
     "html-react-parser": "^5.2.2",
     "i18next": "^24.2.2",
@@ -55,6 +67,7 @@
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "@tailwindcss/postcss": "^4.3.3",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "^22.20.5",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",

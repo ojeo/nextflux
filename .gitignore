@@ -8,6 +8,13 @@ lerna-debug.log*
 
 node_modules
 dist
+dist-desktop
+.desktop-dev-data
+.benchmark-dist
+.benchmark-smoke
+.benchmark-verify
+.test-runtime
+.benchmark-*.log
 dist-ssr
 *.local
 

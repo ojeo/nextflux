@@ -1,24 +1,31 @@
 import {
   updateArticleFields,
   updateArticleStatuses,
-  getArticlesByPage,
+  getArticlesByCursor,
+  getArticleHeadRows,
   getFeeds,
   getStarredCount,
   getUnreadCount,
 } from "@/db/storage.js";
 import { updateEntries } from "@/api/resources/entries.js";
 import { getArticleFeedIds } from "@/domain/articles/articleScope.js";
+import {
+  makeArticleCursor,
+  READING_SESSION_PAGE_SIZE,
+} from "@/domain/articles/readingSession.js";
 
 const remoteUpdate = (operation) =>
   navigator.onLine ? operation() : Promise.resolve();
 
+// Loads one page after the stable cursor (null = first page). Read-status
+// changes never invalidate the cursor, and callers deduplicate by article id.
 export async function loadArticlePage({
   sourceId,
   type,
-  page,
-  pageSize,
   filter,
   settings,
+  cursor = null,
+  pageSize = READING_SESSION_PAGE_SIZE,
 }) {
   const storedFeeds = await getFeeds();
   const feedIds = getArticleFeedIds(storedFeeds, {
@@ -27,22 +34,47 @@ export async function loadArticlePage({
     showHiddenFeeds: settings.showHiddenFeeds,
   });
 
-  // Read the loaded prefix plus one sentinel; no full collection sort or count.
-  const articles = await getArticlesByPage(
+  // Read the page plus one sentinel; no full collection sort or count.
+  const rows = await getArticlesByCursor(
     feedIds,
     filter,
-    1,
-    page * pageSize + 1,
+    cursor,
+    pageSize + 1,
     settings.sortDirection,
     settings.sortField,
   );
-  const isMore = articles.length > page * pageSize;
+  const articles = rows.slice(0, pageSize);
   return {
-    articles: articles.slice((page - 1) * pageSize, page * pageSize),
-    isMore,
+    articles,
+    isMore: rows.length > pageSize,
+    cursor: makeArticleCursor(articles.at(-1), settings.sortField),
   };
 }
 
+// Computes the lightweight head rows used for the pending-new-articles hint.
+export async function loadArticleHeadRows({
+  sourceId,
+  type,
+  filter,
+  settings,
+  untilCursor,
+  limit = READING_SESSION_PAGE_SIZE,
+}) {
+  const storedFeeds = await getFeeds();
+  const feedIds = getArticleFeedIds(storedFeeds, {
+    type,
+    id: sourceId,
+    showHiddenFeeds: settings.showHiddenFeeds,
+  });
+  return getArticleHeadRows(
+    feedIds,
+    filter,
+    untilCursor,
+    limit,
+    settings.sortDirection,
+    settings.sortField,
+  );
+}
 export async function persistArticleStatus(article, status) {
   await remoteUpdate(() => updateEntries([article.id], { status }));
   await updateArticleFields(article.id, { status });

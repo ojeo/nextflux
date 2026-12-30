@@ -1,0 +1,180 @@
+{
+  "exe": "F:\\Workspace\\miniflux_win\\release\\Nextflux-Portable-x64\\Nextflux.exe",
+  "suite": "F:\\Workspace\\miniflux_win\\.test-runtime\\e2e-suite-1798611462869",
+  "results": [
+    {
+      "name": "D03/D06 首次启动登录页与便携数据目录",
+      "status": "pass",
+      "detail": {
+        "dataDir": "F:\\Workspace\\miniflux_win\\.test-runtime\\e2e-suite-1798611462869\\便携 测试 目录\\data",
+        "serviceWorkers": 0,
+        "prefill": {
+          "serverUrl": "",
+          "username": "",
+          "password": "",
+          "token": "",
+          "accountCount": 0
+        }
+      }
+    },
+    {
+      "name": "D18 登录前 localStorage 无明文凭据",
+      "status": "pass",
+      "detail": true
+    },
+    {
+      "name": "D14 无效 Token 被拒绝且不创建工作区",
+      "status": "pass",
+      "detail": {
+        "path": "/login"
+      }
+    },
+    {
+      "name": "D13/D14 Token 登录、子路径与端口、账户元数据不存密文",
+      "status": "pass",
+      "detail": {
+        "accountId": "[\"http://127.0.0.1:18090/miniflux\",\"42\"]"
+      }
+    },
+    {
+      "name": "D13/D15 同步分页、分类、订阅源与文章缓存",
+      "status": "pass",
+      "detail": {
+        "apiCalls": 9,
+        "entryPages": 3,
+        "cachedArticles": 45
+      }
+    },
+    {
+      "name": "D18 文章 HTML 净化、iframe 与危险协议处理",
+      "status": "pass",
+      "detail": {
+        "xss": null,
+        "scripts": 0,
+        "onAttrs": 0,
+        "badLinks": 0,
+        "goodFrame": true,
+        "badFrame": false,
+        "styled": true,
+        "iframeCount": 1,
+        "safeImage": true
+      }
+    },
+    {
+      "name": "D15 已读/未读与收藏写入",
+      "status": "pass",
+      "detail": {
+        "beforeStatus": "read",
+        "afterStatus": "unread",
+        "starred": true
+      }
+    },
+    {
+      "name": "D17 外链使用系统浏览器且不离开主 WebView",
+      "status": "pass",
+      "detail": {
+        "urlUnchanged": true,
+        "browserRequests": 1
+      }
+    },
+    {
+      "name": "D18 AI Key DPAPI 保存且不写入 LocalStorage",
+      "status": "pass",
+      "detail": {
+        "loaded": true
+      }
+    },
+    {
+      "name": "D20 AI 配置与文章总结经原生通道（无 CORS 依赖）",
+      "status": "pass",
+      "detail": {
+        "testRequests": 1,
+        "streamRequests": 1,
+        "summary": "AI summary: 测试文章总结完成。",
+        "error": "ai_http_error: invalid gateway api key: copy the key’s secret with the Copy button in Settings → WorkBuddy 模型网关"
+      }
+    },
+    {
+      "name": "D19 窗口状态保存、数据解锁与凭据无明文",
+      "status": "pass",
+      "detail": {
+        "x": 160,
+        "y": 110,
+        "width": 1104,
+        "height": 721,
+        "maximized": false
+      }
+    },
+    {
+      "name": "D18 日志脱敏（无 Token/密码/API Key）",
+      "status": "pass",
+      "detail": {
+        "logFiles": [
+          "nextflux.log"
+        ]
+      }
+    },
+    {
+      "name": "D07/D08/D16 中文空格路径、不同盘符/工作目录、离线缓存可读",
+      "status": "pass",
+      "detail": {
+        "movedDir": "C:\\Users\\Je\\AppData\\Local\\Temp\\Nextflux 便携 测试 1798611477606\\Nextflux-Portable-x64",
+        "windowState": {
+          "x": 160,
+          "y": 110,
+          "width": 1104,
+          "height": 721,
+          "maximized": false
+        }
+      }
+    },
+    {
+      "name": "D19 重启后窗口位置/大小恢复",
+      "status": "pass",
+      "detail": {
+        "metrics": {
+          "innerWidth": 1104,
+          "innerHeight": 721,
+          "outerWidth": 1104,
+          "outerHeight": 721,
+          "screenX": 168,
+          "screenY": 141
+        },
+        "saved": {
+          "x": 160,
+          "y": 110,
+          "width": 1104,
+          "height": 721,
+          "maximized": false
+        }
+      }
+    },
+    {
+      "name": "D16 恢复网络后原有同步机制同步新文章",
+      "status": "pass",
+      "detail": {
+        "synced": true
+      }
+    },
+    {
+      "name": "D11 替换 EXE 升级后缓存与设置保留",
+      "status": "pass",
+      "detail": true
+    },
+    {
+      "name": "D10 同目录单实例互斥、不同副本隔离",
+      "status": "pass",
+      "detail": {
+        "sameDirTitle": "Nextflux 启动失败",
+        "independentCopyStarted": true
+      }
+    },
+    {
+      "name": "D09 不可写目录明确提示且不回退 AppData",
+      "status": "pass",
+      "detail": {
+        "title": "Nextflux 启动失败"
+      }
+    }
+  ]
+}

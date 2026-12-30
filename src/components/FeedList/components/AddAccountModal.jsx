@@ -77,7 +77,7 @@ export default function AddAccountModal() {
           required
           disabled={loading}
           type={visible ? "text" : "password"}
-          autoComplete={credential === "token" ? "off" : "current-password"}
+          autoComplete={credential === "token" ? "off" : "new-password"}
           placeholder={t(`auth.${credential}Placeholder`)}
           value={credential === "token" ? token : password}
           onChange={(event) =>
@@ -144,9 +144,18 @@ export default function AddAccountModal() {
                 placeholder={t("auth.serverUrlPlaceholder")}
                 value={serverUrl}
                 onChange={(event) => setServerUrl(event.target.value)}
+                autoComplete="off"
               />
               <FieldError />
             </Field>
+            {serverUrl.trim().toLowerCase().startsWith("http://") && (
+              <p
+                className="text-xs leading-relaxed text-amber-600 dark:text-amber-400"
+                role="status"
+              >
+                {t("auth.insecureHttpWarning")}
+              </p>
+            )}
             {!isToken ? (
               <>
                 <Field data-disabled={loading}>
@@ -158,7 +167,7 @@ export default function AddAccountModal() {
                     name="username"
                     required
                     disabled={loading}
-                    autoComplete="username"
+                    autoComplete="off"
                     placeholder={t("auth.usernamePlaceholder")}
                     value={username}
                     onChange={(event) => setUsername(event.target.value)}

@@ -165,6 +165,8 @@ export default {
     unsubscribe: "取消订阅",
     unsubscribeDescription: "取消订阅",
     refreshFeed: "刷新订阅",
+    refreshList: "刷新列表",
+    loadFailed: "加载本地文章失败，已显示的内容会保留，请重试刷新。",
     editFeed: "编辑订阅",
     renameCategory: {
       title: "重命名分类",
@@ -264,6 +266,8 @@ export default {
     token: "API Token",
     tokenPlaceholder: "请输入 API Token",
     or: "或者使用",
+    insecureHttpWarning:
+      "当前服务器使用明文 HTTP 连接，密码、API Token 与文章内容可能未经加密传输；如有可能请改用 HTTPS。",
   },
   settings: {
     backup: {
@@ -315,6 +319,12 @@ export default {
       markAsReadOnScroll: "滚动时标记为已读",
       showUnreadByDefault: "默认显示未读文章",
       showUnreadByDefaultDescription: "修改后需要刷新页面才能生效",
+      readSessionCleanup: "已读文章清理时机",
+      readSessionCleanupDescription:
+        "已读文章何时从当前未读列表移除。手动刷新或切换视图时总会按最新状态重建列表。",
+      readSessionCleanupImmediate: "立即移除",
+      readSessionCleanupOnLeave: "离开当前文章后移除",
+      readSessionCleanupOnRefresh: "主动刷新或切换视图时移除",
     },
     appearance: {
       title: "外观",
@@ -407,5 +417,23 @@ export default {
   about: {
     title: "关于",
     acknowledgments: "致 谢",
+    desktopVersion: "Nextflux 桌面版 {{version}}",
+    webview2Runtime: "WebView2：{{mode}} {{version}}",
+    runtimeFixed: "内置 Fixed Version",
+    runtimeSystem: "系统 Evergreen",
+    openDataDirectory: "打开数据目录",
+    openDataDirectoryFailed: "无法打开数据目录。",
+  },
+  desktop: {
+    credentialReauth:
+      "保存的 Miniflux 凭据无法读取（Windows DPAPI 凭据仅绑定原 Windows 用户和电脑）。请重新登录；已缓存的文章和设置会保留。",
+    aiCredentialUnavailable:
+      "保存的 AI API Key 无法读取，请在“设置 → AI”中重新填写。其他数据不受影响。",
+  },
+  database: {
+    migrating: "正在升级本地文章索引，请稍候，已缓存的数据会保留。",
+    versionchange: "本地数据库结构已在其他标签页升级，请刷新本页面；已缓存的数据会保留。",
+    blocked: "本地数据库升级正在等待其他 Nextflux 标签页关闭，请关闭后继续。",
+    openFailed: "无法打开本地缓存，已有缓存数据已保留。请关闭其他标签页后刷新重试。",
   },
 };

@@ -10,6 +10,7 @@ const choices = {
   cardImageSize: ["none", "small", "large"],
   syncInterval: ["0", "5", "15", "30", "60"],
   interfaceFontSize: ["14", "16", "18"],
+  readSessionCleanup: ["immediate", "onLeave", "onRefresh"],
 };
 const ranges = {
   lineHeight: [1.2, 2.5],

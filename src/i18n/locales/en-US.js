@@ -166,6 +166,8 @@ export default {
     unsubscribe: "Unsubscribe",
     unsubscribeDescription: "Unsubscribe from",
     refreshFeed: "Refresh feed",
+    refreshList: "Refresh list",
+    loadFailed: "Could not load cached articles. Previously loaded entries are kept; try refreshing again.",
     editFeed: "Edit feed",
     renameCategory: {
       title: "Rename category",
@@ -267,6 +269,8 @@ export default {
     token: "Token",
     tokenPlaceholder: "Please enter token",
     or: "Or continue with",
+    insecureHttpWarning:
+      "This server uses plain HTTP. Your password/API token and articles may be transmitted without encryption; use HTTPS whenever possible.",
   },
   settings: {
     backup: {
@@ -323,6 +327,12 @@ export default {
       showUnreadByDefault: "Show unread articles by default",
       showUnreadByDefaultDescription:
         "Refresh the page for changes to take effect",
+      readSessionCleanup: "Read article cleanup",
+      readSessionCleanupDescription:
+        "When read articles leave the current unread list. Manual refresh or switching views always rebuilds the list.",
+      readSessionCleanupImmediate: "Remove immediately",
+      readSessionCleanupOnLeave: "Remove after leaving the article",
+      readSessionCleanupOnRefresh: "On manual refresh or view change",
     },
     appearance: {
       title: "Appearance",
@@ -415,5 +425,23 @@ export default {
   about: {
     title: "About",
     acknowledgments: "Acknowledgments",
+    desktopVersion: "Nextflux Desktop {{version}}",
+    webview2Runtime: "WebView2: {{mode}} {{version}}",
+    runtimeFixed: "bundled Fixed Version",
+    runtimeSystem: "system Evergreen",
+    openDataDirectory: "Open data folder",
+    openDataDirectoryFailed: "Unable to open the data folder.",
+  },
+  desktop: {
+    credentialReauth:
+      "Saved Miniflux credentials could not be read (Windows DPAPI protects them for the original Windows user and PC). Please sign in again; cached articles and settings are kept.",
+    aiCredentialUnavailable:
+      "The saved AI API key could not be read. Please enter it again in Settings → AI. Other data is unaffected.",
+  },
+  database: {
+    migrating: "Upgrading the local article index, please wait. Cached data is kept.",
+    versionchange: "The local database schema was upgraded in another tab. Please refresh this page; cached data is kept.",
+    blocked: "A local database upgrade is waiting for other Nextflux tabs to close. Close them to continue.",
+    openFailed: "Could not open the local cache. Your cached data has been kept. Close other tabs and reload to try again.",
   },
 };

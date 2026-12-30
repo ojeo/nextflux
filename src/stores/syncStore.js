@@ -5,6 +5,7 @@ import { syncService } from "@/services/syncService.js";
 import { settingsState } from "@/stores/settingsStore.js";
 
 import { sessionAccount } from "@/stores/authStore.js";
+import { refreshReadingSession } from "@/stores/readingSessionStore.js";
 
 export const isOnline = atom(navigator.onLine);
 export const isSyncing = atom(false);
@@ -127,6 +128,11 @@ function cancelSync() {
   window.removeEventListener("nextflux:logout", cancelSync);
 }
 
+// Explicit user-initiated sync (button, shortcut, feed refresh). It also
+// rebuilds the reading session; timer/background sync calls sync() directly
+// and never clears read entries from the current list.
 export function forceSync() {
-  return sync();
+  return sync().finally(() => {
+    refreshReadingSession();
+  });
 }

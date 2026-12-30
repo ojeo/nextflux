@@ -1,9 +1,41 @@
 import { useTranslation } from "react-i18next";
 import { NotFancyLogo } from "@/components/Settings/components/NotFancyLogo.jsx";
-import { Heart } from "lucide-react";
+import { Heart, FolderOpen } from "lucide-react";
+import { useEffect, useState } from "react";
+import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import {
+  getDesktopInfo,
+  isDesktopRuntime,
+  openDataDirectory,
+} from "@/desktop/runtime.js";
 
 export default function About() {
   const { t } = useTranslation();
+  const desktop = isDesktopRuntime();
+  const [desktopInfo, setDesktopInfo] = useState(null);
+
+  useEffect(() => {
+    if (!desktop) return undefined;
+    let cancelled = false;
+    getDesktopInfo()
+      .then((info) => {
+        if (!cancelled) setDesktopInfo(info);
+      })
+      .catch((error) => console.warn("Unable to read desktop info", error));
+    return () => {
+      cancelled = true;
+    };
+  }, [desktop]);
+
+  const handleOpenDataDirectory = async () => {
+    try {
+      await openDataDirectory();
+    } catch (error) {
+      console.error(error);
+      toast.error(t("about.openDataDirectoryFailed"));
+    }
+  };
 
   return (
     <div className="flex flex-col gap-4">
@@ -88,6 +120,37 @@ export default function About() {
           </a>
         </div>
       </div>
+      {desktop && (
+        <div className="flex flex-col items-center gap-2 px-3 pb-3 text-center text-sm text-muted-foreground">
+          <span>
+            {t("about.desktopVersion", {
+              version: desktopInfo?.version || "0.1.0",
+            })}
+          </span>
+          {desktopInfo && (
+            <span className="text-xs break-all">
+              {t("about.webview2Runtime", {
+                mode:
+                  desktopInfo.runtimeMode === "fixed"
+                    ? t("about.runtimeFixed")
+                    : t("about.runtimeSystem"),
+                version: desktopInfo.webview2Version || "-",
+              })}
+            </span>
+          )}
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={handleOpenDataDirectory}
+          >
+            <FolderOpen data-icon="inline-start" />
+            {t("about.openDataDirectory")}
+          </Button>
+          {desktopInfo?.dataDir && (
+            <span className="text-xs break-all">{desktopInfo.dataDir}</span>
+          )}
+        </div>
+      )}
     </div>
   );
 }

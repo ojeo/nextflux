@@ -21,6 +21,7 @@ import {
   hasImageContent,
   normalizeCode,
 } from "@/domain/articles/articleHtml.js";
+import { sanitizeArticleHtml } from "@/domain/articles/sanitizeHtml.js";
 const CodeBlock = lazy(() => import("./CodeBlock.jsx"));
 function renderLinkedImages(node) {
   const images = node.children.filter(
@@ -106,9 +107,13 @@ export default function ArticleContent({
   lineHeight,
 }) {
   const { useThirdPartyMediaPlayer } = useStore(settingsState);
+  const sanitizedContent = useMemo(
+    () => sanitizeArticleHtml(article.content),
+    [article.content],
+  );
   const { content, inlineUrls } = useMemo(() => {
     const inlineUrls = [];
-    const content = parse(article.content, {
+    const content = parse(sanitizedContent, {
       replace: (node) => {
         if (node.name === "audio" || node.name === "video") {
           const media = getArticleMedia(node);
@@ -131,7 +136,7 @@ export default function ArticleContent({
       },
     });
     return { content, inlineUrls };
-  }, [article, useThirdPartyMediaPlayer]);
+  }, [article, sanitizedContent, useThirdPartyMediaPlayer]);
   const mediaEnclosures = getMediaEnclosures(article.enclosures, inlineUrls);
   return (
     <>

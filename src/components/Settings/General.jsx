@@ -9,6 +9,7 @@ import {
   FolderOpen,
   RefreshCw,
   CalendarDays,
+  ListX,
 } from "lucide-react";
 import { useStore } from "@nanostores/react";
 import {
@@ -28,6 +29,7 @@ export default function General() {
     syncInterval,
     defaultExpandCategory,
     showUnreadByDefault,
+    readSessionCleanup,
   } = useStore(settingsState);
   const { t } = useTranslation();
   return (
@@ -154,6 +156,32 @@ export default function General() {
           }
           settingName="markAsReadOnScroll"
           settingValue={markAsReadOnScroll}
+        />
+        <Separator />
+        <SelItem
+          label={t("settings.general.readSessionCleanup")}
+          description={t("settings.general.readSessionCleanupDescription")}
+          icon={
+            <SettingIcon variant="green">
+              <ListX />
+            </SettingIcon>
+          }
+          settingName="readSessionCleanup"
+          settingValue={readSessionCleanup}
+          options={[
+            {
+              value: "immediate",
+              label: t("settings.general.readSessionCleanupImmediate"),
+            },
+            {
+              value: "onLeave",
+              label: t("settings.general.readSessionCleanupOnLeave"),
+            },
+            {
+              value: "onRefresh",
+              label: t("settings.general.readSessionCleanupOnRefresh"),
+            },
+          ]}
         />
       </ItemWrapper>
     </>

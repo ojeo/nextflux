@@ -5,7 +5,20 @@ import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 
 export default [
-  { ignores: ["dist/", "public/", "src/components/ui/"] },
+  {
+    ignores: [
+      "dist/",
+      "dist-desktop/",
+      "public/",
+      "src/components/ui/",
+      "src-tauri/target/",
+      "src-tauri/gen/",
+      ".test-runtime/",
+      ".benchmark-dist/",
+      ".benchmark-smoke/",
+      ".benchmark-verify/",
+    ],
+  },
   {
     files: ["**/*.{js,jsx}"],
     languageOptions: {

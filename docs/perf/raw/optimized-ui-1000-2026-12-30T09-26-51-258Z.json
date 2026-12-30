@@ -1,0 +1,1630 @@
+{
+  "size": 1000,
+  "seed": 20260401,
+  "reps": 30,
+  "dataset": {
+    "stats": {
+      "feedCounts": {
+        "1": 0,
+        "2": 1,
+        "3": 30,
+        "4": 50,
+        "5": 150,
+        "6": 20,
+        "7": 12,
+        "8": 184,
+        "9": 88,
+        "10": 44,
+        "11": 88,
+        "12": 43,
+        "13": 28,
+        "14": 20,
+        "15": 16,
+        "16": 13,
+        "17": 11,
+        "18": 10,
+        "19": 9,
+        "20": 8,
+        "21": 7,
+        "22": 6,
+        "23": 6,
+        "24": 5,
+        "25": 5,
+        "26": 5,
+        "27": 4,
+        "28": 4,
+        "29": 4,
+        "30": 4,
+        "31": 4,
+        "32": 3,
+        "33": 3,
+        "34": 3,
+        "35": 3,
+        "36": 3,
+        "37": 3,
+        "38": 3,
+        "39": 2,
+        "40": 2,
+        "41": 2,
+        "42": 2,
+        "43": 2,
+        "44": 2,
+        "45": 2,
+        "46": 2,
+        "47": 2,
+        "48": 2,
+        "49": 2,
+        "50": 2,
+        "51": 2,
+        "52": 2,
+        "53": 2,
+        "54": 2,
+        "55": 2,
+        "56": 2,
+        "57": 1,
+        "58": 1,
+        "59": 1,
+        "60": 1,
+        "61": 1,
+        "62": 1,
+        "63": 1,
+        "64": 1,
+        "65": 1,
+        "66": 1,
+        "67": 1,
+        "68": 1,
+        "69": 1,
+        "70": 1,
+        "71": 1,
+        "72": 1,
+        "73": 1,
+        "74": 1,
+        "75": 1,
+        "76": 1,
+        "77": 1,
+        "78": 1,
+        "79": 1,
+        "80": 1,
+        "81": 1,
+        "82": 1,
+        "83": 1,
+        "84": 1,
+        "85": 1,
+        "86": 1,
+        "87": 1,
+        "88": 1,
+        "89": 1,
+        "90": 1,
+        "91": 1,
+        "92": 1,
+        "93": 1,
+        "94": 1,
+        "95": 1,
+        "96": 1,
+        "97": 1,
+        "98": 1,
+        "99": 1,
+        "100": 1,
+        "101": 1,
+        "102": 1,
+        "103": 1,
+        "104": 1,
+        "105": 1,
+        "106": 1,
+        "107": 1,
+        "108": 1,
+        "109": 1,
+        "110": 1,
+        "111": 1,
+        "112": 1,
+        "113": 1,
+        "114": 1,
+        "115": 1,
+        "116": 1,
+        "117": 1,
+        "118": 1,
+        "119": 1,
+        "120": 1
+      },
+      "unreadTotal": 249,
+      "starredTotal": 28,
+      "removedTotal": 1,
+      "longContentTotal": 11,
+      "dateAnomalyTotal": 0,
+      "hiddenFeeds": [
+        6,
+        7
+      ]
+    },
+    "seedMs": 116
+  },
+  "environment": {
+    "timestamp": "2026-12-30T09:26:32.052Z",
+    "node": "v24.15.0",
+    "platform": "win32 10.0.26100",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1360P",
+    "cpuCount": 16,
+    "totalMemoryBytes": 34056757248,
+    "browser": "Chrome/159.0.8154.113",
+    "browserVersion": "@d5259508ce2741a8a95a777bc5322901f84ffbf2",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "scenarios": {
+    "ui_feed_all_desc": {
+      "cold": {
+        "label": "/feed/8 [all]",
+        "ms": 133.7,
+        "commitMs": 104,
+        "paintMs": 29.7,
+        "timeout": false,
+        "wallMs": 135
+      },
+      "n": 30,
+      "timeouts": 0,
+      "total": {
+        "n": 30,
+        "p50": 98.45,
+        "p95": 100.36,
+        "mean": 92.56,
+        "min": 81.8,
+        "max": 114.4
+      },
+      "commit": {
+        "n": 30,
+        "p50": 67.1,
+        "p95": 69.3,
+        "mean": 61.2,
+        "min": 49.3,
+        "max": 82.9
+      },
+      "paint": {
+        "n": 30,
+        "p50": 31.55,
+        "p95": 32.46,
+        "mean": 31.36,
+        "min": 28.9,
+        "max": 33.1
+      },
+      "samples": [
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.6,
+          "commitMs": 67.6,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 100.2
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 99.5,
+          "commitMs": 68.5,
+          "paintMs": 31,
+          "timeout": false,
+          "wallMs": 100.2
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.1,
+          "commitMs": 67.5,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 99.7
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 98.5,
+          "commitMs": 68.4,
+          "paintMs": 30.1,
+          "timeout": false,
+          "wallMs": 99.2
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.9,
+          "commitMs": 68,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 100.7
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 82.6,
+          "commitMs": 50.9,
+          "paintMs": 31.7,
+          "timeout": false,
+          "wallMs": 83.5
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 83.3,
+          "commitMs": 50.2,
+          "paintMs": 33.1,
+          "timeout": false,
+          "wallMs": 84.1
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 82.3,
+          "commitMs": 50.1,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 81.8,
+          "commitMs": 49.3,
+          "paintMs": 32.5,
+          "timeout": false,
+          "wallMs": 82.5
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 83.1,
+          "commitMs": 54.2,
+          "paintMs": 28.9,
+          "timeout": false,
+          "wallMs": 83.7
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 81.8,
+          "commitMs": 49.4,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 82.2,
+          "commitMs": 50.2,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 82.8
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 82.5,
+          "commitMs": 51.7,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 83.3
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 84,
+          "commitMs": 51.6,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 84.5
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 114.4,
+          "commitMs": 82.9,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 115.1
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 99.7,
+          "commitMs": 68.1,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 100.2
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.6,
+          "commitMs": 68.6,
+          "paintMs": 31,
+          "timeout": false,
+          "wallMs": 100.1
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 99,
+          "commitMs": 69.1,
+          "paintMs": 29.9,
+          "timeout": false,
+          "wallMs": 99.7
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.2,
+          "commitMs": 69.3,
+          "paintMs": 29.9,
+          "timeout": false,
+          "wallMs": 100
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 100.4,
+          "commitMs": 68.3,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 100.9
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 98.3,
+          "commitMs": 66.9,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 99.1
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 82.4,
+          "commitMs": 51.4,
+          "paintMs": 31,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 100.3,
+          "commitMs": 69.1,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 101.1
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 98.5,
+          "commitMs": 69.3,
+          "paintMs": 29.2,
+          "timeout": false,
+          "wallMs": 99.3
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 99.3,
+          "commitMs": 67.2,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 100.2
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 99,
+          "commitMs": 67,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 99.9
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 82,
+          "commitMs": 51.2,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 82.6
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 82.6,
+          "commitMs": 50.5,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 83.2
+        },
+        {
+          "label": "/feed/3 [all]",
+          "ms": 83.5,
+          "commitMs": 52.1,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 84
+        },
+        {
+          "label": "/feed/8 [all]",
+          "ms": 98.4,
+          "commitMs": 67.5,
+          "paintMs": 30.9,
+          "timeout": false,
+          "wallMs": 99.1
+        }
+      ]
+    },
+    "ui_feed_unread_desc": {
+      "cold": {
+        "label": "/feed/3 [unread]",
+        "ms": 82.8,
+        "commitMs": 50.2,
+        "paintMs": 32.6,
+        "timeout": false,
+        "wallMs": 84
+      },
+      "n": 30,
+      "timeouts": 0,
+      "total": {
+        "n": 30,
+        "p50": 82.3,
+        "p95": 98.96,
+        "mean": 83.17,
+        "min": 65.7,
+        "max": 116.5
+      },
+      "commit": {
+        "n": 30,
+        "p50": 50.95,
+        "p95": 66.89,
+        "mean": 51.46,
+        "min": 33.7,
+        "max": 82.7
+      },
+      "paint": {
+        "n": 30,
+        "p50": 31.9,
+        "p95": 33.4,
+        "mean": 31.72,
+        "min": 28.1,
+        "max": 33.8
+      },
+      "samples": [
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 67.1,
+          "commitMs": 35.5,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 67.7
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 81.4,
+          "commitMs": 50.2,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 82
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 83.9,
+          "commitMs": 52.5,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 84.4
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 98.8,
+          "commitMs": 65.8,
+          "paintMs": 33,
+          "timeout": false,
+          "wallMs": 99.9
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81.5,
+          "commitMs": 51,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 82.2
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 66.3,
+          "commitMs": 34.4,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 67
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 65.7,
+          "commitMs": 33.7,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 66.5
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 84.3,
+          "commitMs": 51.9,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 85
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 80.6,
+          "commitMs": 50.1,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 81.2
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 83.7,
+          "commitMs": 53.5,
+          "paintMs": 30.2,
+          "timeout": false,
+          "wallMs": 84.3
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.9,
+          "commitMs": 50.2,
+          "paintMs": 32.7,
+          "timeout": false,
+          "wallMs": 83.5
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 82.2,
+          "commitMs": 51.4,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.2,
+          "commitMs": 50.4,
+          "paintMs": 31.8,
+          "timeout": false,
+          "wallMs": 82.8
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 84.3,
+          "commitMs": 50.9,
+          "paintMs": 33.4,
+          "timeout": false,
+          "wallMs": 84.8
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81.8,
+          "commitMs": 52.4,
+          "paintMs": 29.4,
+          "timeout": false,
+          "wallMs": 82.4
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 98.2,
+          "commitMs": 67.7,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 99.3
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 84,
+          "commitMs": 52.1,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 84.7
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 99.1,
+          "commitMs": 65.9,
+          "paintMs": 33.2,
+          "timeout": false,
+          "wallMs": 99.8
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.4,
+          "commitMs": 50.4,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 83.1
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 116.5,
+          "commitMs": 82.7,
+          "paintMs": 33.8,
+          "timeout": false,
+          "wallMs": 117.5
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.2,
+          "commitMs": 48.8,
+          "paintMs": 33.4,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 80.9,
+          "commitMs": 48.4,
+          "paintMs": 32.5,
+          "timeout": false,
+          "wallMs": 81.7
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 66.9,
+          "commitMs": 33.8,
+          "paintMs": 33.1,
+          "timeout": false,
+          "wallMs": 67.6
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 84,
+          "commitMs": 55.9,
+          "paintMs": 28.1,
+          "timeout": false,
+          "wallMs": 84.6
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81,
+          "commitMs": 48.6,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 81.7
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 83.5,
+          "commitMs": 51.8,
+          "paintMs": 31.7,
+          "timeout": false,
+          "wallMs": 84.1
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.1,
+          "commitMs": 50.1,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 82.7
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 81.7,
+          "commitMs": 49.8,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 82.5
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.4,
+          "commitMs": 52.2,
+          "paintMs": 30.2,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/feed/3 [unread]",
+          "ms": 83.6,
+          "commitMs": 51.6,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 84.2
+        }
+      ]
+    },
+    "ui_category_unread_desc": {
+      "cold": {
+        "label": "/category/1 [unread]",
+        "ms": 83,
+        "commitMs": 50.3,
+        "paintMs": 32.7,
+        "timeout": false,
+        "wallMs": 84
+      },
+      "n": 30,
+      "timeouts": 0,
+      "total": {
+        "n": 30,
+        "p50": 82.85,
+        "p95": 98.7,
+        "mean": 84.87,
+        "min": 80.5,
+        "max": 112.5
+      },
+      "commit": {
+        "n": 30,
+        "p50": 50.95,
+        "p95": 66.82,
+        "mean": 52.96,
+        "min": 48.6,
+        "max": 81
+      },
+      "paint": {
+        "n": 30,
+        "p50": 31.75,
+        "p95": 33.17,
+        "mean": 31.91,
+        "min": 30.2,
+        "max": 35.5
+      },
+      "samples": [
+        {
+          "label": "/category/3 [unread]",
+          "ms": 80.5,
+          "commitMs": 48.6,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 81.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 83.7,
+          "commitMs": 53.5,
+          "paintMs": 30.2,
+          "timeout": false,
+          "wallMs": 84.2
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 98.7,
+          "commitMs": 67.4,
+          "paintMs": 31.3,
+          "timeout": false,
+          "wallMs": 99.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 83.4,
+          "commitMs": 50.9,
+          "paintMs": 32.5,
+          "timeout": false,
+          "wallMs": 84
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 81.8,
+          "commitMs": 51.2,
+          "paintMs": 30.6,
+          "timeout": false,
+          "wallMs": 82.4
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.9,
+          "commitMs": 50.9,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.4,
+          "commitMs": 51,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 83.8,
+          "commitMs": 51.6,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 84.4
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 83,
+          "commitMs": 49.6,
+          "paintMs": 33.4,
+          "timeout": false,
+          "wallMs": 83.6
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 81,
+          "commitMs": 50,
+          "paintMs": 31,
+          "timeout": false,
+          "wallMs": 81.7
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 83.6,
+          "commitMs": 52,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 84.2
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.6,
+          "commitMs": 49.9,
+          "paintMs": 32.7,
+          "timeout": false,
+          "wallMs": 83.3
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.7,
+          "commitMs": 50.2,
+          "paintMs": 32.5,
+          "timeout": false,
+          "wallMs": 83.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.6,
+          "commitMs": 50,
+          "paintMs": 32.6,
+          "timeout": false,
+          "wallMs": 83.2
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.1,
+          "commitMs": 50.6,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 82.7
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.8,
+          "commitMs": 50.9,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 83.7,
+          "commitMs": 51.9,
+          "paintMs": 31.8,
+          "timeout": false,
+          "wallMs": 84.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 98.7,
+          "commitMs": 66.1,
+          "paintMs": 32.6,
+          "timeout": false,
+          "wallMs": 99.6
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.3,
+          "commitMs": 50.7,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 81.8,
+          "commitMs": 50.2,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 82.6
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 87,
+          "commitMs": 51.5,
+          "paintMs": 35.5,
+          "timeout": false,
+          "wallMs": 87.5
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 112.5,
+          "commitMs": 81,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 113
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 83,
+          "commitMs": 51.5,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 83.6
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.2,
+          "commitMs": 51.7,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 82.7
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.9,
+          "commitMs": 50.4,
+          "paintMs": 32.5,
+          "timeout": false,
+          "wallMs": 83.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 82.3,
+          "commitMs": 50.9,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 83.8,
+          "commitMs": 50.9,
+          "paintMs": 32.9,
+          "timeout": false,
+          "wallMs": 84.3
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 81.9,
+          "commitMs": 51.7,
+          "paintMs": 30.2,
+          "timeout": false,
+          "wallMs": 82.4
+        },
+        {
+          "label": "/category/3 [unread]",
+          "ms": 82.7,
+          "commitMs": 51,
+          "paintMs": 31.7,
+          "timeout": false,
+          "wallMs": 83.2
+        },
+        {
+          "label": "/category/1 [unread]",
+          "ms": 83.7,
+          "commitMs": 51.1,
+          "paintMs": 32.6,
+          "timeout": false,
+          "wallMs": 84.2
+        }
+      ]
+    },
+    "ui_global_unread_desc": {
+      "cold": {
+        "label": "/ [unread]",
+        "ms": 99.1,
+        "commitMs": 67.7,
+        "paintMs": 31.4,
+        "timeout": false,
+        "wallMs": 99.8
+      },
+      "n": 30,
+      "timeouts": 0,
+      "total": {
+        "n": 30,
+        "p50": 82.65,
+        "p95": 107.57,
+        "mean": 83.76,
+        "min": 65.6,
+        "max": 117.2
+      },
+      "commit": {
+        "n": 30,
+        "p50": 51.45,
+        "p95": 75.33,
+        "mean": 52.32,
+        "min": 32.8,
+        "max": 83.5
+      },
+      "paint": {
+        "n": 30,
+        "p50": 31.55,
+        "p95": 32.8,
+        "mean": 31.45,
+        "min": 28.6,
+        "max": 33.7
+      },
+      "samples": [
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.5,
+          "commitMs": 51.7,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 83.1
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.9,
+          "commitMs": 51.4,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 66.3,
+          "commitMs": 34.8,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 66.9
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 83.1,
+          "commitMs": 52,
+          "paintMs": 31.1,
+          "timeout": false,
+          "wallMs": 83.7
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 65.6,
+          "commitMs": 32.8,
+          "paintMs": 32.8,
+          "timeout": false,
+          "wallMs": 66.2
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 83.4,
+          "commitMs": 51.9,
+          "paintMs": 31.5,
+          "timeout": false,
+          "wallMs": 84
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.4,
+          "commitMs": 50.1,
+          "paintMs": 32.3,
+          "timeout": false,
+          "wallMs": 83.1
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.1,
+          "commitMs": 50.5,
+          "paintMs": 31.6,
+          "timeout": false,
+          "wallMs": 82.7
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 83.1,
+          "commitMs": 51.4,
+          "paintMs": 31.7,
+          "timeout": false,
+          "wallMs": 83.8
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 83.2,
+          "commitMs": 50.5,
+          "paintMs": 32.7,
+          "timeout": false,
+          "wallMs": 83.8
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81.7,
+          "commitMs": 51.1,
+          "paintMs": 30.6,
+          "timeout": false,
+          "wallMs": 82.4
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 83,
+          "commitMs": 54.4,
+          "paintMs": 28.6,
+          "timeout": false,
+          "wallMs": 83.5
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81.8,
+          "commitMs": 50.4,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 82.6
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 83.4,
+          "commitMs": 51.3,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 83.8
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82.6,
+          "commitMs": 52.5,
+          "paintMs": 30.1,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.9,
+          "commitMs": 52.2,
+          "paintMs": 30.7,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 83,
+          "commitMs": 51.1,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 67.2,
+          "commitMs": 34.4,
+          "paintMs": 32.8,
+          "timeout": false,
+          "wallMs": 67.7
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 82,
+          "commitMs": 51.6,
+          "paintMs": 30.4,
+          "timeout": false,
+          "wallMs": 82.8
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.7,
+          "commitMs": 52.3,
+          "paintMs": 30.4,
+          "timeout": false,
+          "wallMs": 83.2
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 83,
+          "commitMs": 53.8,
+          "paintMs": 29.2,
+          "timeout": false,
+          "wallMs": 83.7
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 117.2,
+          "commitMs": 83.5,
+          "paintMs": 33.7,
+          "timeout": false,
+          "wallMs": 118
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 114.5,
+          "commitMs": 82.4,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 115.2
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.2,
+          "commitMs": 50.2,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 81.7,
+          "commitMs": 49.5,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 82.6
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.5,
+          "commitMs": 51.5,
+          "paintMs": 31,
+          "timeout": false,
+          "wallMs": 83.2
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 83.4,
+          "commitMs": 51.6,
+          "paintMs": 31.8,
+          "timeout": false,
+          "wallMs": 84.1
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 82.5,
+          "commitMs": 50.2,
+          "paintMs": 32.3,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "/feed/8 [unread]",
+          "ms": 99.1,
+          "commitMs": 66.7,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 99.9
+        },
+        {
+          "label": "/ [unread]",
+          "ms": 81.9,
+          "commitMs": 51.7,
+          "paintMs": 30.2,
+          "timeout": false,
+          "wallMs": 82.5
+        }
+      ]
+    },
+    "ui_filter_switch_feed3": {
+      "cold": {
+        "label": "tab:starred [starred]",
+        "ms": 82.7,
+        "commitMs": 51.2,
+        "paintMs": 31.5,
+        "timeout": false,
+        "wallMs": 83.6
+      },
+      "n": 30,
+      "timeouts": 0,
+      "total": {
+        "n": 30,
+        "p50": 96.95,
+        "p95": 132.28,
+        "mean": 99.62,
+        "min": 77.6,
+        "max": 153.4
+      },
+      "commit": {
+        "n": 30,
+        "p50": 65.45,
+        "p95": 101.72,
+        "mean": 68.17,
+        "min": 45.7,
+        "max": 121.4
+      },
+      "paint": {
+        "n": 30,
+        "p50": 31.2,
+        "p95": 32.62,
+        "mean": 31.46,
+        "min": 30.1,
+        "max": 35.4
+      },
+      "samples": [
+        {
+          "label": "tab:unread [unread]",
+          "ms": 130,
+          "commitMs": 98.8,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 133.2
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81.5,
+          "commitMs": 50.3,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 83.3
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 132.5,
+          "commitMs": 101.9,
+          "paintMs": 30.6,
+          "timeout": false,
+          "wallMs": 133.5
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 82.6,
+          "commitMs": 49.8,
+          "paintMs": 32.8,
+          "timeout": false,
+          "wallMs": 83.7
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 98.4,
+          "commitMs": 67.5,
+          "paintMs": 30.9,
+          "timeout": false,
+          "wallMs": 99.3
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81.4,
+          "commitMs": 50.7,
+          "paintMs": 30.7,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 100,
+          "commitMs": 67.8,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 101.1
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 80.6,
+          "commitMs": 49.8,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 81.9
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 153.4,
+          "commitMs": 121.4,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 154.3
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 77.6,
+          "commitMs": 45.7,
+          "paintMs": 31.9,
+          "timeout": false,
+          "wallMs": 79.8
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 130.9,
+          "commitMs": 100.4,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 132.8
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 80.8,
+          "commitMs": 49.7,
+          "paintMs": 31.1,
+          "timeout": false,
+          "wallMs": 82.6
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 100.6,
+          "commitMs": 68.4,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 101.6
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 79.7,
+          "commitMs": 49.6,
+          "paintMs": 30.1,
+          "timeout": false,
+          "wallMs": 81.5
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 115.9,
+          "commitMs": 85,
+          "paintMs": 30.9,
+          "timeout": false,
+          "wallMs": 116.9
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 82.5,
+          "commitMs": 50.4,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 84.1
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 98.5,
+          "commitMs": 68.4,
+          "paintMs": 30.1,
+          "timeout": false,
+          "wallMs": 99.3
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81.4,
+          "commitMs": 50.2,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 83
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 117.6,
+          "commitMs": 85.2,
+          "paintMs": 32.4,
+          "timeout": false,
+          "wallMs": 118.6
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 79.9,
+          "commitMs": 49,
+          "paintMs": 30.9,
+          "timeout": false,
+          "wallMs": 81.4
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 99.9,
+          "commitMs": 68.7,
+          "paintMs": 31.2,
+          "timeout": false,
+          "wallMs": 100.7
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81.1,
+          "commitMs": 50.3,
+          "paintMs": 30.8,
+          "timeout": false,
+          "wallMs": 82.9
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 116.1,
+          "commitMs": 83.9,
+          "paintMs": 32.2,
+          "timeout": false,
+          "wallMs": 117.4
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81,
+          "commitMs": 50.4,
+          "paintMs": 30.6,
+          "timeout": false,
+          "wallMs": 82.4
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 132,
+          "commitMs": 101.5,
+          "paintMs": 30.5,
+          "timeout": false,
+          "wallMs": 133.1
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 81.5,
+          "commitMs": 50.1,
+          "paintMs": 31.4,
+          "timeout": false,
+          "wallMs": 83.4
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 119.4,
+          "commitMs": 84,
+          "paintMs": 35.4,
+          "timeout": false,
+          "wallMs": 120.6
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 95.5,
+          "commitMs": 63.4,
+          "paintMs": 32.1,
+          "timeout": false,
+          "wallMs": 97
+        },
+        {
+          "label": "tab:unread [unread]",
+          "ms": 115.5,
+          "commitMs": 83.5,
+          "paintMs": 32,
+          "timeout": false,
+          "wallMs": 116.3
+        },
+        {
+          "label": "tab:starred [starred]",
+          "ms": 80.9,
+          "commitMs": 49.2,
+          "paintMs": 31.7,
+          "timeout": false,
+          "wallMs": 82.4
+        }
+      ]
+    }
+  },
+  "functional": {
+    "checksRun": 12,
+    "checks": [
+      {
+        "ok": true,
+        "message": "feed3 unread first card before reading: 15"
+      },
+      {
+        "ok": true,
+        "message": "clicked article shows read style while staying in session"
+      },
+      {
+        "ok": true,
+        "message": "clicked article keeps its first position"
+      },
+      {
+        "ok": true,
+        "message": "offline article body renders from local cache"
+      },
+      {
+        "ok": true,
+        "message": "returning to list keeps read article in place"
+      },
+      {
+        "ok": true,
+        "message": "explicit refresh drops the already-read entry, first=23 expected=23"
+      },
+      {
+        "ok": true,
+        "message": "read entry removed after explicit refresh"
+      },
+      {
+        "ok": true,
+        "message": "refresh shows the newly inserted article at the head"
+      },
+      {
+        "ok": true,
+        "message": "deleted record is pruned and next entry appears: 23 expected 23"
+      },
+      {
+        "ok": true,
+        "message": "deleted record removed from DOM"
+      },
+      {
+        "ok": true,
+        "message": "no duplicate ids in the session"
+      },
+      {
+        "ok": true,
+        "message": "starred filter after mutations"
+      }
+    ],
+    "failures": []
+  },
+  "longTasks": {
+    "count": 0,
+    "maxDuration": 0,
+    "samples": []
+  },
+  "memory": {
+    "usedJSHeapSize": 47221279,
+    "totalJSHeapSize": 92573167,
+    "jsHeapSizeLimit": 4395630592
+  },
+  "pageErrors": [
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[integrations.check] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.pC [as checkIntegrations] (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:47418)\n    at async hE (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:172690)",
+    "[sync.run] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async Object.rC [as getFeeds] (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:45983)\n    at async Promise.all (index 0)\n    at async g (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:49013)\n    at async Promise.allSettled (index 0)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:50579\n    at async r (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:57008)",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296",
+    "[feed.getIcon] AxiosError: Network Error\n    at C.onerror (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:5:20018)\n    at Tt.request (http://127.0.0.1:51079/assets/vendor-data-BbxXnvVc.js:7:2279)\n    at async A5 (http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:46980)\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:141524\n    at async http://127.0.0.1:51079/assets/bootstrap-kdj2UxG1.js:28:142296"
+  ]
+}

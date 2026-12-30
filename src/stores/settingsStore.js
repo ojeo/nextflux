@@ -1,6 +1,7 @@
 import { persistentAtom } from "@nanostores/persistent";
 
 import { settingsDefaults as defaultValue } from "../domain/preferences/settingsDefaults.js";
+import { isDesktopRuntime } from "../desktop/runtime.js";
 
 export const settingsState = persistentAtom("settings", defaultValue, {
   encode: (value) => {
@@ -10,6 +11,11 @@ export const settingsState = persistentAtom("settings", defaultValue, {
       }
       return acc;
     }, {});
+    // Desktop stores the AI provider key through the native DPAPI layer.
+    // Keep it in memory during the session, never in LocalStorage.
+    if (isDesktopRuntime()) {
+      filteredValue.aiApiKey = "";
+    }
     return JSON.stringify(filteredValue);
   },
   decode: (str) => {

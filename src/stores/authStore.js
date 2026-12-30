@@ -14,6 +14,9 @@ import {
   cleanupAccountData,
   LOGOUT_NOTICE_KEY,
 } from "../services/accountCleanup.js";
+import { isDesktopRuntime } from "../desktop/runtime.js";
+import { desktopLogin, removeDesktopCredential } from "../desktop/http.js";
+import { queueDesktopNotice } from "../desktop/credentials.js";
 
 export const accountsState = persistentAtom("accounts:v1", emptyAccounts, {
   encode: JSON.stringify,
@@ -71,6 +74,33 @@ export async function login(serverUrl, username, password, token) {
   try {
     if (endingSession || transitioning) throw new Error("Session is ending");
     const normalizedServerUrl = normalizeServerUrl(serverUrl);
+    if (isDesktopRuntime()) {
+      const result = await desktopLogin({
+        serverUrl: normalizedServerUrl,
+        username,
+        password,
+        token,
+      });
+      if (endingSession || transitioning) throw new Error("Session is ending");
+      const user = result.user;
+      const nextState = saveAccount(accountsState.get(), {
+        serverUrl: normalizedServerUrl,
+        username: user.username,
+        password: "",
+        token: "",
+        authType: token ? "token" : "basic",
+        userId: user.id,
+        hasCredentials: true,
+      });
+      const savedAccount = getActiveAccount(nextState);
+      if (result.accountId && savedAccount.id !== result.accountId) {
+        await removeDesktopCredential(result.accountId).catch(() => {});
+        throw new Error("账户标识不一致，请重试登录");
+      }
+      accountsState.set(nextState);
+      reloadSession(authState.get(), true);
+      return user;
+    }
     const headers = token
       ? { "X-Auth-Token": token }
       : { Authorization: "Basic " + btoa(`${username}:${password}`) };
@@ -107,17 +137,28 @@ export function switchAccount(id) {
 }
 
 // Expired authentication keeps the account identity and cache for reauthentication.
-export function expireSession() {
+export async function expireSession() {
   if (endingSession || transitioning || !sessionAccount.id) return;
   const state = accountsState.get();
   const account = getActiveAccount(state);
   if (JSON.stringify(account) !== JSON.stringify(sessionAccount)) return;
-  accountsState.set({
+  const cleared = {
     ...state,
     accounts: state.accounts.map((item) =>
-      item.id === account.id ? { ...item, password: "", token: "" } : item,
+      item.id === account.id
+        ? { ...item, password: "", token: "", hasCredentials: false }
+        : item,
     ),
-  });
+  };
+  if (isDesktopRuntime()) {
+    queueDesktopNotice("desktop.credentialReauth");
+    try {
+      await removeDesktopCredential(account.id);
+    } catch (error) {
+      reportError(error, "auth.removeCredential");
+    }
+  }
+  accountsState.set(cleared);
 }
 
 export function logout() {
@@ -130,7 +171,11 @@ export function logout() {
     try {
       // Persist credential removal before stopping the current session. If this
       // write fails, leave the session usable so the user can retry.
-      accountsState.set(removeAccount(accountsState.get(), account.id));
+      const nextState = removeAccount(accountsState.get(), account.id);
+      if (isDesktopRuntime()) {
+        await removeDesktopCredential(account.id);
+      }
+      accountsState.set(nextState);
     } catch (error) {
       endingSession = false;
       logoutPromise = null;

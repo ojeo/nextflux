@@ -12,6 +12,8 @@ export const settingsDefaults = {
   sortField: "published_at", // published_at, created_at
   showHiddenFeeds: false,
   markAsReadOnScroll: false,
+  // immediate | onLeave | onRefresh (default): when read entries leave the unread session
+  readSessionCleanup: "onRefresh",
   useThirdPartyMediaPlayer: false,
   cardImageSize: "large", // none, small, large
   showFavicon: true,

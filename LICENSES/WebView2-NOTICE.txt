@@ -1,0 +1,16 @@
+Microsoft Edge WebView2 Runtime 通知 / Notice
+================================================
+
+标准便携版不附带 WebView2 Runtime，使用系统已安装的 Evergreen Runtime；完整便携版附带微软官方 x64 Fixed Version Runtime：
+
+- 版本：159.0.4402.78
+- 架构：x64
+- 来源：Microsoft Edge WebView2 官方分发页面（developer.microsoft.com/microsoft-edge/webview2/）
+- 官方下载文件：Microsoft.WebView2.FixedVersionRuntime.159.0.4402.78.x64.cab
+- 官方文档：https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution
+- SHA-256（CAB）：见完整版 VERSION.txt 与 release\SHA256SUMS.txt
+
+Microsoft Edge WebView2 Runtime 及其包含的 Microsoft/第三方组件受 Microsoft 的许可条款约束，版权归 Microsoft Corporation 及其许可方所有。完整版保留 runtime\WebView2\159.0.4402.78.manifest 与 runtime\WebView2\show_third_party_software_licenses.bat（运行该批处理可查看运行时内置的第三方软件许可）。本应用不修改 WebView2 Runtime 文件，也不关闭其沙箱或 TLS 校验。
+
+Windows 10 上使用 Fixed Version 120+ 的未打包 Win32 应用需按微软文档为 runtime\WebView2 授予 AppContainer SID（ALL APPLICATION PACKAGES / ALL RESTRICTED APPLICATION PACKAGES）读取与执行权限。本应用仅在完整版且检测到 Windows 10 时，限定在 runtime\WebView2 目录内调用系统 icacls.exe 应用微软文档给出的两条授权；Windows 11 不需要该处理。不修改全局环境变量或注册表。
+

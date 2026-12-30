@@ -1,0 +1,15 @@
+{
+  "exe": "F:\\Workspace\\miniflux_win\\release\\Nextflux-Portable-x64\\Nextflux.exe",
+  "baseUrl": "http://127.0.0.1:8790/v1",
+  "time": "2026-12-30T06:20:33.536Z",
+  "native": {
+    "result": "ai_http_error: invalid gateway api key: copy the key’s secret with the Copy button in Settings → WorkBuddy 模型网关 (masked values ending in … are not usable)",
+    "reachedGateway": true,
+    "corsBlocked": false
+  },
+  "webviewFetch": {
+    "result": "ERROR TypeError: Failed to fetch",
+    "status": null,
+    "corsBlocked": true
+  }
+}

@@ -4,6 +4,7 @@ import { SidebarTrigger } from "@/components/ui/sidebar.jsx";
 import { filter } from "@/stores/articlesStore.js";
 import { feeds, categories } from "@/stores/feedsStore.js";
 import MarkAllReadButton from "./MarkAllReadButton";
+import RefreshListButton from "./RefreshListButton";
 import { isSyncing } from "@/stores/syncStore.js";
 import { useTranslation } from "react-i18next";
 import {
@@ -89,6 +90,7 @@ export default function ArticleListHeader() {
             </span>
           </div>
           <div className="ml-auto flex gap-1">
+            <RefreshListButton />
             <MarkAllReadButton />
             <MenuButton />
           </div>

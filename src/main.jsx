@@ -1,58 +1,36 @@
-import "./i18n";
-import PwaUpdates from "@/components/Pwa/PwaUpdates";
-import SessionNotices from "@/components/SessionNotices";
-import { initTheme } from "@/stores/themeStore";
-import { createRoot } from "react-dom/client";
-import "./index.css";
-import { router } from "@/routes/index.jsx";
-import { RouterProvider } from "react-router";
-import { Toaster } from "sonner";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import {
-  Info,
-  CircleCheck,
-  TriangleAlert,
-  CircleX,
-  Loader2,
-} from "lucide-react";
+import { isDesktopRuntime } from "@/desktop/runtime";
 
-// 初始化主题
-initTheme();
+async function boot() {
+  let aiApiKey = "";
+  if (isDesktopRuntime()) {
+    // Must run before any auth/settings module reads LocalStorage so legacy
+    // plaintext credentials are verified in DPAPI storage and stripped first.
+    const { prepareDesktop } = await import("@/desktop/credentials.js");
+    const prepared = await prepareDesktop();
+    aiApiKey = prepared.aiApiKey;
+  }
+  const { startApp } = await import("@/bootstrap.jsx");
+  startApp({ aiApiKey });
+}
 
-createRoot(document.getElementById("root")).render(
-  <TooltipProvider>
-    <Toaster
-      icons={{
-        loading: <Loader2 className="size-4! animate-spin! text-primary!" />,
-        success: <CircleCheck className="size-4! text-green-500" />,
-        info: <Info className="size-4! text-blue-500" />,
-        warning: <TriangleAlert className="size-4! text-yellow-500" />,
-        error: <CircleX className="size-4! text-red-500" />,
-      }}
-      toastOptions={{
-        classNames: {
-          toast: "rounded-2xl! bg-popover! shadow-custom-md! p-4! border-none!",
-          title: "text-foreground!",
-          description: "text-muted-foreground!",
-          actionButton:
-            "bg-primary! text-primary-foreground! hover:bg-primary/80! focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-popover transition-colors",
-          cancelButton:
-            "bg-secondary! text-secondary-foreground! hover:bg-muted! focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-popover transition-colors",
-        },
-      }}
-    />
-    <PwaUpdates />
-    <SessionNotices />
-    <RouterProvider
-      router={router}
-      future={{
-        v7_startTransition: true,
-        v7_relativeSplatPath: true,
-        v7_fetcherPersist: true,
-        v7_normalizeFormMethod: true,
-        v7_partialHydration: true,
-        v7_skipActionErrorRevalidation: true,
-      }}
-    />
-  </TooltipProvider>,
-);
+boot().catch((error) => {
+  console.error("Nextflux failed to start", error);
+  const root = document.getElementById("root");
+  if (!root) return;
+  root.textContent = "";
+  const wrapper = document.createElement("div");
+  wrapper.style.cssText =
+    "font-family:system-ui,sans-serif;padding:32px;max-width:760px;margin:0 auto;line-height:1.6;";
+  const title = document.createElement("h1");
+  title.textContent = "Nextflux 启动失败 / Failed to start";
+  const detail = document.createElement("p");
+  detail.textContent =
+    error?.message ||
+    "无法读取应用配置或凭据。请检查便携目录是否可写，然后重试。";
+  const hint = document.createElement("p");
+  hint.textContent =
+    "如果问题持续出现，请查看 data/logs/nextflux.log；请勿将包含凭据的 data/credentials 发给他人。";
+  wrapper.append(title, detail, hint);
+  root.append(wrapper);
+});
+

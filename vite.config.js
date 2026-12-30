@@ -7,48 +7,59 @@ import { VitePWA } from "vite-plugin-pwa";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss(),
-    VitePWA({
-      registerType: "prompt",
-      strategies: "injectManifest",
-      srcDir: "src",
-      filename: "sw.js",
-      // Keep the existing manifest URL stable for installed applications.
-      manifest: false,
-      includeAssets: [],
-      injectManifest: {
-        // Fingerprint releases for update detection, without caching the files.
-        globPatterns: ["**/*.{js,css,html,woff,woff2,svg,png,ico,webmanifest}"],
+export default defineConfig(({ mode }) => {
+  const isDesktop = mode === "desktop";
+  return {
+    plugins: [
+      react(),
+      tailwindcss(),
+      VitePWA({
+        // Desktop builds never register a service worker or show web update
+        // prompts. The virtual module resolves to a no-op for the desktop
+        // bundle; web builds keep the upstream PWA behavior.
+        disable: isDesktop,
+        registerType: "prompt",
+        strategies: "injectManifest",
+        srcDir: "src",
+        filename: "sw.js",
+        // Keep the existing manifest URL stable for installed applications.
+        manifest: false,
+        includeAssets: [],
+        injectRegister: isDesktop ? null : "auto",
+        injectManifest: {
+          // Fingerprint releases for update detection, without caching the files.
+          globPatterns: ["**/*.{js,css,html,woff,woff2,svg,png,ico,webmanifest}"],
+        },
+      }),
+    ],
+    resolve: {
+      alias: {
+        "@": path.resolve(__dirname, "./src"),
       },
-    }),
-  ],
-  resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "./src"),
     },
-  },
-  build: {
-    chunkSizeWarningLimit: 750,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          "vendor-react": ["react", "react-dom", "react-router-dom"],
-          "vendor-ui": ["@base-ui/react", "lucide-react"],
-          "vendor-motion": ["framer-motion"],
-          "vendor-data": ["axios", "dexie", "nanostores"],
-          "vendor-i18n": ["i18next", "react-i18next"],
-          "vendor-app": [
-            "dayjs",
-            "lodash",
-            "m3-ripple",
-            "react-virtuoso",
-            "sonner",
-          ],
+    build: {
+      outDir: isDesktop ? "dist-desktop" : "dist",
+      emptyOutDir: true,
+      chunkSizeWarningLimit: 750,
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            "vendor-react": ["react", "react-dom", "react-router-dom"],
+            "vendor-ui": ["@base-ui/react", "lucide-react"],
+            "vendor-motion": ["framer-motion"],
+            "vendor-data": ["axios", "dexie", "nanostores"],
+            "vendor-i18n": ["i18next", "react-i18next"],
+            "vendor-app": [
+              "dayjs",
+              "lodash",
+              "m3-ripple",
+              "react-virtuoso",
+              "sonner",
+            ],
+          },
         },
       },
     },
-  },
+  };
 });
+

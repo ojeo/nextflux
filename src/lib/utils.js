@@ -1,5 +1,6 @@
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { sanitizeArticleHtml } from "../domain/articles/sanitizeHtml.js";
 
 export function cn(...inputs) {
   return twMerge(clsx(inputs));
@@ -20,7 +21,7 @@ export function extractFirstImage(article) {
 
   // 如果附件中没有图片，则从内容中查找
   const div = document.createElement("div");
-  div.innerHTML = article.content;
+  div.innerHTML = sanitizeArticleHtml(article.content);
 
   const img = div.querySelector("img");
   return img ? img.src : null;
@@ -47,7 +48,7 @@ export function cleanTitle(title) {
 
   // 创建临时DOM元素
   const div = document.createElement("div");
-  div.innerHTML = title;
+  div.innerHTML = sanitizeArticleHtml(title);
 
   // 获取纯文本内容
   const cleanText = div.textContent || div.innerText || "";
@@ -62,7 +63,7 @@ export function extractTextFromHtml(html) {
     return "";
   }
 
-  return html
+  return sanitizeArticleHtml(html)
     .replace(/<[^>]*>/g, "") // Remove all HTML tags
     .replace(/&nbsp;/g, " ") // Replace space entities
     .replace(/&#(\d+);/g, (_match, dec) => String.fromCharCode(dec)) // Handle numeric HTML entities

@@ -87,9 +87,19 @@ export default function LoginPage() {
               required={true}
               name="serverUrl"
               id="serverUrl"
+              autoComplete="off"
             />
             <FieldError />
           </Field>
+
+          {serverUrl.trim().toLowerCase().startsWith("http://") && (
+            <p
+              className="text-xs leading-relaxed text-amber-600 dark:text-amber-400"
+              role="status"
+            >
+              {t("auth.insecureHttpWarning")}
+            </p>
+          )}
 
           {authType === "basic" ? (
             <>
@@ -104,6 +114,7 @@ export default function LoginPage() {
                   required={true}
                   name="username"
                   id="username"
+                  autoComplete="off"
                 />
                 <FieldError />
               </Field>
@@ -120,6 +131,7 @@ export default function LoginPage() {
                     required={true}
                     name="password"
                     id="password"
+                    autoComplete="new-password"
                   />
                   <InputGroupAddon align="inline-end">
                     <button
@@ -150,6 +162,7 @@ export default function LoginPage() {
                 required={true}
                 name="token"
                 id="token"
+                autoComplete="off"
               />
               <FieldError />
             </Field>
