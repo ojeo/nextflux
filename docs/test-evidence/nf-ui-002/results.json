@@ -1,0 +1,112 @@
+[
+  {
+    "name": "C01/C03/C27 打开弹窗：仅打开、焦点在取消、确认按钮不覆盖触发点、真实未读 30",
+    "status": "pass",
+    "detail": {
+      "focus": "confirm-popover-cancel",
+      "gap": 8.25,
+      "width": 340
+    }
+  },
+  {
+    "name": "C02 双击触发按钮不执行批量标记已读",
+    "status": "pass",
+    "detail": {
+      "logs": 0
+    }
+  },
+  {
+    "name": "C04 点击取消：关闭且状态不变",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C05 点击右上角关闭：关闭且状态不变",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C06 点击弹窗外部：关闭",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C07 按 Esc：关闭",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C12/不阻挡界面：弹窗打开时可直接点击侧栏切换订阅源，旧弹窗关闭",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C20 长订阅源名称：说明换行且弹窗不溢出，真实计数 10",
+    "status": "pass",
+    "detail": {
+      "descHeight": 87.75,
+      "popupWidth": 340
+    }
+  },
+  {
+    "name": "分类范围说明：真实未读 20",
+    "status": "pass",
+    "detail": {
+      "header": 20
+    }
+  },
+  {
+    "name": "C18/C19 深色主题：弹窗样式随主题变量变化",
+    "status": "pass",
+    "detail": {
+      "bg": "oklch(0.205 0 0)"
+    }
+  },
+  {
+    "name": "C16/C17 窄窗口边界：弹窗自动收窄且不超出窗口",
+    "status": "pass",
+    "detail": {
+      "width": 314,
+      "viewport": {
+        "width": 330,
+        "height": 640
+      }
+    }
+  },
+  {
+    "name": "C10/C11 部分订阅源失败：提示与实际结果一致、失败源回滚、弹窗保持并可重试",
+    "status": "pass",
+    "detail": {
+      "serverUnread101": 20,
+      "serverUnread102": 0,
+      "headerAfter": 20
+    }
+  },
+  {
+    "name": "C21 当前未读为 0：触发按钮禁用且不打开弹窗",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "C08/C09/C23-C26 确认成功（含加载防重复）且阅读会话/滚动/正文保持",
+    "status": "pass",
+    "detail": {
+      "countBefore": 19,
+      "scroll": [
+        140,
+        140
+      ],
+      "requests": {
+        "/miniflux/v1/feeds/101/mark-all-as-read": 1
+      }
+    }
+  },
+  {
+    "name": "C22 弹窗期间后台同步使真实未读变 0：说明更新且确认按钮禁用",
+    "status": "pass",
+    "detail": {
+      "beforeText": "全部标记为已读？\n\n将「Nextflux Test Feed」中的 20 篇未读",
+      "confirmDisabled": true
+    }
+  }
+]

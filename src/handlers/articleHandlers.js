@@ -41,8 +41,9 @@ export const handleMarkAllRead = async (type, id) => {
       default:
         await markAllAsRead();
     }
+    return { ok: true };
   } catch (err) {
-    reportError(err, "article.markAllRead");
+    return { ok: false, error: reportError(err, "article.markAllRead") };
   }
 };
 

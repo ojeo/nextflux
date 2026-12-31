@@ -41,6 +41,7 @@ export default {
     copied: "Copié",
     copyFailed: "Échec de la copie",
     loading: "Chargement...",
+    processing: "Traitement…",
     syncing: "Synchronisation...",
     noData: "Aucune donnée",
     search: "Rechercher",
@@ -162,6 +163,16 @@ export default {
   articleList: {
     emptyPlaceholder: "Aucun article sélectionné",
     markAllRead: "Tout marquer comme lu",
+    markAllReadConfirm: {
+      title: "Tout marquer comme lu ?",
+      descriptionFeed:
+        "Marquer comme lus tous les {{count}} articles non lus de « {{name}} ». Vous pourrez les marquer comme non lus plus tard.",
+      descriptionCategory:
+        "Marquer comme lus tous les {{count}} articles non lus de la catégorie « {{name}} ». Vous pourrez les marquer comme non lus plus tard.",
+      descriptionAll:
+        "Marquer comme lus tous les {{count}} articles non lus. Vous pourrez les marquer comme non lus plus tard.",
+      failed: "Échec du marquage comme lu. Veuillez réessayer.",
+    },
     starred: "Favoris",
     starredItems: "Favoris",
     noStarred: "Aucun article favori",

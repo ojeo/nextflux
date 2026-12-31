@@ -41,6 +41,7 @@ export default {
     copied: "Copied",
     copyFailed: "Copy failed",
     loading: "Loading...",
+    processing: "Processing…",
     syncing: "Syncing...",
     noData: "No data",
     search: "Search",
@@ -161,6 +162,16 @@ export default {
   articleList: {
     emptyPlaceholder: "No articles selected",
     markAllRead: "Mark all as read",
+    markAllReadConfirm: {
+      title: "Mark all as read?",
+      descriptionFeed:
+        "Mark all {{count}} unread articles in “{{name}}” as read. You can mark them as unread again later.",
+      descriptionCategory:
+        "Mark all {{count}} unread articles in the “{{name}}” category as read. You can mark them as unread again later.",
+      descriptionAll:
+        "Mark all {{count}} unread articles as read. You can mark them as unread again later.",
+      failed: "Failed to mark all as read. Please try again.",
+    },
     starred: "Starred",
     starredItems: "Starred",
     noStarred: "No starred items",

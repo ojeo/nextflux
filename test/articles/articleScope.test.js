@@ -4,6 +4,8 @@ import assert from "node:assert/strict";
 import {
   getAffectedFeedIds,
   getArticleFeedIds,
+  getScopeUnreadCount,
+  resolveMarkAllReadScope,
 } from "../../src/domain/articles/articleScope.js";
 
 const feeds = [
@@ -55,4 +57,48 @@ test("article queries apply visibility to explicit feeds", () => {
     }),
     [2],
   );
+});
+
+test("mark-all scope resolves feed, category, then global", () => {
+  assert.deepEqual(resolveMarkAllReadScope({ feedId: "7", categoryId: "3" }), {
+    type: "feed",
+    id: "7",
+  });
+  assert.deepEqual(resolveMarkAllReadScope({ categoryId: "3" }), {
+    type: "category",
+    id: "3",
+  });
+  assert.deepEqual(resolveMarkAllReadScope({}), { type: "all", id: null });
+});
+
+test("scope unread count uses the real counts of affected feeds", () => {
+  const counts = { 1: 5, 2: 7, 3: 2 };
+  // 全局默认排除隐藏订阅源，计数必须与实际操作范围一致。
+  assert.equal(getScopeUnreadCount(feeds, counts), 7);
+  assert.equal(
+    getScopeUnreadCount(feeds, counts, { showHiddenFeeds: true }),
+    14,
+  );
+  assert.equal(
+    getScopeUnreadCount(feeds, counts, { type: "category", id: "10" }),
+    5,
+  );
+  // 显式订阅源始终只操作该源，即使它在全局面板中隐藏。
+  assert.equal(
+    getScopeUnreadCount(feeds, counts, { type: "feed", id: "2" }),
+    7,
+  );
+});
+
+test("scope unread count tolerates missing or invalid counts and empty scope", () => {
+  assert.equal(
+    getScopeUnreadCount(feeds, { 1: "4", 3: -2 }),
+    4,
+  );
+  assert.equal(getScopeUnreadCount(feeds, null), 0);
+  assert.equal(
+    getScopeUnreadCount(feeds, { 1: 5 }, { type: "category", id: "999" }),
+    0,
+  );
+  assert.equal(getScopeUnreadCount([], { 1: 5 }), 0);
 });

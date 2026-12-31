@@ -111,6 +111,8 @@ export async function startMockMiniflux({
     origin,
     nextEntryId: 46,
     addedAfter: null,
+    failFeedIds: new Set(),
+    markAllDelayMs: 0,
   };
 
   const feeds = [
@@ -236,6 +238,37 @@ export async function startMockMiniflux({
       if (pathname === "/__test/clear-logs") {
         state.logs.length = 0;
         noContent(res);
+        return;
+      }
+      if (pathname === "/__test/control" && req.method === "POST") {
+        const body = JSON.parse((await readBody(req)).toString("utf8") || "{}");
+        if (Array.isArray(body.failFeedIds)) {
+          state.failFeedIds = new Set(body.failFeedIds.map(Number));
+        }
+        if (typeof body.markAllDelayMs === "number") {
+          state.markAllDelayMs = body.markAllDelayMs;
+        }
+        if (body.renameFeed) {
+          const feed = feeds.find((f) => f.id === Number(body.renameFeed.id));
+          if (feed) feed.title = String(body.renameFeed.title);
+        }
+        if (Array.isArray(body.markFeedsRead)) {
+          const ids = new Set(body.markFeedsRead.map(Number));
+          for (const entry of state.entries) {
+            if (!ids.has(entry.feed_id)) continue;
+            entry.status = "read";
+            entry.updated_at = Date.now() + 1;
+          }
+        }
+        if (Array.isArray(body.restoreUnread)) {
+          const ids = new Set(body.restoreUnread.map(Number));
+          for (const entry of state.entries) {
+            if (!ids.has(entry.feed_id)) continue;
+            entry.status = entry.id % 3 === 0 ? "read" : "unread";
+            entry.updated_at = Date.now() + 1;
+          }
+        }
+        json(res, 200, { ok: true });
         return;
       }
       if (pathname === "/__test/add-entry" && req.method === "POST") {
@@ -364,6 +397,13 @@ export async function startMockMiniflux({
         }
         if (tail === "/refresh" || tail === "/mark-all-as-read") {
           if (tail === "/mark-all-as-read") {
+            if (state.markAllDelayMs > 0) {
+              await new Promise((resolve) => setTimeout(resolve, state.markAllDelayMs));
+            }
+            if (state.failFeedIds.has(feedId)) {
+              json(res, 500, { error_message: "mock feed failure" });
+              return;
+            }
             for (const entry of state.entries) {
               if (entry.feed_id === feedId) entry.status = "read";
             }
@@ -507,4 +547,3 @@ if (isMain) {
     }),
   );
 }
-

@@ -42,6 +42,7 @@ export default {
     copied: "Kopyalandı",
     copyFailed: "Kopyalama başarısız",
     loading: "Yükleniyor...",
+    processing: "İşleniyor…",
     syncing: "Eşleniyor...",
     noData: "Veri yok",
     search: "Ara",
@@ -162,6 +163,16 @@ export default {
   articleList: {
     emptyPlaceholder: "Hiçbir makale seçilmedi",
     markAllRead: "Hepsini okundu olarak işaretle",
+    markAllReadConfirm: {
+      title: "Hepsini okundu olarak işaretle?",
+      descriptionFeed:
+        "“{{name}}” kaynağındaki {{count}} okunmamış makalenin tamamını okundu olarak işaretle. Daha sonra yeniden okunmadı olarak işaretleyebilirsin.",
+      descriptionCategory:
+        "“{{name}}” kategorisindeki {{count}} okunmamış makalenin tamamını okundu olarak işaretle. Daha sonra yeniden okunmadı olarak işaretleyebilirsin.",
+      descriptionAll:
+        "Toplam {{count}} okunmamış makalenin tamamını okundu olarak işaretle. Daha sonra yeniden okunmadı olarak işaretleyebilirsin.",
+      failed: "Okundu olarak işaretlenemedi. Lütfen tekrar dene.",
+    },
     starred: "Yıldızlı",
     starredItems: "Yıldızlı",
     noStarred: "Yıldızlı öğe yok",

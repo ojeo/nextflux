@@ -40,6 +40,7 @@ export default {
     copied: "已复制",
     copyFailed: "复制失败",
     loading: "加载中...",
+    processing: "正在处理…",
     syncing: "同步中...",
     noData: "暂无数据",
     search: "搜索",
@@ -159,6 +160,16 @@ export default {
   articleList: {
     emptyPlaceholder: "请选择文章",
     markAllRead: "全部标记为已读",
+    markAllReadConfirm: {
+      title: "全部标记为已读？",
+      descriptionFeed:
+        "将「{{name}}」中的 {{count}} 篇未读文章全部标记为已读。之后仍可重新标记为未读。",
+      descriptionCategory:
+        "将「{{name}}」分类中的 {{count}} 篇未读文章全部标记为已读。之后仍可重新标记为未读。",
+      descriptionAll:
+        "将全部 {{count}} 篇未读文章标记为已读。之后仍可重新标记为未读。",
+      failed: "标记已读失败，请稍后重试。",
+    },
     starred: "收藏",
     starredItems: "篇收藏",
     noStarred: "无收藏",
