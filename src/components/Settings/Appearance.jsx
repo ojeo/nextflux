@@ -19,6 +19,7 @@ import {
   WrapText,
   LetterText,
   Rows3,
+  PanelBottomClose,
 } from "lucide-react";
 import Theme from "./components/Theme";
 import { useTranslation } from "react-i18next";
@@ -35,6 +36,7 @@ export default function Appearance() {
     textPreviewLines,
     titleLines,
     articleListDensity,
+    autoHideArticleFilterBar,
   } = useStore(settingsState);
   const { t } = useTranslation();
   return (
@@ -202,6 +204,20 @@ export default function Appearance() {
           }
           settingName="showReadingTime"
           settingValue={showReadingTime}
+        />
+        <Separator />
+        <SwitchItem
+          label={t("settings.appearance.autoHideArticleFilterBar")}
+          description={t(
+            "settings.appearance.autoHideArticleFilterBarDescription",
+          )}
+          icon={
+            <SettingIcon variant="green">
+              <PanelBottomClose />
+            </SettingIcon>
+          }
+          settingName="autoHideArticleFilterBar"
+          settingValue={autoHideArticleFilterBar}
         />
       </ItemWrapper>
 

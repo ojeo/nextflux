@@ -1,4 +1,4 @@
-import { memo, useEffect, useMemo, useState } from "react";
+import { memo, useEffect, useMemo } from "react";
 import ArticleCard from "./ArticleCard";
 import { useParams } from "react-router-dom";
 import {
@@ -33,6 +33,8 @@ export default function ArticleListContent({
   articles,
   setVisibleRange,
   virtuosoRef,
+  scrollViewport,
+  setScrollViewport,
 }) {
   const { t } = useTranslation();
   const { articleId } = useParams();
@@ -49,7 +51,6 @@ export default function ArticleListContent({
     () => getArticleListDensityStyle(articleListDensity),
     [articleListDensity],
   );
-  const [scrollViewport, setScrollViewport] = useState(null);
   useEffect(() => {
     if (isMedium) {
       return;

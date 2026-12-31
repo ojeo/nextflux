@@ -396,6 +396,9 @@ export default {
       titleLines: "Lignes de titre",
       textPreviewLines: "Lignes d'aperçu du texte",
       showReadingTime: "Temps de lecture estimé",
+      autoHideArticleFilterBar: "Masquer automatiquement la barre de filtres des articles",
+      autoHideArticleFilterBarDescription:
+        "Sur ordinateur, la barre se masque 1 seconde après le départ du curseur et réapparaît au survol de la zone d'éveil en bas de la liste. Sur les appareils tactiles, elle se masque en faisant défiler vers le bas et réapparaît en faisant défiler vers le haut.",
       codeBlock: "BLOC DE CODE",
       showLineNumbers: "Afficher les numéros de ligne",
       forceDarkCodeTheme: "Forcer le code sombre",

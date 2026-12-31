@@ -386,6 +386,9 @@ export default {
       titleLines: "标题行数",
       textPreviewLines: "摘要行数",
       showReadingTime: "估计阅读时间",
+      autoHideArticleFilterBar: "自动隐藏文章筛选工具栏",
+      autoHideArticleFilterBarDescription:
+        "桌面端鼠标移开后 1 秒隐藏，移入列表底部唤醒区域时立即显示；触屏设备向下滚动时隐藏，向上滚动时显示。",
       codeBlock: "代码块",
       showLineNumbers: "显示行号",
       forceDarkCodeTheme: "强制深色主题",

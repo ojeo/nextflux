@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { useCallback, useEffect, useMemo, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useStore } from "@nanostores/react";
 import {
   filter,
@@ -57,6 +57,10 @@ const ArticleList = () => {
   const { sortDirection, sortField, showHiddenFeeds, readSessionCleanup } =
     useStore(settingsState);
   const virtuosoRef = useRef(null);
+  const panelRef = useRef(null);
+  // The real ScrollArea viewport is owned by ArticleListContent; lift the
+  // element reference so the footer hook can listen to the actual scroller.
+  const [scrollViewport, setScrollViewport] = useState(null);
   const isMedium = useIsMedium();
   // 判断是否在移动端且正在查看文章详情
   const isArticleDetailOpen = isMedium && !!articleId;
@@ -256,6 +260,7 @@ const ArticleList = () => {
   return (
     <ReadingLayout reader={<ArticleView />}>
       <div
+        ref={panelRef}
         className={cn(
           "article-list-panel motion-sensitive relative flex h-dvh w-full min-w-0 flex-col overflow-hidden",
           // iOS 风格动画：移动端查看文章详情时，列表向左移动
@@ -290,8 +295,13 @@ const ArticleList = () => {
           articles={$filteredArticles}
           virtuosoRef={virtuosoRef}
           setVisibleRange={setVisibleRange}
+          scrollViewport={scrollViewport}
+          setScrollViewport={setScrollViewport}
         />
-        <ArticleListFooter />
+        <ArticleListFooter
+          containerRef={panelRef}
+          scrollViewport={scrollViewport}
+        />
       </div>
     </ReadingLayout>
   );

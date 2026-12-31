@@ -1,0 +1,159 @@
+[
+  {
+    "name": "D01 首次进入：工具栏默认显示，仅筛选工具栏位于独立包装内，音频挂载节点在包装外",
+    "status": "pass",
+    "detail": {
+      "bar": {
+        "left": 319,
+        "top": 912,
+        "right": 531,
+        "bottom": 944,
+        "width": 212,
+        "height": 32
+      },
+      "viewport": {
+        "top": 52.324554443359375,
+        "bottom": 961.8245544433594,
+        "height": 909.5,
+        "clientHeight": 910,
+        "scrollHeight": 8799,
+        "scrollTop": 0
+      }
+    }
+  },
+  {
+    "name": "D02 鼠标离开工具栏及唤醒区域 1 秒后自动隐藏，不拦截底部点击且不改变布局与滚动位置",
+    "status": "pass",
+    "detail": {
+      "hit": {
+        "insideBar": false,
+        "tag": "DIV",
+        "className": "article-list-footer absolute bottom-0 w-full bg-transparent flex flex-col items-"
+      },
+      "transform": "matrix(1, 0, 0, 1, 0, 6)",
+      "scrollTop": 300
+    }
+  },
+  {
+    "name": "D03 工具栏隐藏后，鼠标在文章列表其他区域移动不会触发显示",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "D04 鼠标进入底部中央隐形唤醒区域立即显示（无需点击，区域宽度=工具栏宽度+48px）",
+    "status": "pass",
+    "detail": {
+      "zone": {
+        "left": 295,
+        "right": 555,
+        "top": 892,
+        "bottom": 960
+      }
+    }
+  },
+  {
+    "name": "D05 鼠标停留在工具栏区域内时保持显示（超过 2.5 秒）",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "D06 鼠标离开后 0.5 秒仍显示、满 1 秒后隐藏",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "D07 倒计时期间重新进入唤醒区域会立即取消隐藏计时器",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "D08 键盘 Tab 进入工具栏自动显示并保持，焦点离开后按当前策略重新隐藏",
+    "status": "pass",
+    "detail": {
+      "focused": {
+        "tag": "DIV",
+        "text": "Second Test Feed几秒Se",
+        "slot": "scroll-area-viewport"
+      },
+      "entered": true,
+      "left": true
+    }
+  },
+  {
+    "name": "D09 自动隐藏/显示不影响列表滚动位置与路由；点击筛选仍正常更新 filter/选中态",
+    "status": "pass",
+    "detail": {
+      "activeTab": "未读",
+      "scrollBefore": 300
+    }
+  },
+  {
+    "name": "D10 Reduced Motion 下过渡被禁用，自动隐藏逻辑仍正常",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "D11 外观设置开关可关闭自动隐藏：关闭后始终显示并取消计时器，再开启恢复",
+    "status": "pass",
+    "detail": {
+      "checked": "true"
+    }
+  },
+  {
+    "name": "D12 切换订阅源不触发工具栏显示；切换筛选仍会显示",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "M01 移动端模拟：输入设备识别为触摸（hover none / pointer coarse），首次进入默认显示",
+    "status": "pass",
+    "detail": {
+      "visible": "true",
+      "primaryHover": false,
+      "primaryFine": false,
+      "coarse": true,
+      "scrollHeight": 3824,
+      "clientHeight": 794
+    }
+  },
+  {
+    "name": "M02 向上滑动手指（向下浏览）超过 24px 隐藏；程序化滚动不触发显示",
+    "status": "pass",
+    "detail": {
+      "scroll": [
+        0,
+        285
+      ]
+    }
+  },
+  {
+    "name": "M03 向下滑动手指（向上浏览）超过 16px 显示，停止后约 1 秒自动隐藏",
+    "status": "pass",
+    "detail": {
+      "scroll": [
+        300,
+        175
+      ]
+    }
+  },
+  {
+    "name": "M04 持续向上浏览时保持显示，停止后重新开始完整 1 秒倒计时",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "M05 列表位于顶部时，向下滑动手势仍可唤醒（无 scrollTop 变化，不阻止原生滚动）",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "M06 触摸/点击筛选工具栏保持显示并更新筛选，操作完成后重新开始完整 1 秒倒计时",
+    "status": "pass",
+    "detail": true
+  },
+  {
+    "name": "M07 关闭自动隐藏设置后移动端始终显示，向下滚动也不会隐藏",
+    "status": "pass",
+    "detail": true
+  }
+]

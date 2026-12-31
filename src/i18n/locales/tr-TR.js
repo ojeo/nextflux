@@ -392,6 +392,9 @@ export default {
       titleLines: "Başlık satırları",
       textPreviewLines: "Metin satırları",
       showReadingTime: "Tahmini okuma süresi",
+      autoHideArticleFilterBar: "Makale filtre çubuğunu otomatik gizle",
+      autoHideArticleFilterBarDescription:
+        "Masaüstünde çubuk, fare ayrıldıktan 1 saniye sonra gizlenir ve listenin altındaki uyandırma alanının üzerine gelindiğinde yeniden görünür. Dokunmatik cihazlarda aşağı kaydırırken gizlenir, yukarı kaydırırken yeniden görünür.",
       codeBlock: "KOD BLOĞU",
       showLineNumbers: "Satır numaralarını göster",
       forceDarkCodeTheme: "Karanlık moda zorla",

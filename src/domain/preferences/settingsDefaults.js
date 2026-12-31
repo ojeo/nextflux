@@ -26,6 +26,8 @@ export const settingsDefaults = {
   titleLines: 2,
   textPreviewLines: 2,
   showReadingTime: true,
+  // 自动隐藏文章列表底部筛选工具栏（收藏/未读/全部），默认启用
+  autoHideArticleFilterBar: true,
   autoHideToolbar: false,
   showReadingRail: false,
   syncInterval: "15", // 添加同步间隔设置，默认15分钟

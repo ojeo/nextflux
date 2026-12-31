@@ -395,6 +395,9 @@ export default {
       titleLines: "Title lines",
       textPreviewLines: "Summary lines",
       showReadingTime: "Estimated reading time",
+      autoHideArticleFilterBar: "Auto-hide article filter bar",
+      autoHideArticleFilterBarDescription:
+        "On desktop the bar hides 1 second after the mouse leaves and reappears when hovering the wake zone at the bottom of the list. On touch devices it hides while scrolling down and reappears while scrolling up.",
       codeBlock: "CODE BLOCK",
       showLineNumbers: "Show line numbers",
       forceDarkCodeTheme: "Force dark code",
