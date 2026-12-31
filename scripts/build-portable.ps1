@@ -1,4 +1,4 @@
-param([switch]$SkipTests)
+﻿param([switch]$SkipTests)
 
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'windows-toolchain.ps1')

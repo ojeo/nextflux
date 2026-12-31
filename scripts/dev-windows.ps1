@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'windows-toolchain.ps1')
 . (Join-Path $PSScriptRoot 'portable-common.ps1')
 $toolchain = Initialize-WindowsToolchain
