@@ -112,7 +112,7 @@ export default function ArticleCard({ article }) {
             <div
               ref={cardRef}
               className={cn(
-                "cursor-pointer select-none overflow-hidden p-2 rounded-xl",
+                "cursor-pointer select-none overflow-hidden px-2 py-[var(--article-card-py)] rounded-xl",
                 "relative transform-gpu transition-background duration-200",
                 "bg-transparent contain-content",
                 "hover:bg-popover/70",

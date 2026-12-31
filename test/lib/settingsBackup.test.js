@@ -102,6 +102,8 @@ test("invalid settings reject the entire file instead of applying a valid subset
     { unreadFeedVisibility: "viewport" },
     { unreadFeedVisibility: "" },
     { unreadFeedVisibility: 1 },
+    { articleListDensity: "spacious" },
+    { articleListDensity: 1 },
   ]) {
     const backup = createSettingsBackup(input());
     Object.assign(backup.settings, settings);
@@ -176,5 +178,25 @@ test("unread feed visibility round-trips and older backups keep the default", ()
   assert.equal(
     { ...settingsDefaults, ...restored.settings }.unreadFeedVisibility,
     "session",
+  );
+});
+
+test("article list density round-trips and older backups keep the default", () => {
+  const source = input();
+  source.settings.articleListDensity = "compact";
+  const backup = createSettingsBackup(source);
+  assert.equal(backup.settings.articleListDensity, "compact");
+  assert.equal(
+    parseSettingsBackup(JSON.stringify(backup)).settings.articleListDensity,
+    "compact",
+  );
+
+  const oldBackup = createSettingsBackup(input());
+  delete oldBackup.settings.articleListDensity;
+  const restored = parseSettingsBackup(JSON.stringify(oldBackup));
+  assert.equal("articleListDensity" in restored.settings, false);
+  assert.equal(
+    { ...settingsDefaults, ...restored.settings }.articleListDensity,
+    "comfortable",
   );
 });

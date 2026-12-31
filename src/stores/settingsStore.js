@@ -2,6 +2,7 @@ import { persistentAtom } from "@nanostores/persistent";
 
 import { settingsDefaults as defaultValue } from "../domain/preferences/settingsDefaults.js";
 import { normalizeReadingSettings } from "../domain/preferences/readingLayout.js";
+import { normalizeArticleListDensity } from "../domain/preferences/articleListDensity.js";
 import { normalizeUnreadFeedVisibility } from "../domain/feeds/feedReadingSession.js";
 import { isDesktopRuntime } from "../desktop/runtime.js";
 
@@ -20,6 +21,9 @@ export const settingsState = persistentAtom("settings", defaultValue, {
     }
     filteredValue.unreadFeedVisibility = normalizeUnreadFeedVisibility(
       value.unreadFeedVisibility,
+    );
+    filteredValue.articleListDensity = normalizeArticleListDensity(
+      value.articleListDensity,
     );
     return JSON.stringify(filteredValue);
   },
@@ -47,6 +51,9 @@ export const settingsState = persistentAtom("settings", defaultValue, {
       unreadFeedVisibility: normalizeUnreadFeedVisibility(
         merged.unreadFeedVisibility,
       ),
+      articleListDensity: normalizeArticleListDensity(
+        merged.articleListDensity,
+      ),
     };
   },
 });
@@ -59,6 +66,7 @@ export const updateSettings = (settingsChanges) => {
     unreadFeedVisibility: normalizeUnreadFeedVisibility(
       next.unreadFeedVisibility,
     ),
+    articleListDensity: normalizeArticleListDensity(next.articleListDensity),
   });
 };
 

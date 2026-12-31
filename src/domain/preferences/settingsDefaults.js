@@ -21,6 +21,7 @@ export const settingsDefaults = {
   readSessionCleanup: "onRefresh",
   useThirdPartyMediaPlayer: false,
   cardImageSize: "large", // none, small, large
+  articleListDensity: "comfortable", // comfortable, standard, compact, minimal
   showFavicon: true,
   titleLines: 2,
   textPreviewLines: 2,

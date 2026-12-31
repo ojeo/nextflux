@@ -1,4 +1,5 @@
 import { settingsDefaults } from "./settingsDefaults.js";
+import { articleListDensities } from "./articleListDensity.js";
 
 export const MAX_BACKUP_BYTES = 1024 * 1024;
 const languages = ["zh-CN", "en-US", "tr-TR", "fr-FR"];
@@ -9,6 +10,7 @@ const choices = {
   sortField: ["published_at", "created_at"],
   unreadFeedVisibility: ["session", "strict", "all"],
   cardImageSize: ["none", "small", "large"],
+  articleListDensity: articleListDensities,
   syncInterval: ["0", "5", "15", "30", "60"],
   interfaceFontSize: ["14", "16", "18"],
   readSessionCleanup: ["immediate", "onLeave", "onRefresh"],

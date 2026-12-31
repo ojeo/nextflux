@@ -20,10 +20,12 @@ import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils.js";
 import { useReducedMotion } from "@/hooks/useReducedMotion.js";
 import { ScrollArea } from "@/components/ui/scroll-area.jsx";
+import { settingsState } from "@/stores/settingsStore.js";
+import { getArticleListDensityStyle } from "@/domain/preferences/articleListDensity.js";
 const ArticleItem = memo(({ article, isLast }) => (
   <div className="mx-auto w-full max-w-[560px] px-2">
     <ArticleCard article={article} />
-    {!isLast && <div className="h-4" />}
+    {!isLast && <div className="h-[var(--article-item-gap)]" />}
   </div>
 ));
 ArticleItem.displayName = "ArticleItem";
@@ -75,6 +77,11 @@ export default function ArticleListContent({
   const $listError = useStore(readingSessionError);
   const $loadingMore = useStore(loadingMore);
   const reduceMotion = useReducedMotion();
+  const { articleListDensity } = useStore(settingsState);
+  const densityStyle = useMemo(
+    () => getArticleListDensityStyle(articleListDensity),
+    [articleListDensity],
+  );
   const [scrollViewport, setScrollViewport] = useState(null);
   useEffect(() => {
     if (isMedium) {
@@ -103,7 +110,7 @@ export default function ArticleListContent({
     [feedId, categoryId, $filter, $isSyncing, $loadingMore],
   );
   return (
-    <div className="min-h-0 flex-1 overflow-hidden">
+    <div className="min-h-0 flex-1 overflow-hidden" style={densityStyle}>
       {$loading && !$listError ? (
         <Loader2 className="size-4 animate-spin mx-auto mt-3 text-primary" />
       ) : $listError && articles.length === 0 ? (

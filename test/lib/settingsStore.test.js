@@ -92,6 +92,23 @@ test("unread feed visibility defaults safely and persists all three modes", () =
   assert.equal(settingsState.get().unreadFeedVisibility, "all");
 });
 
+test("article list density defaults safely and persists all four modes", () => {
+  assert.equal(settingsState.get().articleListDensity, "comfortable");
+  updateSettings({ articleListDensity: "bogus" });
+  assert.equal(settingsState.get().articleListDensity, "comfortable");
+  assert.equal(storedSettings().articleListDensity, "comfortable");
+
+  for (const density of ["standard", "compact", "minimal"]) {
+    updateSettings({ articleListDensity: density });
+    assert.equal(settingsState.get().articleListDensity, density);
+    assert.equal(storedSettings().articleListDensity, density);
+  }
+
+  resetSettings();
+  // resetSettings only resets reading typography/width settings.
+  assert.equal(settingsState.get().articleListDensity, "minimal");
+});
+
 test("width mode and values persist through the settings whitelist and remember previous values", () => {
   updateSettings({
     readingWidthMode: "percent",

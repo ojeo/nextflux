@@ -18,6 +18,7 @@ import {
   MonitorCog,
   WrapText,
   LetterText,
+  Rows3,
 } from "lucide-react";
 import Theme from "./components/Theme";
 import { useTranslation } from "react-i18next";
@@ -33,6 +34,7 @@ export default function Appearance() {
     interfaceFontSize,
     textPreviewLines,
     titleLines,
+    articleListDensity,
   } = useStore(settingsState);
   const { t } = useTranslation();
   return (
@@ -98,6 +100,35 @@ export default function Appearance() {
         />
       </ItemWrapper>
       <ItemWrapper title={t("settings.appearance.articleList")}>
+        <SelItem
+          label={t("settings.appearance.density")}
+          icon={
+            <SettingIcon variant="green">
+              <Rows3 />
+            </SettingIcon>
+          }
+          settingName="articleListDensity"
+          settingValue={articleListDensity}
+          options={[
+            {
+              value: "comfortable",
+              label: t("settings.appearance.densityComfortable"),
+            },
+            {
+              value: "standard",
+              label: t("settings.appearance.densityStandard"),
+            },
+            {
+              value: "compact",
+              label: t("settings.appearance.densityCompact"),
+            },
+            {
+              value: "minimal",
+              label: t("settings.appearance.densityMinimal"),
+            },
+          ]}
+        />
+        <Separator />
         <SliderItem
           label={t("settings.appearance.titleLines")}
           icon={
