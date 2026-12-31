@@ -1,9 +1,7 @@
-import { Button } from "@/components/ui/button";
 import { memo, useEffect, useMemo, useState } from "react";
 import ArticleCard from "./ArticleCard";
 import { useParams } from "react-router-dom";
 import {
-  filter,
   hasMore,
   currentPage,
   loadingMore,
@@ -13,9 +11,7 @@ import { useStore } from "@nanostores/react";
 import { readingSessionError } from "@/stores/readingSessionStore.js";
 import { Virtuoso } from "react-virtuoso";
 import { useIsMedium } from "@/hooks/use-mobile.jsx";
-import { CheckCheck, Loader2 } from "lucide-react";
-import { handleMarkAllRead } from "@/handlers/articleHandlers";
-import { isSyncing } from "@/stores/syncStore.js";
+import { Loader2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils.js";
 import { useReducedMotion } from "@/hooks/useReducedMotion.js";
@@ -30,34 +26,8 @@ const ArticleItem = memo(({ article, isLast }) => (
 ));
 ArticleItem.displayName = "ArticleItem";
 const ListHeader = () => <div className="vlist-header h-2" />;
-function ListFooter({
-  context: { feedId, categoryId, $filter, $isSyncing, $loadingMore },
-}) {
-  const { t } = useTranslation();
-  return (
-    <div className="vlist-footer mx-auto h-24 w-full max-w-[560px] px-2 pt-2">
-      <Button
-        size="sm"
-        variant="secondary"
-        className="w-full"
-        disabled={$filter === "starred"}
-        onClick={() =>
-          handleMarkAllRead(
-            feedId ? "feed" : categoryId ? "category" : "all",
-            feedId || categoryId,
-          )
-        }
-      >
-        {$isSyncing || $loadingMore ? (
-          <Loader2 data-icon="inline-start" className="animate-spin" />
-        ) : (
-          <CheckCheck data-icon="inline-start" />
-        )}
-        {t("articleList.markAllRead")}
-      </Button>
-    </div>
-  );
-}
+// 底部不再展示“全部标记为已读”按钮，仅保留留白，避免最后一张卡片被悬浮筛选栏遮挡
+const ListFooter = () => <div className="vlist-footer h-24" />;
 const listComponents = { Header: ListHeader, Footer: ListFooter };
 export default function ArticleListContent({
   articles,
@@ -65,9 +35,7 @@ export default function ArticleListContent({
   virtuosoRef,
 }) {
   const { t } = useTranslation();
-  const { feedId, categoryId, articleId } = useParams();
-  const $filter = useStore(filter);
-  const $isSyncing = useStore(isSyncing);
+  const { articleId } = useParams();
   const isMedium = useIsMedium();
   const index = articles.findIndex(
     (article) => article.id === parseInt(articleId),
@@ -75,7 +43,6 @@ export default function ArticleListContent({
   const $hasMore = useStore(hasMore);
   const $loading = useStore(loading);
   const $listError = useStore(readingSessionError);
-  const $loadingMore = useStore(loadingMore);
   const reduceMotion = useReducedMotion();
   const { articleListDensity } = useStore(settingsState);
   const densityStyle = useMemo(
@@ -99,16 +66,6 @@ export default function ArticleListContent({
     loadingMore.set(true);
     currentPage.set(currentPage.get() + 1);
   };
-  const context = useMemo(
-    () => ({
-      feedId,
-      categoryId,
-      $filter,
-      $isSyncing,
-      $loadingMore,
-    }),
-    [feedId, categoryId, $filter, $isSyncing, $loadingMore],
-  );
   return (
     <div className="min-h-0 flex-1 overflow-hidden" style={densityStyle}>
       {$loading && !$listError ? (
@@ -138,7 +95,6 @@ export default function ArticleListContent({
               }}
               data={articles}
               rangeChanged={setVisibleRange}
-              context={context}
               computeItemKey={(_, article) => article.id}
               totalCount={articles.length}
               endReached={handleEndReached}
